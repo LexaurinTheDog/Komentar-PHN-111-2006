@@ -41,6 +41,42 @@ Výplata dávky je podmíněna **písemným souhlasem** oprávněné osoby a vš
 
 Správněprávní podmínka souhlasu se sdílením osobních údajů je specifická pro oblast hmotné nouze: v jiných dávkových systémech se zpravidla nevyžaduje zvláštní souhlas, neboť právním základem zpracování je zákonné zmocnění. PHN volí cestu výslovného souhlasu jako dodatečnou záruku ochrany soukromí — avšak na straně druhé odmítnutí souhlasu má za následek nepřiznání výplaty. Jde tedy o souhlas podmínkový, de facto neodmítnutelný, chce-li osoba dávku skutečně obdržet. Informační povinnosti orgánů jsou doplněny v § 52 a povinnostmi mlčenlivosti v § 55.
 
+#### F. Kazuistika
+
+**1. Modelová situace.** Paní K. ztratila 5. března zaměstnání a zůstala bez příjmu; žádost o příspěvek na živobytí podala na krajské pobočce Úřadu práce až 28. března. Ve společné domácnosti s ní žije zletilý syn (společně posuzovaná osoba dle § 2 odst. 1), který odmítá podepsat písemný souhlas se sdělováním údajů o svých příjmech a majetkových poměrech podle § 38 odst. 4. Důkazy: potvrzení o ukončení pracovního poměru, evidence uchazečů o zaměstnání, doklady o příjmech za rozhodné období, formuláře souhlasů všech společně posuzovaných osob.
+
+**2. Právní otázka.** Náleží paní K. příspěvek na živobytí od 1. března, jestliže řízení bylo zahájeno v březnu a podmínky hmotné nouze splnila v témže měsíci, avšak společně posuzovaná osoba odmítla udělit souhlas dle § 38 odst. 4?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 38 odst. 1 (vznik nároku ex lege), odst. 3 (počátek, od něhož dávka náleží), odst. 4 (souhlas jako podmínka výplaty).
+- *Související ustanovení téhož zákona:* § 2 (hmotná nouze a okruh společně posuzovaných osob), § 49 (povinnost osvědčit skutečnosti), § 72 (náležitosti žádosti), § 44 odst. 7 a § 45 (limity zpětných korekcí).
+- *Související předpisy:* § 44 odst. 1 správního řádu (zahájení řízení o žádosti dnem podání); zákon č. 110/2006 Sb., o životním a existenčním minimu (výpočet); nařízení GDPR (vztah souhlasu a zákonného titulu zpracování).
+- *Judikatura:* NSS setrvale dovozuje, že u dávek vznikajících ex lege má rozhodnutí deklaratorní povahu — orgán nárok nezakládá, pouze stvrzuje splnění podmínek; spor o splnění podmínek je proto plně přezkoumatelný správními soudy.
+
+**4. Subsumpce.** Řízení bylo zahájeno podáním žádosti v březnu; podmínky hmotné nouze byly splněny 5. března, tedy v měsíci zahájení řízení — obě podmínky § 38 odst. 3 věty před středníkem jsou naplněny, dávka proto náleží od 1. března. Nárok na dávku vznikl ex lege (odst. 1). Sporná je výplata: souhlas dle odst. 4 je podmínkou nároku na výplatu, nikoli nároku samotného; odmítnutí souhlasu synem brání výplatě, dokud nebude doplněn.
+
+**5. Řešení.** Orgán pomoci v hmotné nouzi přizná dávku od 1. března, avšak výplatu podmíní doložením písemných souhlasů všech společně posuzovaných osob; žadatelku vyzve k doplnění s poučením o následcích. Nebude-li souhlas doplněn, výplata nenáleží — prakticky tedy dávka nebude vyplácena, přestože hmotněprávní nárok vznikl. Žadatelka může zvážit postup k vyloučení syna z okruhu společně posuzovaných osob, prokáže-li, že se na úhradě potřeb domácnosti nepodílí.
+
+**6. Varianty.** (1) Splnila-li by paní K. podmínky až 2. dubna (např. do té doby disponovala odstupným), dávka by náležela až od 1. dubna — druhé pravidlo § 38 odst. 3. (2) Šlo-li by o mimořádnou okamžitou pomoc, nárok by vznikl teprve dnem přiznání (odst. 2) — konstitutivně, bez zpětného účinku k počátku měsíce.
+
+#### G. Protiargumenty a rizika
+
+- *„Souhlas dle odst. 4 je nadbytečný, zpracování údajů má zákonný titul."* Lze oponovat, že orgány disponují zákonným zmocněním (§ 50, § 52) a souhlas je jen formalitou. Neutralizace: zákonodárce souhlas výslovně konstruoval jako podmínku výplaty — nejde o titul zpracování ve smyslu GDPR, nýbrž o speciální veřejnoprávní podmínku, kterou nelze obejít výkladem.
+- *„Odmítnutí souhlasu třetí osobou nesmí jít k tíži žadatele."* Silný argument tvrdosti; neutralizace: zákon váže dávku na posouzení celé domácnosti a bez údajů všech osob nelze nárok ověřit — korektivem je úprava okruhu společně posuzovaných osob, nikoli prominutí souhlasu.
+- Slabé místo: okamžik „splnění podmínek" v měsíci může být skutkově sporný (kdy přesně zanikl příjem); chybí-li doklady, nese důkazní riziko žadatel.
+
+#### H. Praktický závěr
+
+§ 38 odlišuje deklaratorní přiznání příspěvku na živobytí a doplatku na bydlení (nárok ex lege) od konstitutivního přiznání mimořádné okamžité pomoci. Dávka náleží od 1. dne měsíce zahájení řízení, byly-li v něm splněny podmínky; výplata je podmíněna písemnými souhlasy všech společně posuzovaných osob.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Určit druh dávky a tomu odpovídající okamžik vzniku nároku (odst. 1 vs. odst. 2).
+- [ ] Ověřit měsíc zahájení řízení a měsíc splnění všech podmínek (odst. 3).
+- [ ] Zajistit písemné souhlasy oprávněné osoby i všech společně posuzovaných osob (odst. 4).
+- [ ] Při odmítnutí souhlasu zvážit korekci okruhu společně posuzovaných osob.
+
+**Typicky rozhodné důkazy / podklady:** žádost s datem podání, doklady o zániku příjmu, přehled společně posuzovaných osob, podepsané formuláře souhlasů dle § 38 odst. 4.
+
 ---
 
 ### § 39 — Minimální výše příspěvku na živobytí a doplatku na bydlení
@@ -61,6 +97,41 @@ Správněprávní podmínka souhlasu se sdílením osobních údajů je specific
 Pravidlo se vztahuje na každou z obou dávek samostatně. Pokud tedy jsou splněny podmínky pro příspěvek na živobytí i pro doplatek na bydlení, avšak každá dávka by bez tohoto pravidla nedosahovala 50 Kč, náleží každá z nich v minimální výši 50 Kč.
 
 Srovnej s § 44 odst. 4, kde zákon stanoví, že nepatrná změna výše dávky (do 50 Kč) neodůvodňuje nové správní rozhodnutí. Oba příklady ukazují, že zákonodárce zvolil 50 Kč jako obecný práh administrativní relevance v systému PHN.
+
+#### F. Kazuistika
+
+**1. Modelová situace.** Panu V. vychází po započtení příjmů z brigády příspěvek na živobytí výpočtem na 23 Kč měsíčně a doplatek na bydlení na 41 Kč měsíčně. Úřednice zvažuje, zda dávky pro zanedbatelnost vůbec nepřiznat. Důkazy: výpočtové listy obou dávek, doklady o příjmech a odůvodněných nákladech na bydlení.
+
+**2. Právní otázka.** Náleží panu V. obě dávky v částce 50 Kč, ačkoli výpočtem vychází nižší, a lze je naopak pro nízkou výši odepřít?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 39 — minimální výše 50 Kč pro příspěvek na živobytí a doplatek na bydlení.
+- *Související ustanovení téhož zákona:* § 44 odst. 4 (práh 50 Kč pro změnu výše dávky), § 51 odst. 5 (práh 300 Kč u přeplatku) — souvislost obecného administrativního prahu; § 38 (vznik nároku).
+- *Související předpisy:* zákon č. 110/2006 Sb., o životním a existenčním minimu (výpočtový základ).
+- *Judikatura:* specifická judikatura k § 39 není v komentáři citována; pravidlo je aplikováno mechanicky jako zákonná modifikace výše dávky.
+
+**4. Subsumpce.** U obou dávek byly splněny podmínky nároku a vypočtená výše je kladná, avšak nedosahuje 50 Kč — § 39 se uplatní na každou dávku samostatně. Nesporné: nárok vznikl. Nepřípustné je odepření dávky pro „zanedbatelnost" — takový důvod zákon nezná.
+
+**5. Řešení.** Orgán přizná příspěvek na živobytí i doplatek na bydlení každý ve výši 50 Kč. Zachování statusu příjemce má praktický význam (navazující nástroje pomoci, osvobození a úlevy vázané na pobírání dávek). Riziko: záměna situace, kdy výpočet vyjde nulový či záporný — pak nárok vůbec nevzniká a § 39 se nepoužije.
+
+**6. Varianty.** (1) Vyjde-li výpočtem 0 Kč, dávka se nepřizná — § 39 nezakládá nárok, pouze zvyšuje kladnou vypočtenou částku na 50 Kč. (2) Vyjde-li jedna dávka 120 Kč a druhá 30 Kč, minimální výše se uplatní jen u té druhé.
+
+#### G. Protiargumenty a rizika
+
+- *„Výplata 50 Kč je nehospodárná, dávku nepřiznat."* Neutralizace: zákonodárce hospodárnost zohlednil právě stanovením minima; orgán nemá diskreci dávku pod záminkou bagatelnosti odepřít.
+- *„§ 39 zakládá nárok i při nulovém výpočtu."* Chybný výklad — ustanovení předpokládá existující nárok s kladnou výší; opačný přístup by tvořil dávku bez zákonných podmínek.
+- Slabé místo: hranice mezi „nulovou" a „kladnou bagatelní" výší závisí na správnosti výpočtu a zaokrouhlování (§ 44 odst. 6 — na celé koruny nahoru).
+
+#### H. Praktický závěr
+
+Vyjde-li příspěvek na živobytí nebo doplatek na bydlení výpočtem na částku nižší než 50 Kč, avšak kladnou, náleží dávka v částce 50 Kč; pravidlo se aplikuje na každou dávku zvlášť a nelze je užít k odepření dávky ani k založení nároku při nulovém výpočtu.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Ověřit, že vypočtená výše dávky je kladná (nárok vznikl).
+- [ ] Aplikovat minimum 50 Kč na každou dávku samostatně.
+- [ ] Nezaměňovat s prahem 50 Kč pro změny výše dle § 44 odst. 4.
+
+**Typicky rozhodné důkazy / podklady:** výpočtový list dávky, doklady o příjmech a nákladech na bydlení za rozhodné období.
 
 ---
 
@@ -108,6 +179,42 @@ Odst. 4 chrání autonomii příjemce, který sám nemůže výplatu přijímat:
 
 Zvláštním příjemcem může být jen fyzická nebo právnická osoba, která s ustanovením **souhlasí**. Zákon tak brání vnucení povinností zvláštního příjemce proti jeho vůli. Typickými zvláštními příjemci jsou obce, sociální pracovníci, zařízení sociálních služeb nebo rodinní příslušníci příjemce.
 
+#### F. Kazuistika
+
+**1. Modelová situace.** Pan H., příjemce příspěvku na živobytí pro čtyřčlennou rodinu, dávku opakovaně prohrává na výherních automatech; manželka a dvě nezaopatřené děti zůstávají bez prostředků a na nájmu vznikl dluh tří měsíců — pronajímatel pohrozil výpovědí. Sociální pracovnice navrhuje ustanovit zvláštním příjemcem manželku, která souhlasí; pan H. s ustanovením nesouhlasí. Důkazy: záznamy sociálního šetření, potvrzení pronajímatele o dluhu, vyjádření manželky, doklady o použití dávky.
+
+**2. Právní otázka.** Může orgán pomoci v hmotné nouzi ustanovit manželku zvláštním příjemcem příspěvku na živobytí i přes výslovný nesouhlas příjemce?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 40 odst. 2 (povinné a fakultativní důvody ustanovení, režim souhlasu), odst. 3 (účelové použití), odst. 5 (souhlas zvláštního příjemce).
+- *Související ustanovení téhož zákona:* § 42 odst. 2 (věcná forma při neúčelném použití — alternativní či kumulativní opatření), § 43 odst. 5 (poukázkový způsob výplaty), § 2 odst. 1 (společně posuzované osoby).
+- *Související předpisy:* správní řád (rozhodnutí o ustanovení zvláštního příjemce je správním rozhodnutím s právem odvolání).
+- *Judikatura:* správní soudy k institutu zvláštního příjemce (obdobně u důchodů dle zákona č. 582/1991 Sb.) zdůrazňují, že jde o zásah do dispozice s dávkou, který musí být odůvodněn konkrétními skutkovými zjištěními, nikoli paušální domněnkou.
+
+**4. Subsumpce.** Jsou naplněny hned tři povinné důvody dle odst. 2 věty první: výplatou příjemci se zřejmě nedosahuje účelu dávky (prokázané prohrávání), jsou poškozovány zájmy osob, v jejichž prospěch je příjemce povinen dávku používat (děti), a hrozí ztráta bydlení společně posuzovaných osob (dluh na nájmu, hrozba výpovědi). Souhlas příjemce se vyžaduje pouze v případě, kdy příjemce nemůže výplatu přijímat — o ten zde nejde; nesouhlas pana H. proto není překážkou. Podmínka odst. 5 (souhlas manželky jako zvláštního příjemce) je splněna.
+
+**5. Řešení.** Orgán vydá rozhodnutí o ustanovení manželky zvláštním příjemcem; ustanovení je zde obligatorní („vždy"). Manželka je povinna dávku používat ve prospěch celé rodiny (odst. 3); pokyny pana H. vázána není (odst. 4 dopadá jen na případ, kdy příjemce nemůže výplatu přijímat). Pan H. se může bránit odvoláním; věcně obstojí jen zpochybnění skutkových zjištění o zneužívání dávky.
+
+**6. Varianty.** (1) Byl-li by pan H. dlouhodobě hospitalizován (nemůže výplatu přijímat), jeho souhlas by byl podmínkou — ledaže by zdravotní stav vylučoval jakékoli vyjádření. (2) Odmítla-li by manželka ustanovení, nelze ji ustanovit (odst. 5); orgán by hledal jinou osobu (obec, poskytovatele sociálních služeb), případně by přešel na věcnou formu dávky dle § 42 odst. 2.
+
+#### G. Protiargumenty a rizika
+
+- *„Ustanovení zvláštního příjemce bez souhlasu je nepřiměřeným zásahem do autonomie."* Neutralizace: zákonodárce autonomii vědomě ustoupil ochraně účelu dávky a zájmů závislých osob; souhlas vyhradil jen ochranné variantě (neschopnost přijímat výplatu).
+- *„Nedosažení účelu není ‚zřejmé', jde o domněnku."* Riziko reálné — orgán musí doložit konkrétní skutková zjištění (šetření, dluhy, výpovědi svědků); pouhá indicie neobstojí v přezkumu.
+- Slabé místo: zákon neupravuje výslovně zrušení ustanovení při odpadnutí důvodů — je třeba postupovat per analogiam (nové rozhodnutí), což může vyvolat spory.
+
+#### H. Praktický závěr
+
+Zvláštního příjemce orgán ustanoví povinně při ohrožení účelu dávky, zájmů závislých osob nebo bydlení; souhlas příjemce je podmínkou jen tehdy, nemůže-li příjemce výplatu přijímat. Zvláštní příjemce musí s ustanovením souhlasit a dávku používat ve prospěch oprávněných osob.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Identifikovat důvod ustanovení (povinný vs. fakultativní) a doložit jej skutkově.
+- [ ] Ověřit, zda se vyžaduje souhlas příjemce (jen neschopnost přijímat výplatu).
+- [ ] Zajistit souhlas navrhovaného zvláštního příjemce (odst. 5).
+- [ ] Kontrolovat účelové použití dávky zvláštním příjemcem (odst. 3).
+
+**Typicky rozhodné důkazy / podklady:** záznamy sociálního šetření, doklady o dluzích na nájemném, lékařské zprávy (neschopnost přijímat výplatu), písemný souhlas zvláštního příjemce.
+
 ---
 
 ### § 42 — Formy poskytování dávek
@@ -143,6 +250,42 @@ Věcná forma příspěvku na živobytí je **povinná** (slovo „poskytne"), j
 Doplatek na bydlení se vždy poskytuje v **peněžní formě**, avšak plátce jej může **bez souhlasu příjemce** poukázat přímo pronajímateli, poskytovateli služeb nebo energií. Tím zákon chrání primárně účel dávky — zajistit stabilitu bydlení — a umožňuje obejít příjemce v situaci, kdy hrozí, že finanční prostředky budou použity jinak než k úhradě nájmu nebo energií.
 
 Třetí věta odst. 3 řeší specifický případ SVJ: vlastník jednotky-poskytovatel služeb, který nezaplatil zálohy SVJ, způsobuje, že skutečným poskytovatelem služby vůči nájemci je SVJ — zákon proto pro účely přímé platby považuje za poskytovatele služeb nájemci SVJ, nikoli vlastníka jednotky. Jedná se o cílené procesní pravidlo, které překonává mezivrstvový problém práva bytového vlastnictví.
+
+#### F. Kazuistika
+
+**1. Modelová situace.** Paní S. pobírá doplatek na bydlení; opakovaně však neplatí nájem a zálohy na služby, dluh narůstá a pronajímatel připravuje výpověď. Současně její druh, příjemce příspěvku na živobytí, dle zjištění sociálního šetření utrácí dávku za alkohol, zatímco domácnosti chybí potraviny. Orgán zvažuje: u doplatku na bydlení přímou platbu pronajímateli, u příspěvku na živobytí přechod do věcné formy. Důkazy: potvrzení pronajímatele o dluhu, záznam sociálního šetření, výpisy plateb.
+
+**2. Právní otázka.** Může plátce bez souhlasu příjemkyně poukazovat doplatek na bydlení přímo pronajímateli a současně převést příspěvek na živobytí druha do věcné formy?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 42 odst. 2 (povinný přechod příspěvku na živobytí do věcné formy při zjevném neúčelném použití), odst. 3 (přímá úhrada doplatku na bydlení bez souhlasu příjemce; pravidlo o SVJ).
+- *Související ustanovení téhož zákona:* § 40 odst. 2 (zvláštní příjemce jako souběžné opatření), § 43 odst. 4–5 (způsoby výplaty, poukázky), § 33 a násl. (doplatek na bydlení — účel dávky).
+- *Související předpisy:* občanský zákoník (nájem bytu, výpověď pro neplacení); zákon č. 67/2013 Sb. (služby spojené s užíváním bytu).
+- *Judikatura:* správní soudy akcentují, že omezení dispozice s dávkou (věcná forma) je podmíněno „zjevností" neúčelného použití — tedy kvalifikovaným, doloženým stavem, nikoli pouhou obavou plátce.
+
+**4. Subsumpce.** U doplatku na bydlení zákon přímou platbu pronajímateli výslovně dovoluje bez souhlasu příjemce — podmínkou je toliko účelnost (zajištění úhrady nákladů na bydlení); dluh na nájemném ji dokládá. U příspěvku na živobytí je naplněna hypotéza odst. 2: neúčelné použití nastalo v průběhu peněžité výplaty a je zjevné (sociální šetření, chybějící potraviny) — orgán proto dávku poskytne ve věcné formě, případně kumulativně ustanoví zvláštního příjemce.
+
+**5. Řešení.** Plátce začne doplatek na bydlení poukazovat přímo pronajímateli (popř. poskytovateli služeb či energií) — jde o změnu způsobu výplaty, nikoli o odnětí dávky. Příspěvek na živobytí druha převede zčásti nebo zcela do věcné formy (poukázky, přímý odběr zboží); slovo „poskytne" značí povinnost, nikoli úvahu. Obě opatření je vhodné odůvodnit konkrétními zjištěními pro případ přezkumu.
+
+**6. Varianty.** (1) Existovalo-li by jen nedoložené podezření z neúčelného použití, věcná forma příspěvku na živobytí by byla nezákonná — „zjevnost" by chyběla. (2) Bydlí-li příjemkyně v bytě vlastníka jednotky, který neplatí zálohy SVJ, považuje se pro účely přímé platby za poskytovatele služeb SVJ — plátce poukazuje platby přímo SVJ.
+
+#### G. Protiargumenty a rizika
+
+- *„Přímá platba pronajímateli bez souhlasu porušuje dispoziční právo příjemce."* Neutralizace: zákon ji výslovně připouští (odst. 3 věta druhá) a slouží primárnímu účelu dávky — stabilitě bydlení; dispozice příjemce není účelem dávky.
+- *„Věcná forma je stigmatizující a nepřiměřená."* Riziko tvrdosti reálné; neutralizace: podmínka zjevnosti a možnost kombinace s mírnějšími nástroji (částečná věcná forma, zvláštní příjemce) umožňují proporcionální postup, který musí orgán v odůvodnění prokázat.
+- Slabé místo: doplatek na bydlení nelze poskytnout věcně vůbec — při zneužívání dávky příjemcem je jediným nástrojem přímá platba; selže-li (např. pronajímatel odmítá součinnost), chybí záložní mechanismus.
+
+#### H. Praktický závěr
+
+Příspěvek na živobytí a mimořádná okamžitá pomoc mohou být poskytovány peněžně i věcně; doplatek na bydlení jen peněžně, avšak s možností přímé úhrady pronajímateli, poskytovateli služeb či energií bez souhlasu příjemce. Věcná forma příspěvku na živobytí je při zjevném neúčelném použití povinná.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Doložit „zjevnost" neúčelného použití před přechodem na věcnou formu.
+- [ ] U doplatku na bydlení zvolit přímou platbu správnému subjektu (pronajímatel / služby / energie / SVJ).
+- [ ] Zvážit kombinaci s ustanovením zvláštního příjemce dle § 40 odst. 2.
+- [ ] Odůvodnit změnu formy konkrétními skutkovými zjištěními.
+
+**Typicky rozhodné důkazy / podklady:** záznamy sociálního šetření, potvrzení o dluhu na nájemném a službách, doklady o platbách, vyjádření pronajímatele či SVJ.
 
 ---
 
@@ -226,6 +369,42 @@ U MOP přiznané z důvodu § 2 odst. 3 (neuhrazení mimořádných výdajů) lz
 
 Změní-li příjemce příspěvku na živobytí hlášený pobyt, dochází ke změně místní příslušnosti plátce dávky. Dosavadní plátce výplatu zastaví nejpozději do konce měsíce následujícího po měsíci, kdy se o změně pobytu dozvěděl, a předá spis (kopie podkladů) novému příslušnému orgánu. Tím zákon zajišťuje kontinuitu výplaty bez přerušení — nový plátce pokračuje od měsíční splátky následující po zastavení.
 
+#### F. Kazuistika
+
+**1. Modelová situace.** Pan B. pobírá příspěvek na živobytí ve výši 3 800 Kč osmý měsíc (v posledních 12 měsících celkem 8 měsíců). Plátce mu určil výplatu z 50 % poukázkami na nákup zboží. Pan B. namítá, že poukázky nemůže uplatnit v obci, kde bydlí, a žádá hotovost; současně doloží, že pečuje o svou matku, jíž byl přiznán příspěvek na péči ve stupni III. Důkazy: evidence doby pobírání dávky, rozhodnutí o příspěvku na péči matky, doklad o poskytování péče dle § 3 odst. 1 písm. a) bodu 5.
+
+**2. Právní otázka.** Je plátce povinen vyplácet panu B. 35–65 % příspěvku na živobytí poukázkami, ačkoli pan B. je pečující osobou, a jaký je prostor pro výjimku?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 43 odst. 5 písm. a) — povinný poukázkový podíl u příjemců pobírajících dávku déle než 6 měsíců v posledních 12 měsících a taxativní výjimky (částka do 500 Kč, pečující osoby, pobytové služby, celoměsíční ústavní péče, omezení svéprávnosti, PnP III/IV či věk nad 70 let, invalidita III. stupně, důvody hodné zvláštního zřetele).
+- *Související ustanovení téhož zákona:* § 43 odst. 1 (frekvence výplaty, možnost týdenní/denní výplaty), odst. 4 (taxativní způsoby výplaty), odst. 6 (změna pobytu a přechod plátce); § 42 (formy dávek); § 3 odst. 1 písm. a) bod 5 (osoby pečující).
+- *Související předpisy:* zákon č. 108/2006 Sb., o sociálních službách (příspěvek na péči, stupně závislosti).
+- *Judikatura:* k poukázkovému systému se opakovaně kriticky vyjadřoval veřejný ochránce práv (nedostupnost smluvních prodejen, důstojnost příjemců); správní praxe proto výjimku „důvodů hodných zvláštního zřetele" vykládá jako reálný korektiv, nikoli mrtvé ustanovení.
+
+**4. Subsumpce.** Pan B. pobírá dávku déle než 6 měsíců v posledních 12 měsících a dávka přesahuje 500 Kč — základní hypotéza povinného poukázkového podílu je naplněna. Současně však je osobou poskytující péči podle § 3 odst. 1 písm. a) bodu 5 (matka s PnP III) — naplňuje tedy výslovnou výjimku, při níž se povinný poukázkový podíl nepoužije. Nedostupnost prodejen by jinak byla posuzována jako důvod hodný zvláštního zřetele.
+
+**5. Řešení.** Plátce povinný poukázkový podíl neuplatní a dávku vyplatí v plné výši peněžně (převodem, hotovostně či poštovním poukazem dle odst. 4). Pokud by plátce výjimku ignoroval, lze se bránit námitkami a následně odvoláním proti oznámení/rozhodnutí o změně způsobu výplaty. Praktický krok: doložit pečovatelský vztah průběžně, neboť jeho zánik obnoví povinný poukázkový režim.
+
+**6. Varianty.** (1) Klesne-li příspěvek na živobytí pod 500 Kč, poukázkový podíl se neuplatní bez dalšího. (2) Přestěhuje-li se pan B. do jiného okresu, dosavadní plátce zastaví výplatu nejpozději do konce měsíce následujícího po měsíci, kdy se o změně dozvěděl, předá podklady a nový plátce naváže následující splátkou (odst. 6) — výplata nesmí být fakticky přerušena na déle.
+
+#### G. Protiargumenty a rizika
+
+- *„Povinné poukázky jsou paušální sankcí za dlouhodobé pobírání dávky."* Neutralizace: zákon obsahuje katalog výjimek a obecný korektiv důvodů hodných zvláštního zřetele; orgán je povinen individuální okolnosti zkoumat, jinak je rozhodnutí nepřezkoumatelné.
+- *„Rozpětí 35–65 % je libovůle plátce."* Riziko reálné — volbu konkrétního podílu musí plátce odůvodnit schopnostmi příjemce hospodařit (odst. 5 věta první); bez odůvodnění hrozí zrušení v přezkumu.
+- Slabé místo: u mimořádné okamžité pomoci dle § 2 odst. 5 je hotovost až poslední možností — orgán, který ji zvolí bez odůvodnění, zatěžuje rozhodnutí vadou; naopak přepjatý formalismus může zmařit bezodkladnost výplaty (odst. 3).
+
+#### H. Praktický závěr
+
+Výplata dávek sleduje měsíční rytmus (příspěvek „na který", doplatek „za který" měsíc náleží), MOP se vyplácí bezodkladně. U dlouhodobých příjemců příspěvku na živobytí je 35–65 % dávky povinně vypláceno poukázkami, neuplatní-li se některá z taxativních výjimek nebo důvody hodné zvláštního zřetele; způsob výplaty musí vždy odpovídat schopnosti příjemce hospodařit.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Spočítat dobu pobírání dávky v posledních 12 měsících (práh 6 měsíců).
+- [ ] Prověřit všechny výjimky z poukázkového podílu (500 Kč, péče, pobytové služby, svéprávnost, PnP III/IV, 70+, invalidita III, zvláštní zřetel).
+- [ ] Odůvodnit zvolený podíl poukázek i způsob výplaty.
+- [ ] Při změně pobytu příjemce zajistit předání podkladů a kontinuitu výplaty (odst. 6).
+
+**Typicky rozhodné důkazy / podklady:** evidence výplat dávky, rozhodnutí o příspěvku na péči či invaliditě, doklady o poskytování péče, doklad o věku, údaje o hlášeném pobytu.
+
 ---
 
 ### § 44 — Změna skutečností rozhodných pro nárok na dávku a její výši
@@ -269,6 +448,43 @@ Odst. 7 řeší situaci, kdy k novému posouzení došlo se zpožděním:
 
 Asymetrie (příznivá změna max. 3 měsíce zpětně; nepříznivá změna bez takového omezení, avšak s přeplatkovým mechanismem) je vědomou volbou zákonodárce: zákon zachovává odpovědnost příjemce za přeplatek zaviněný nepřesným hlášením (§ 51), avšak omezuje retroaktivní doplacení v zájmu fiskální předvídatelnosti.
 
+#### F. Kazuistika
+
+**1. Modelová situace.** Paní D., příjemkyně příspěvku na živobytí, nastoupila 15. dubna do zaměstnání; změnu oznámila orgánu 20. dubna (ve lhůtě dle § 49 odst. 2). První mzda jí byla vyplacena v květnu. Orgán dále v září zjistí, že již od června měla paní D. vyšší odůvodněné náklady na bydlení, pro něž jí měl být doplatek na bydlení zvýšen, avšak paní D. o zvýšení požádala až v září. Důkazy: pracovní smlouva, výplatní pásky, oznámení změny, doklady o nákladech na bydlení od června.
+
+**2. Právní otázka.** Od kterého okamžiku se promítne snížení (resp. odejmutí) příspěvku na živobytí po nástupu do zaměstnání a za jaké období lze zpětně zvýšit doplatek na bydlení?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 44 odst. 1–3 a 5 (prospektivní účinek změn od 1. dne následujícího měsíce), odst. 4 (kumulační práh 50 Kč), odst. 7 písm. a) (zpětné zvýšení max. 3 měsíce), písm. b) (odejmutí/snížení po vyplaceném období).
+- *Související ustanovení téhož zákona:* § 49 odst. 2 písm. a) (8denní ohlašovací povinnost), § 51 (odpovědnost za přeplatek), § 45 (odlišný režim dávky „neprávem" přiznané — 3 roky), § 9 a násl. (rozhodný příjem).
+- *Související předpisy:* zákon č. 110/2006 Sb. (započitatelné příjmy); správní řád (oznámení změny výše dávky).
+- *Judikatura:* NSS k sociálním dávkám konstantně rozlišuje změnu skutkových okolností (prospektivní přepočet dle § 44) od původní nezákonnosti rozhodnutí (retroaktivní korekce dle § 45); záměna obou režimů je důvodem zrušení rozhodnutí.
+
+**4. Subsumpce.** Nástup do zaměstnání je změnou skutečností rozhodných pro nárok/výši; rozhodné je, kdy se změna projeví v započitatelném příjmu (mzda vyplacená v květnu). Snížení či odejmutí se provede od 1. dne měsíce následujícího po měsíci, v němž změna nastala. U doplatku na bydlení jde o změnu odůvodňující zvýšení — orgán je však limitován: zpětně lze zvýšit nejvýše za 3 měsíce ode dne, kdy o zvýšení paní D. požádala (žádost v září → doplatek nejdříve od června). Kumulační práh 50 Kč se uplatní jen u bagatelních změn výše.
+
+**5. Řešení.** Orgán sníží/odejme příspěvek na živobytí prospektivně od 1. dne měsíce následujícího po měsíci změny; protože paní D. změnu řádně ohlásila, přeplatek dle § 51 jí zásadně nevznikne (chybí subjektivní prvek). Doplatek na bydlení zvýší zpětně maximálně za 3 měsíce před zářijovou žádostí. Praktické kroky: písemné oznámení o změně výše dávky, poučení o doplatku, kontrola kumulace bagatelních změn.
+
+**6. Varianty.** (1) Kdyby paní D. nástup do zaměstnání zatajila a orgán jej zjistil až po měsících, snížení by se provedlo rovněž od rozhodného měsíce, avšak vyplacené částky by tvořily přeplatek dle § 51 odst. 1 (nepravdivé/neúplné údaje). (2) Kdyby šlo o chybu orgánu (např. nesprávné započtení příjmu od počátku), uplatnil by se § 45 s 3letým limitem, nikoli § 44 odst. 7 s limitem 3 měsíců.
+
+#### G. Protiargumenty a rizika
+
+- *„Asymetrie odst. 7 (zvýšení max. 3 měsíce zpět, snížení bez limitu) porušuje rovnost."* Neutralizace: jde o vědomou volbu zákonodárce — fiskální předvídatelnost a motivace příjemce změny hlásit; snížení je navíc korigováno subjektivní odpovědností za přeplatek (§ 51), takže dobrověrný příjemce vrací jen výjimečně.
+- *„Změna nastala již podpisem pracovní smlouvy, nikoli výplatou mzdy."* Sporný okamžik „změny" u příjmů; neutralizace: rozhodný je vliv na započitatelný příjem v rozhodném období — orgán musí okamžik změny přesně identifikovat a odůvodnit, jinak je přepočet napadnutelný.
+- Slabé místo: kumulace bagatelních změn dle odst. 4 je administrativně náročná a chybovost při jejím vedení může založit dodatečné přeplatky či nedoplatky.
+
+#### H. Praktický závěr
+
+Změny rozhodných skutečností se promítají vždy prospektivně od 1. dne následujícího měsíce; změny výše do 50 Kč se kumulují. Zpětné zvýšení dávky je omezeno 3 měsíci od zjištění či žádosti, zpětné snížení se provádí až po vyplaceném období s případnou odpovědností za přeplatek.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Určit přesný měsíc, v němž změna nastala (a její vliv na rozhodný příjem).
+- [ ] Aplikovat prospektivní pravidlo (1. den následujícího měsíce).
+- [ ] U bagatelních změn vést kumulaci do prahu 50 Kč.
+- [ ] U zpětných korekcí rozlišit § 44 odst. 7 (3 měsíce) a § 45 (3 roky — původní nezákonnost).
+- [ ] Posoudit vznik přeplatku dle § 51 (subjektivní stránka).
+
+**Typicky rozhodné důkazy / podklady:** oznámení změny s datem doručení, pracovní smlouva a výplatní pásky, doklady o nákladech na bydlení, evidence kumulovaných změn výše dávky.
+
 ---
 
 ### § 45 — Dávka neprávem přiznaná nebo nepřiznaná
@@ -309,6 +525,42 @@ Zákon chrání příjemce tím, že doplatek se přiznává **ode dne, od něho
 
 Odst. 2 řeší zrcadlovou situaci — dávka byla přiznána a vyplácena neprávem nebo ve vyšší částce. Odejmutí nebo snížení nastává **ode dne následujícího po uplynutí již vyplaceného období**, aby nedocházelo k situaci, kdy příjemce musí vrátit dávku, která mu již byla vyplacena formálně správně; přeplatek za minulé období řeší § 51.
 
+#### F. Kazuistika
+
+**1. Modelová situace.** Orgán pomoci v hmotné nouzi v roce 2023 při výpočtu příspěvku na živobytí pana T. chybně započetl jako příjem i částku, která se podle zákona nezapočítává, a dávku přiznal o 900 Kč měsíčně nižší. Pan T. chybu odhalil v březnu 2026 při konzultaci s právní poradnou a požádal o doplacení od roku 2023. Důkazy: původní rozhodnutí a výpočtové listy, doklady o příjmech za rozhodná období, žádost o doplacení s datem podání.
+
+**2. Právní otázka.** Za jaké období náleží panu T. doplatek dávky přiznané neprávem v nižší částce, požádal-li o nápravu až po téměř třech letech?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 45 odst. 1 písm. a) (dávka neprávem přiznaná v nižší částce — přiznání/zvýšení ode dne, od něhož náleží, max. 3 roky zpětně od zjištění či žádosti); odst. 2 (zrcadlový režim dávky neprávem vyplácené).
+- *Související ustanovení téhož zákona:* § 44 odst. 7 písm. a) (odlišný 3měsíční limit pro běžné nové posouzení), § 47 odst. 2 (3letý zánik nároku na výplatu), § 51 (přeplatek při dávce neprávem vyšší).
+- *Související předpisy:* správní řád (přezkumné řízení, obnova řízení — § 45 PHN je vůči nim speciálním, jednodušším nástrojem nápravy).
+- *Judikatura:* NSS k obdobným konstrukcím v dávkovém právu (státní sociální podpora) dovozuje, že „neprávem" znamená objektivní rozpor se zákonem v době rozhodování — bez ohledu na zavinění orgánu či příjemce; náprava dle tohoto ustanovení nevyžaduje formální zrušení původního rozhodnutí.
+
+**4. Subsumpce.** Dávka byla přiznána v nižší částce, než v jaké náležela — objektivní nezákonnost od počátku (chyba výpočtu), nikoli pozdější změna skutečností; věc tedy spadá pod § 45 odst. 1, nikoli pod § 44 odst. 7. Doplatek náleží ode dne, od něhož dávka ve správné výši náležela, avšak nejvýše 3 roky zpětně ode dne žádosti pana T. (březen 2026 → doplatek od března 2023). Období před tímto limitem je ztraceno.
+
+**5. Řešení.** Orgán dávku zpětně zvýší a doplatí rozdíl 900 Kč měsíčně za 3 roky před podáním žádosti (resp. od pozdějšího data, od něhož nesprávnost trvala). Praktické kroky: přesně vyčíslit správnou výši za každý měsíc, vydat rozhodnutí o doplatku, poučit o opravných prostředcích. Riziko: orgán může tvrdit, že šlo o novou skutečnost (režim § 44 odst. 7, jen 3 měsíce) — klient musí prokázat, že chyba existovala již v původním rozhodnutí.
+
+**6. Varianty.** (1) Zjistil-li by chybu sám orgán již v lednu 2025, běží 3letý limit od tohoto zjištění — doplatek od ledna 2022. (2) Byla-li by dávka naopak neprávem vyšší, orgán ji sníží až od období navazujícího na již vyplacené splátky (odst. 2); vrácení vyplacených částek by připadalo v úvahu jen při subjektivní odpovědnosti dle § 51.
+
+#### G. Protiargumenty a rizika
+
+- *„Jde o nové posouzení dle § 44 odst. 7, doplatek max. 3 měsíce."* Nejčastější obrana orgánu; neutralizace: rozhodující je, zda nesprávnost existovala již v okamžiku původního rozhodnutí (pak § 45 — „neprávem"), nebo nastala později změnou okolností (pak § 44). Důkaz původní chyby nese žadatel.
+- *„Po letech nelze rozhodné skutečnosti spolehlivě zjistit."* Riziko důkazní nouze reálné; neutralizace: podklady jsou v IS pomoci v hmotné nouzi archivovány 15 let (§ 52 odst. 4) — žadatel může navrhnout důkaz správním spisem.
+- Slabé místo: souběh limitů § 45 odst. 1 (3 roky) a § 47 odst. 2 (zánik nároku na výplatu po 3 letech) není výslovně řešen; v praxi oba vedou k témuž horizontu, ale odlišný počátek běhu může působit výkladové spory.
+
+#### H. Praktický závěr
+
+§ 45 umožňuje napravit původní nezákonnost dávkového rozhodnutí: ve prospěch příjemce až 3 roky zpětně od zjištění či žádosti, v neprospěch příjemce jen do budoucna (od období po vyplacených splátkách), s případným přeplatkem dle § 51. Klíčové je odlišit původní chybu („neprávem") od pozdější změny skutečností (§ 44).
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Určit, zda nesprávnost existovala již při původním rozhodnutí (§ 45), nebo nastala později (§ 44).
+- [ ] Identifikovat den zjištění orgánem / den žádosti a od něj počítat 3letý limit.
+- [ ] Vyčíslit správnou výši dávky za každý dotčený měsíc.
+- [ ] U dávky neprávem vyšší zkoumat podmínky přeplatku dle § 51 samostatně.
+
+**Typicky rozhodné důkazy / podklady:** původní rozhodnutí a výpočtové listy, správní spis (archivace v IS), doklady o příjmech a nákladech za rozhodná období, žádost o doplacení s prokazatelným datem.
+
 ---
 
 ### § 46 — Přechod nároku na dávky při úmrtí žadatele nebo příjemce
@@ -341,6 +593,43 @@ Zemře-li příjemce, nastávají dvě fáze: nejprve vyplacení dosud splatnýc
 
 Neexistují-li žádné společně posuzované osoby, nárok smrtí příjemce zaniká. Dávka je ryze osobní — nelze ji nárokovat pro samotný pozůstalostní zájem.
 
+#### F. Kazuistika
+
+**1. Modelová situace.** Pan R., příjemce příspěvku na živobytí pro tříčlennou domácnost (manželka 62 let, syn 28 let), zemřel 10. května; květnová splátka dávky mu již nebyla vyplacena. Notář projednávající pozůstalost se dotazuje, zda nevyplacená dávka patří do dědictví; manželka i syn chtějí v pobírání dávky pokračovat. Důkazy: úmrtní list, rozhodnutí o přiznání dávky, doklad o okruhu společně posuzovaných osob, případná dohoda pozůstalých.
+
+**2. Právní otázka.** Komu se vyplatí splatná, do dne smrti nevyplacená částka dávky a kdo a za jakých podmínek pokračuje v pobírání dávky — a spadá nárok do dědictví?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 46 odst. 2 (výplata splatných částek nejstarší společně posuzované osobě a následný přechod nároku s jejím souhlasem), odst. 3 (vyloučení z dědictví), odst. 1 (úmrtí žadatele v průběhu řízení), odst. 4 (zánik nároku bez společně posuzovaných osob).
+- *Související ustanovení téhož zákona:* § 2 odst. 1 (okruh společně posuzovaných osob), § 46a (obdobný přechod za života příjemce), § 40 (nový příjemce dávky).
+- *Související předpisy:* § 1475 a násl. občanského zákoníku (pozůstalost — dávky PHN do ní ex lege nepatří); zákon č. 292/2013 Sb. (řízení o pozůstalosti).
+- *Judikatura:* civilní soudy u obdobných sociálních dávek konstantně uzavírají, že zákonný přechod nároku na vyjmenované osoby vylučuje projednání v pozůstalosti — notář takové částky do soupisu pozůstalostního majetku nezahrnuje.
+
+**4. Subsumpce.** Dávka byla přiznána před smrtí příjemce → splatné nevyplacené částky (květen) se vyplatí nejstarší společně posuzované osobě — manželce (62 let je více než 28), nedohodnou-li se s synem jinak. Nárok na dávku do budoucna přechází na manželku jen s jejím souhlasem. Odst. 3 vylučuje zařazení do dědictví — notář částku neprojednává. Podmínka existence společně posuzovaných osob (odst. 4) je splněna.
+
+**5. Řešení.** Orgán vyplatí květnovou splátku manželce; vysloví-li souhlas, přejde na ni nárok na dávku a stane se příjemcem. Není třeba podávat novou žádost — jde o zákonný přechod zachovávající kontinuitu. Praktické kroky: doložit úmrtí, ověřit okruh společně posuzovaných osob ke dni smrti, zaznamenat souhlas (případně odlišnou dohodu pozůstalých), nově posoudit výši dávky pro zbylou domácnost.
+
+**6. Varianty.** (1) Žil-li by pan R. sám, nárok i nárok na výplatu jeho smrtí zaniká (odst. 4) — nevyplacené částky nedostane nikdo, ani dědicové. (2) Zemřel-li by již jako žadatel před rozhodnutím, do řízení by namísto něj vstoupila manželka jako nejstarší společně posuzovaná osoba (odst. 1) a řízení by pokračovalo bez přerušení.
+
+#### G. Protiargumenty a rizika
+
+- *„Nevyplacená dávka je majetkovým právem zůstavitele a patří dědicům."* Neutralizace: odst. 3 výslovně vylučuje nároky z dědictví; dávka je vázána na sociální situaci domácnosti, nikoli na osobu zůstavitele jako majetková hodnota — přechod na společně posuzované osoby je speciální zákonnou sukcesí.
+- *„Kritérium nejstarší osoby je arbitrární — vhodnější by byl skutečný hospodář domácnosti."* Riziko praktické; neutralizace: zákon připouští odchylnou dohodu společně posuzovaných osob, která má přednost — orgán by měl na možnost dohody aktivně upozornit.
+- Slabé místo: zákon neřeší lhůtu ani formu souhlasu s přechodem nároku (odst. 2 věta druhá); do vyslovení souhlasu panuje nejistota o osobě příjemce — vhodné je vyžádat souhlas písemně bezodkladně.
+
+#### H. Praktický závěr
+
+Při úmrtí příjemce se splatné nevyplacené částky vyplatí nejstarší společně posuzované osobě (nedohodnou-li se jinak) a nárok na dávku na ni se souhlasem přechází; dávky nejsou předmětem dědictví a bez společně posuzovaných osob nárok zaniká. V řízení o žádosti nastupuje nejstarší společně posuzovaná osoba jako účastník.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Zjistit okruh společně posuzovaných osob ke dni smrti a určit nejstarší z nich.
+- [ ] Ověřit existenci dohody o jiné nastupující osobě.
+- [ ] Vyžádat písemný souhlas s přechodem nároku do budoucna.
+- [ ] Neprojednávat dávky v pozůstalosti (informovat notáře o § 46 odst. 3).
+- [ ] Nově posoudit výši dávky pro změněnou domácnost (§ 44 odst. 5).
+
+**Typicky rozhodné důkazy / podklady:** úmrtní list, rozhodnutí o dávce, evidence společně posuzovaných osob, dohoda pozůstalých či souhlas nastupující osoby.
+
 ---
 
 ### § 46a — Přechod nároku na opakující se dávky při ztrátě podmínky nároku dosavadního příjemce
@@ -362,6 +651,43 @@ Podmínky přechodu: dosavadní příjemce přestal splňovat podmínky; existuj
 #### Speciální pravidlo pro doplatek na bydlení (odst. 2)
 
 U doplatku na bydlení zákon finguje, že nový příjemce má tentýž právní vztah k bydlení jako dosavadní příjemce. Fikce se neuplatní, pokud dosavadní příjemce svůj právní vztah k bytu již pozbyl.
+
+#### F. Kazuistika
+
+**1. Modelová situace.** Pan M. je příjemcem doplatku na bydlení; nájemní smlouva k bytu zní výlučně na něj. V září nastoupil do dobře placeného zaměstnání a přestal splňovat podmínky nároku. V bytě s ním nadále žije jeho matka (58 let) a nezletilá dcera, které v hmotné nouzi zůstávají. Matka souhlasí s převzetím dávky. Důkazy: doklad o příjmu pana M., potvrzení o společném soužití, nájemní smlouva, písemný souhlas matky.
+
+**2. Právní otázka.** Přechází nárok na doplatek na bydlení na matku, ačkoli nemá vlastní právní titul k bytu, a za jakých podmínek?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 46a odst. 1 (přechod opakující se dávky na nejstarší spolužijící společně posuzovanou osobu s jejím souhlasem), odst. 2 (fikce právního vztahu k bytu pro účely doplatku na bydlení; výjimka při pozbytí vztahu dosavadním příjemcem).
+- *Související ustanovení téhož zákona:* § 46 (přechod při úmrtí — paralelní konstrukce), § 33 a násl. (podmínky doplatku na bydlení, zejm. právní titul k bydlení), § 44 odst. 5 (nové posouzení při změně okruhu osob), § 2 odst. 1 (společně posuzované osoby).
+- *Související předpisy:* občanský zákoník (nájem bytu — odvozený titul členů domácnosti).
+- *Judikatura:* specifická judikatura k § 46a v komentáři citována není; konstrukce zákonné fikce právního vztahu je výkladově samonosná a správní praxe ji aplikuje doslovně.
+
+**4. Subsumpce.** Dosavadní příjemce přestal plnit podmínky nároku (příjem ze zaměstnání) — hypotéza odst. 1 naplněna. Matka je nejstarší společně posuzovanou osobou, která s příjemcem žije (skutečné soužití, nikoli jen formální posuzování), a souhlas vyslovila. U doplatku na bydlení by jinak chyběl její právní titul k bytu — odst. 2 však finguje, že nájemní vztah pana M. svědčí pro účely dávky i jí. Fikce platí, dokud pan M. nájemní vztah nepozbyl.
+
+**5. Řešení.** Nárok přechází na matku bez nové žádosti; orgán nově posoudí výši dávky pro domácnost (pan M. se svým příjmem zůstává společně posuzovanou osobou, což nárok reálně ovlivní či vyloučí — přechod má význam zejména tam, kde se okruh osob současně mění). Praktické kroky: písemný souhlas matky, doložení trvajícího nájemního vztahu pana M., přepočet dávky dle § 44 odst. 5.
+
+**6. Varianty.** (1) Vypoví-li pan M. nájemní smlouvu a odstěhuje se, fikce odst. 2 se neuplatní — matka musí získat vlastní právní titul k bytu (novou nájemní smlouvu) a podat novou žádost; kontinuita dávky není zaručena. (2) Odmítne-li matka souhlas, nárok nepřechází a dávka zaniká; ostatním osobám zbývá nová žádost s novým posouzením.
+
+#### G. Protiargumenty a rizika
+
+- *„Fikce právního vztahu obchází podmínky doplatku na bydlení."* Neutralizace: fikce je výslovná, účelově omezená („pro účely pobírání této dávky") a podmíněná trváním titulu dosavadního příjemce — nejde o obecné založení užívacího práva.
+- *„Podmínka ‚žije s dosavadním příjemcem' je u příjemce, který domácnost opouští, absurdní."* Výkladová slabina: rozhodné je soužití v okamžiku přechodu nároku; opustí-li příjemce domácnost i právní vztah k bytu, nastupuje výjimka odst. 2 věty druhé a přechod se u doplatku na bydlení neuplatní.
+- Slabé místo: zákon neřeší, jak se přechod promítne do výše dávky, zůstává-li bývalý příjemce s novým příjmem v okruhu společně posuzovaných osob — hrozí, že přechod bude formální a dávka po přepočtu zanikne.
+
+#### H. Praktický závěr
+
+Ztratí-li dosavadní příjemce podmínky nároku na opakující se dávku, přechází nárok na nejstarší spolužijící společně posuzovanou osobu, která s tím souhlasí; u doplatku na bydlení jí svědčí fikce právního vztahu k bytu, dokud jej dosavadní příjemce nepozbyl. Přechod zachovává kontinuitu dávky bez nového řízení, výše se však nově posoudí.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Ověřit ztrátu podmínek u dosavadního příjemce a její okamžik.
+- [ ] Určit nejstarší skutečně spolužijící společně posuzovanou osobu.
+- [ ] Zajistit její písemný souhlas s přechodem.
+- [ ] U doplatku na bydlení ověřit trvání právního vztahu dosavadního příjemce k bytu.
+- [ ] Provést nové posouzení výše dávky (§ 44 odst. 5).
+
+**Typicky rozhodné důkazy / podklady:** doklady o příjmu dosavadního příjemce, potvrzení o společném soužití, nájemní smlouva či jiný titul k bydlení, písemný souhlas nastupující osoby.
 
 ---
 
@@ -386,6 +712,42 @@ U doplatku na bydlení zákon finguje, že nový příjemce má tentýž právn�
 #### Stavení 3leté lhůty
 
 Lhůta neběží po dobu řízení o dávce a po dobu, kdy osoba, jež musí mít opatrovníka, opatrovníka nemá — ochrana osob bez plné procesní způsobilosti.
+
+#### F. Kazuistika
+
+**1. Modelová situace.** Paní O. trpí závažnou duševní poruchou; soud jí omezil svéprávnost, avšak opatrovník jí byl ustanoven až po dvou letech průtahů. V mezidobí jí byl přiznán příspěvek na živobytí, splátky za období leden 2022 – prosinec 2022 však fakticky vyplaceny nebyly. V dubnu 2026 nový opatrovník žádá doplacení všech dlužných splátek. Důkazy: rozhodnutí o přiznání dávky, výplatní evidence, rozhodnutí soudu o omezení svéprávnosti a o ustanovení opatrovníka s daty.
+
+**2. Právní otázka.** Zanikl nárok na výplatu splátek za rok 2022 uplynutím tří let, anebo lhůta po dobu absence opatrovníka neběžela?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 47 odst. 1 (hmotněprávní nárok nezaniká uplynutím času), odst. 2 (zánik nároku na výplatu po 3 letech ode dne, za který dávka náleží; stavení lhůty po dobu řízení o dávce a po dobu, kdy osoba, která musí mít opatrovníka, jej nemá).
+- *Související ustanovení téhož zákona:* § 45 odst. 1 (3letý limit zpětné nápravy dávky neprávem nepřiznané), § 44 odst. 7 (3měsíční limit běžného přehodnocení), § 46 (přechod nároku).
+- *Související předpisy:* občanský zákoník (opatrovnictví člověka s omezenou svéprávností); správní řád (řízení o dávce — doba řízení staví lhůtu).
+- *Judikatura:* NSS u prekluzivních lhůt v sociálním zabezpečení zdůrazňuje jejich ochrannou funkci vůči osobám bez procesní způsobilosti — ustanovení o stavení lhůt se vykládají ve prospěch těchto osob.
+
+**4. Subsumpce.** Hmotněprávní nárok paní O. nezanikl (odst. 1). Nárok na výplatu jednotlivých splátek zaniká po 3 letech ode dne, za který náležejí — splátky za 2022 by při běžném běhu lhůty byly v dubnu 2026 zčásti prekludovány. Paní O. však byla osobou, která musí mít opatrovníka, a po dobu, kdy ustanoven nebyl, lhůta neběžela — o tuto dobu se konec lhůty posouvá. Sporné může být přesné vymezení doby, po kterou „musela mít" opatrovníka (od kdy potřeba objektivně existovala).
+
+**5. Řešení.** Orgán doplatí splátky, u nichž 3letá lhůta — po odečtení doby stavení — dosud neuplynula; při dvouletém stavení budou pokryty všechny splátky za rok 2022. Praktické kroky: doložit rozhodnutí soudu s daty, vyčíslit běh a stavení lhůty po jednotlivých splátkách (lhůta běží ke každému dni, za který dávka náleží, samostatně), podat žádost o výplatu bezodkladně.
+
+**6. Varianty.** (1) Kdyby paní O. opatrovníka měla po celou dobu a o výplatu nepožádala, splátky starší 3 let by byly nenávratně prekludovány — hmotněprávní nárok by formálně trval, ale byl by nevymahatelný. (2) Probíhalo-li by o dávce řízení (např. odvolací), lhůta by po jeho dobu rovněž neběžela.
+
+#### G. Protiargumenty a rizika
+
+- *„Imprescriptibilita nároku je iluzorní, když výplata po 3 letech zaniká."* Zčásti pravdivé; neutralizace: rozlišení má praktický význam — nárok lze kdykoli deklarovat a navázat na něj výplatu do budoucna i za poslední 3 roky; zaniká jen starší výplatní složka.
+- *„Stavení lhůty vyžaduje formální zjištění, že osoba ‚musí mít' opatrovníka."* Riziko sporu o počátek stavení: orgán může tvrdit, že povinnost mít opatrovníka vznikla až rozhodnutím soudu; obrana: rozhodné je objektivní naplnění podmínek, jinak by ochrana nejzranitelnějších selhala právě v době, kdy je nejpotřebnější.
+- Slabé místo: zákon nestanoví, jak se stavení prokazuje v dávkovém spise — bez podkladů ze soudního řízení hrozí důkazní nouze.
+
+#### H. Praktický závěr
+
+Hmotněprávní nárok na dávku časem nezaniká; nárok na výplatu jednotlivých splátek zaniká po 3 letech ode dne, za který náležejí. Lhůta neběží po dobu řízení o dávce a po dobu, kdy osoba vyžadující opatrovníka opatrovníka neměla — počítá se ke každé splátce zvlášť.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Rozlišit nárok na dávku (netrvá-li prekluze) a nárok na výplatu (3 roky).
+- [ ] Počítat lhůtu samostatně ke každému dni/měsíci, za který dávka náleží.
+- [ ] Zjistit doby stavení (řízení o dávce, absence opatrovníka) a doložit je.
+- [ ] Uplatnit výplatu bezodkladně po odpadnutí překážky.
+
+**Typicky rozhodné důkazy / podklady:** rozhodnutí o přiznání dávky, výplatní evidence, soudní rozhodnutí o svéprávnosti a opatrovnictví s daty právní moci, spisová dokumentace o průběhu řízení.
 
 ---
 
@@ -413,6 +775,43 @@ Lhůta neběží po dobu řízení o dávce a po dobu, kdy osoba, jež musí mí
 4. **Imunita vůči exekuci (odst. 4)** — dávky jsou v zásadě vyloučeny z výkonu rozhodnutí; zákon výslovně stanoví výjimku pro srážky k vymáhání přeplatku dle § 51 odst. 6.
 
 Tato ochrana je koherentní s obecným zákazem exekuce takových pohledávek dle § 322 odst. 1 písm. a) OSŘ.
+
+#### F. Kazuistika
+
+**1. Modelová situace.** Pan Z., příjemce příspěvku na živobytí, má vůči nebankovní společnosti dluh z úvěru. Exekutor přikázal pohledávku z jeho bankovního účtu, na který je dávka zasílána, a banka zůstatek včetně právě připsané dávky zablokovala. Věřitel dříve panu Z. rovněž předložil k podpisu „dohodu o postoupení nároku na dávky" jako zajištění dluhu. Důkazy: exekuční příkaz, výpis z účtu prokazující původ připsaných prostředků (platby od Úřadu práce), text dohody s věřitelem.
+
+**2. Právní otázka.** Lze dávku pomoci v hmotné nouzi postihnout exekucí přikázáním pohledávky z účtu a je dohoda o postoupení nároku na dávku platná?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 48 odst. 1 (zákaz postoupení), odst. 2 (zákaz zastavení), odst. 3 (zákaz dohod o srážkách), odst. 4 (vyloučení z výkonu rozhodnutí, není-li stanoveno jinak).
+- *Související ustanovení téhož zákona:* § 51 odst. 6 (výslovná výjimka — srážky k úhradě přeplatku na dávce).
+- *Související předpisy:* § 317 odst. 2 OSŘ (výkonu rozhodnutí nepodléhají mj. dávky pomoci v hmotné nouzi), § 304b OSŘ (chráněný zůstatek na účtu), § 322 OSŘ; občanský zákoník (absolutní neplatnost právního jednání odporujícího zákonu).
+- *Judikatura:* Nejvyšší soud k postižení účtu konstantně judikuje, že přikázáním pohledávky z účtu se postihuje pohledávka povinného za bankou, nikoli „dávka" jako taková — ochrana se proto musí uplatnit návrhem na zastavení exekuce ohledně prostředků, jejichž dávkový původ povinný prokáže, případně institutem chráněného účtu.
+
+**4. Subsumpce.** Dohoda o postoupení nároku na dávku je přímo zakázána (odst. 1) — je absolutně neplatná, stejně jako zastavení nároku či dohoda o srážkách. Exekuční postih: dávka sama výkonu rozhodnutí nepodléhá (odst. 4, § 317 odst. 2 OSŘ); po připsání na účet se však formálně stává součástí pohledávky z účtu — pan Z. musí dávkový původ prostředků aktivně uplatnit. Výjimkou z ochrany je pouze srážka k vymožení přeplatku dle § 51 odst. 6.
+
+**5. Řešení.** Pan Z. podá návrh na (částečné) zastavení exekuce ohledně prostředků pocházejících z dávek a doloží jejich původ výpisem; souběžně může zřídit chráněný účet dle § 304b a násl. OSŘ, na nějž budou dávky poukazovány. Dohodu s věřitelem lze ignorovat jako neplatnou; plnění z ní lze požadovat zpět. Praktický krok do budoucna: zvážit výplatu poštovním poukazem či v hotovosti, aby se prostředky nemísily na postiženém účtu.
+
+**6. Varianty.** (1) Vymáhá-li sám orgán pomoci v hmotné nouzi přeplatek na dávce, smí srážet z běžně vyplácené dávky (§ 51 odst. 6) — ochrana § 48 se neuplatní, musí však zůstat existenční minimum. (2) Smísí-li se na účtu dávky se mzdou a jinými příjmy, důkaz původu se komplikuje — soudy vyžadují identifikovatelnost dávkových plateb (variabilní symboly, pravidelnost, výpisy).
+
+#### G. Protiargumenty a rizika
+
+- *„Po připsání na účet jde o běžnou pohledávku za bankou, ochrana dávky zanikla."* Formálně správná teze; neutralizace: účel § 48 a § 317 odst. 2 OSŘ by byl zmařen — judikatura i praxe poskytují ochranu cestou zastavení exekuce a chráněného účtu, povinný však musí být procesně aktivní.
+- *„Zákazy dle § 48 omezují smluvní svobodu příjemce."* Neutralizace: dávky zajišťují existenční minimum z veřejných prostředků; jejich vyvázání z dispozice věřitelů je legitimním veřejným zájmem a ochranou samotného účelu dávky.
+- Slabé místo: ochrana je závislá na důkazu původu prostředků a na rychlosti reakce povinného — bez právní pomoci bývá fakticky neúčinná.
+
+#### H. Praktický závěr
+
+Nároky na dávky PHN nelze postoupit, zastavit ani podrobit dohodě o srážkách a dávky nepodléhají výkonu rozhodnutí; jedinou zákonnou výjimkou jsou srážky k úhradě přeplatku dle § 51 odst. 6. Po připsání na účet je třeba ochranu aktivně uplatnit (zastavení exekuce, chráněný účet).
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Identifikovat, zda je postihována dávka, nebo pohledávka z účtu s dávkovým původem.
+- [ ] Podat návrh na zastavení exekuce a doložit původ prostředků.
+- [ ] Zvážit chráněný účet či jiný způsob výplaty (hotovost, poukaz).
+- [ ] Posoudit neplatnost dispozic s nárokem (postoupení, zástava, srážková dohoda).
+- [ ] Odlišit přípustné srážky přeplatku dle § 51 odst. 6.
+
+**Typicky rozhodné důkazy / podklady:** exekuční příkaz, výpisy z účtu s identifikací plateb od plátce dávky, rozhodnutí o přiznání dávky, smluvní dokumentace s věřitelem.
 
 ---
 
@@ -470,6 +869,43 @@ Nesplnění povinností dle odst. 1–4 je spojeno se dvěma druhy sankcí:
 - **Správní procesní sankce** (odst. 5): zamítnutí žádosti, zastavení výplaty nebo odejmutí dávky — vždy po předchozím upozornění orgánu,
 - **Pořádková pokuta** (odst. 6): až 10 000 Kč za porušení povinností; nelze ji uložit, vznikla-li příjemci povinnost uhradit přeplatek za tutéž věc (zákaz dvojího postihu).
 
+#### F. Kazuistika
+
+**1. Modelová situace.** Pan U., příjemce příspěvku na živobytí, nastoupil 1. června na dohodu o provedení práce, avšak orgánu pomoci v hmotné nouzi to oznámil až 15. srpna — po výzvě, kterou orgán vydal poté, co příjem zjistil z údajů ČSSZ. Mezitím byla dávka dva měsíce vyplácena v nezměněné výši. Společně posuzovaná družka o brigádě věděla a v prohlášení o příjmech ji rovněž neuvedla. Důkazy: dohoda o provedení práce, výplatní doklady, podaná prohlášení, výzva orgánu a doručenky.
+
+**2. Právní otázka.** Jaké sankce přicházejí v úvahu za porušení 8denní ohlašovací povinnosti — odejmutí dávky, přeplatek, pořádková pokuta — a lze je kumulovat?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 49 odst. 2 písm. a) (oznámení změn do 8 dnů), odst. 3–4 (povinnosti společně posuzované osoby), odst. 5 (zamítnutí žádosti, zastavení výplaty, odejmutí dávky po předchozím upozornění), odst. 6 (pořádková pokuta do 10 000 Kč; zákaz jejího uložení, vznikla-li povinnost uhradit přeplatek).
+- *Související ustanovení téhož zákona:* § 51 odst. 1 a 2 (přeplatek z nepravdivých/neúplných údajů; odpovědnost společně posuzované osoby), § 44 odst. 1 (odejmutí od následujícího měsíce), § 50 (ověřování údajů u třetích osob).
+- *Související předpisy:* správní řád (výzva, upozornění, doručování); zákon č. 250/2016 Sb. (pořádková pokuta není přestupkem — odlišný režim).
+- *Judikatura:* NSS k procesním sankcím v dávkových systémech vyžaduje, aby odejmutí dávky pro nesoučinnost předcházelo prokazatelné upozornění s poučením o následcích; bez něj je rozhodnutí nezákonné.
+
+**4. Subsumpce.** Pan U. porušil povinnost dle odst. 2 písm. a) (oznámení až po 2,5 měsíce); družka porušila odst. 3 písm. b). Vyplacené částky za období po změně jsou přeplatkem dle § 51 odst. 1 (zamlčení údajů, musel předpokládat neoprávněnost) — odpovědnost družky dle § 51 odst. 2, solidárně dle § 51 odst. 4. Pořádkovou pokutu dle odst. 6 uložit nelze, protože vznikla povinnost uhradit přeplatek (zákaz dvojího postihu). Odejmutí či zastavení výplaty dle odst. 5 je namístě jen při trvající nesoučinnosti po upozornění.
+
+**5. Řešení.** Orgán nově posoudí dávku od měsíce následujícího po změně (§ 44), rozhodne o povinnosti vrátit přeplatek (§ 51) a pokutu neuloží. Dávku samotnou neodejme, jestliže pan U. po výzvě skutečnosti doložil — sankce odst. 5 je nástrojem vynucení součinnosti, nikoli trestem za minulost. Obrana příjemce: zpochybnit subjektivní stránku přeplatku (např. nejasnost, zda DPP měla vliv na výši dávky) — pak by přicházela v úvahu pořádková pokuta.
+
+**6. Varianty.** (1) Nesplní-li pan U. ani po upozornění výzvu k osvědčení skutečností a přeplatek nevznikne (dávka byla správně), orgán může zastavit výplatu či dávku odejmout a uložit pořádkovou pokutu do 10 000 Kč. (2) Odmítne-li součinnost pouze družka, orgán ji vyzve s 8denní lhůtou; marné uplynutí může vést k zastavení výplaty celé dávky — tvrdost dopadající na celou domácnost.
+
+#### G. Protiargumenty a rizika
+
+- *„Odejmutí dávky za formální prodlení s oznámením je nepřiměřené."* Neutralizace: odst. 5 je fakultativní („může") a podmíněný předchozím upozorněním; orgán musí volit nejmírnější účinný prostředek — primárně přepočet a přeplatek, nikoli odejmutí.
+- *„Zákaz souběhu pokuty a přeplatku lze obejít uložením pokuty před rozhodnutím o přeplatku."* Riziko obcházení; neutralizace: rozhodné je, zda povinnost uhradit přeplatek vznikla (materiálně), nikoli kdy o ní bylo rozhodnuto — pokuta uložená dříve by byla nezákonná.
+- Slabé místo: 8denní lhůta běží ode dne, kdy se osoba o změně „dozvěděla" — subjektivní počátek je obtížně prokazatelný; orgán nese důkazní břemeno o vědomosti.
+
+#### H. Praktický závěr
+
+Žadatel, příjemce i společně posuzované osoby nesou osvědčovací a ohlašovací povinnosti (změny do 8 dnů písemně); jejich porušení vede primárně k přepočtu dávky a odpovědnosti za přeplatek, při trvající nesoučinnosti k zastavení výplaty či odejmutí dávky (vždy po upozornění), případně k pořádkové pokutě — ta je však vyloučena, vznikl-li za totéž přeplatek.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Hlásit každou změnu rozhodných skutečností písemně do 8 dnů.
+- [ ] Reagovat na výzvy k osvědčení skutečností ve lhůtě (min. 8 dnů).
+- [ ] Před procesní sankcí ověřit existenci prokazatelného upozornění.
+- [ ] Zkoumat zákaz souběhu pořádkové pokuty a přeplatku (odst. 6).
+- [ ] U společně posuzovaných osob dodržet postup výzvy dle odst. 4.
+
+**Typicky rozhodné důkazy / podklady:** doručenky výzev a upozornění, podaná oznámení a prohlášení s daty, pracovněprávní dokumenty, údaje z registrů (ČSSZ, zaměstnavatelé), výplatní evidence dávky.
+
 ---
 
 ### § 50 — Povinnosti státních orgánů, obcí, krajů a dalších osob
@@ -494,6 +930,43 @@ Výjimka: za lékařské posudky a zdravotní posouzení hradí orgán PHN posky
 
 Odst. 7 řeší kolizi mezi povinností součinnosti dle odst. 1 a zákonnou mlčenlivostí povinné osoby (např. banky, zaměstnavatele, zdravotnického zařízení): jakmile Krajská pobočka Úřadu práce povinné osobě písemně sdělí, že příjemce dávky dal souhlas dle § 38 odst. 4, platí, že povinná osoba je pro tento případ mlčenlivosti zbavena. Zákon tak konstruuje zákonnou fikci zbavení mlčenlivosti — povinná osoba nemusí žádat o explicitní zproštění od každého svého klienta zvlášť. Tím je překlenut praktický problém, kdy zaměstnavatel nebo banka by jinak potřebovaly formální souhlas zaměstnance/klienta k sdělení údajů.
 
+#### F. Kazuistika
+
+**1. Modelová situace.** Krajská pobočka Úřadu práce vyzve pronajímatele bytu, v němž bydlí žadatelka o doplatek na bydlení, ke sdělení výše nájemného, plateb za služby a stavu dluhů. Pronajímatel odmítne s odkazem na GDPR a na smluvní ujednání o důvěrnosti; zároveň požaduje úhradu „administrativního poplatku" za vyhotovení podkladů. Důkazy: výzva orgánu s doručenkou, odpověď pronajímatele, nájemní smlouva žadatelky, písemný souhlas žadatelky dle § 38 odst. 4.
+
+**2. Právní otázka.** Je pronajímatel jako „povinná osoba" povinen sdělit orgánu pomoci v hmotné nouzi údaje o bytové situaci žadatelky bezodkladně a bezplatně, a může se dovolat mlčenlivosti či GDPR?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 50 odst. 1 (povinnost povinných osob sdělit na výzvu bezodkladně a bezplatně údaje rozhodné pro dávku; demonstrativní výčet údajů), odst. 7 (fikce zbavení mlčenlivosti po sdělení o souhlasu dle § 38 odst. 4).
+- *Související ustanovení téhož zákona:* § 38 odst. 4 (souhlas oprávněné osoby), § 50a a § 50b (speciální režimy pro peněžní ústavy, zaměstnavatele a dodavatele energií), § 57 odst. 2 a § 58 (přestupky za nesplnění výzvy), § 55 (mlčenlivost orgánů).
+- *Související předpisy:* čl. 6 odst. 1 písm. c) GDPR (zpracování nezbytné pro splnění právní povinnosti — zákonný titul předání); kontrolní řád (kontrola plnění povinností dle § 56).
+- *Judikatura:* k obdobným součinnostním povinnostem správní soudy dovozují, že zákonná povinnost sdělit údaje veřejné moci má přednost před smluvní důvěrností; GDPR předání nebrání, existuje-li zákonný základ.
+
+**4. Subsumpce.** Pronajímatel je fyzickou/právnickou osobou odlišnou od příjemce a společně posuzovaných osob → povinná osoba dle odst. 1. Údaje o nájemném a dluzích jsou „údaji o bytové situaci", tedy údaji rozhodnými pro doplatek na bydlení. Povinnost je bezplatná — požadavek poplatku je bez opory (výjimka platí jen pro zdravotní služby). Smluvní mlčenlivost není zákonnou mlčenlivostí; i kdyby byla, fikce odst. 7 ji po sdělení o souhlasu žadatelky prolamuje. GDPR námitka neobstojí (čl. 6 odst. 1 písm. c).
+
+**5. Řešení.** Orgán pronajímatele opakovaně vyzve s poučením, že nesplnění je přestupkem dle § 57 odst. 2 (FO, pokuta do 10 000 Kč), resp. § 58 (PO, do 20 000 Kč), a případně doloží sdělení o souhlasu žadatelky. Nesplní-li pronajímatel povinnost, orgán zahájí přestupkové řízení (příslušnost dle § 59 — orgán, který výzvu vydal). Údaje lze mezitím ověřit i z jiných zdrojů (nájemní smlouva, doklady o platbách od žadatelky).
+
+**6. Varianty.** (1) Jde-li o údaje o zdravotním stavu od poskytovatele zdravotních služeb, povinnost trvá, avšak orgán hradí náklady dle zvláštních předpisů — bezplatnost se neuplatní. (2) Je-li povinnou osobou subjekt vázaný zákonnou mlčenlivostí (banka), uplatní se speciální režim § 50a (elektronická žádost datovým souborem), nikoli obecná výzva dle § 50.
+
+#### G. Protiargumenty a rizika
+
+- *„Demonstrativní výčet ‚dalších údajů nezbytných' je bianko šek k lustraci soukromí."* Neutralizace: rozsah je limitován nezbytností pro zjištění podmínek nároku a souhlasem dle § 38 odst. 4 v rozsahu náležitostí žádosti dle § 72; exces je přezkoumatelný a orgán jej musí umět odůvodnit.
+- *„Fikce zbavení mlčenlivosti nemůže nahradit vůli klienta u profesních mlčenlivostí."* Riziko u advokátů či lékařů; neutralizace: fikce je navázána právě na souhlas dotčené osoby dle § 38 odst. 4 — vůle subjektu údajů je jejím základem, jen se přenáší zprostředkovaně.
+- Slabé místo: anomálie zdroje (chybějící odst. 2–6) znemožňuje komentovat úplný katalog povinností; při aplikaci je nutné ověřit aktuální konsolidované znění.
+
+#### H. Praktický závěr
+
+Třetí osoby (úřady, obce, zaměstnavatelé, pronajímatelé aj.) musí na výzvu orgánu PHN bezodkladně a bezplatně sdělit údaje rozhodné pro dávku; zákonné mlčenlivosti je zbavuje fikce navázaná na souhlas příjemce dle § 38 odst. 4. Nesplnění je přestupkem.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Ověřit postavení adresáta výzvy jako povinné osoby (není příjemcem ani společně posuzovanou osobou).
+- [ ] Vymezit požadované údaje nezbytností pro rozhodnutí o dávce.
+- [ ] U subjektů s mlčenlivostí doložit sdělení o souhlasu dle § 38 odst. 4 (odst. 7).
+- [ ] Poučit o přestupkové odpovědnosti dle § 57 odst. 2 / § 58.
+- [ ] U zdravotních údajů počítat s úhradou dle zvláštních předpisů.
+
+**Typicky rozhodné důkazy / podklady:** výzva s doručenkou, souhlas dle § 38 odst. 4 a sdělení o něm, odpověď povinné osoby, podklady o bytové situaci či příjmech z jiných zdrojů.
+
 ---
 
 ### § 50a — Povinnosti peněžních ústavů
@@ -511,6 +984,43 @@ Odst. 7 řeší kolizi mezi povinností součinnosti dle odst. 1 a zákonnou ml�
 § 50a konkretizuje povinnosti součinnosti pro sektor finančních institucí. Peněžní ústav sděluje na **písemnou žádost** (nikoliv pouhá výzva jako u odst. 1 § 50) čísla účtů, jedinečné identifikátory a informace o stavu a změnách účtů — tedy i pohybech. Zákon zahrnuje celý sektor platebních služeb: tradiční banky, spořitelní a úvěrní družstva, instituce elektronických peněz i jejich pobočky, platební instituce.
 
 Součinnost probíhá **výhradně elektronicky datovým souborem** (odst. 2); peněžní ústav je oprávněn odmítnout žádost, která nesplňuje formální požadavky (formát, struktura, obsahové náležitosti dle prováděcí vyhlášky). Výjimku tvoří mzdové a příjmové údaje vyplácené přímo peněžním ústavem jako zaměstnavatelem — ty lze sdělovat i jiným způsobem.
+
+#### F. Kazuistika
+
+**1. Modelová situace.** Orgán pomoci v hmotné nouzi zašle bance listinnou žádost o sdělení čísel účtů žadatele o příspěvek na živobytí, jejich zůstatků a pohybů za poslední tři měsíce. Banka odmítne s tím, že žádost nebyla podána elektronicky datovým souborem v předepsaném formátu, a podpůrně se dovolá bankovního tajemství. Důkazy: listinná žádost, odpověď banky, prováděcí vyhláška stanovící formát a strukturu datového souboru.
+
+**2. Právní otázka.** Byla banka oprávněna odmítnout součinnost pro vadnou formu žádosti, a prolamuje § 50a bankovní tajemství?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 50a odst. 1 (povinnost peněžních ústavů sdělit na písemnou žádost čísla účtů, jedinečné identifikátory, stav a změny), odst. 2 (výhradně elektronická komunikace datovým souborem; oprávnění odmítnout formálně vadnou žádost; výjimka pro mzdové údaje).
+- *Související ustanovení téhož zákona:* § 50 odst. 1 (obecná součinnost povinných osob), § 56 odst. 2 (omezení kontroly u bank na roli zaměstnavatele), § 58 (přestupek právnické osoby za nesplnění výzvy dle § 50a).
+- *Související předpisy:* § 38 zákona č. 21/1992 Sb., o bankách (bankovní tajemství a jeho zákonné prolomení); prováděcí vyhláška k formátu a struktuře datového souboru; zákon č. 370/2017 Sb., o platebním styku (okruh platebních institucí).
+- *Judikatura:* správní soudy u zákonných průlomů do bankovního tajemství zdůrazňují, že povinnost banky vzniká jen při žádosti splňující všechny zákonné náležitosti — formální kazuistika není šikanou, nýbrž zárukou standardizace a bezpečnosti předávání dat.
+
+**4. Subsumpce.** Banka je peněžním ústavem dle odst. 1; požadované údaje (čísla účtů, stav a změny — tedy i pohyby) spadají do rozsahu povinnosti. Žádost však nebyla podána elektronicky datovým souborem dle odst. 2 → banka nebyla povinna součinnost poskytnout a její odmítnutí je po právu. Bankovní tajemství samo o sobě překážkou není — § 50a je zákonným prolomením; rozhodující je zde pouze forma žádosti. Výjimka pro mzdové údaje se neuplatní (nejde o mzdu vyplácenou bankou jejímu zaměstnanci).
+
+**5. Řešení.** Orgán musí žádost podat znovu, elektronicky datovým souborem ve formátu, struktuře a s náležitostmi dle prováděcí vyhlášky. Poté je banka povinna odpovědět stejným kanálem; odmítnutí řádné žádosti by naplnilo skutkovou podstatu přestupku dle § 58 odst. 1 (pokuta do 20 000 Kč, projednává orgán, který žádost vydal — § 59). Pro žadatele o dávku z toho plyne, že údaje o účtech budou ověřovány elektronicky a jejich zatajení v prohlášení o majetku se pravidelně odhalí.
+
+**6. Varianty.** (1) Je-li banka současně zaměstnavatelem žadatele a orgán žádá potvrzení o mzdě, elektronický režim odst. 2 se nepoužije — postupuje se dle § 50b (datová schránka/IS). (2) Žádost řádná, banka přesto mlčí → přestupkové řízení dle § 58 a opakovaná žádost; kontrolu „u banky" však lze vést jen v rozsahu § 56 odst. 2.
+
+#### G. Protiargumenty a rizika
+
+- *„§ 50a porušuje bankovní tajemství a soukromí klienta."* Neutralizace: jde o výslovné zákonné prolomení vázané na řízení o dávce z veřejných prostředků; klient navíc udělil souhlas dle § 38 odst. 4 jako podmínku výplaty — bez ověřitelnosti majetkových poměrů by testování nároku nebylo možné.
+- *„Právo banky odmítnout vadnou žádost umožňuje obstrukce."* Riziko spíše opačné (obstrukce orgánu nehrozí); slabinou je závislost na funkčnosti technické infrastruktury — výpadek formátu či vyhlášky paralyzuje součinnost; orgán pak musí užít jiné důkazní prostředky.
+- Slabé místo: rozsah „stavu a změn" účtů není časově ohraničen — nepřiměřeně široký dotaz (např. pohyby za mnoho let) by mohl kolidovat se zásadou minimalizace; orgán by měl rozsah odůvodnit rozhodným obdobím.
+
+#### H. Praktický závěr
+
+Peněžní ústavy sdělují orgánům PHN čísla účtů, identifikátory, stavy i pohyby, avšak výhradně na elektronickou žádost datovým souborem v předepsaném formátu; formálně vadnou žádost smí odmítnout. Bankovní tajemství povinnosti nebrání. Výjimkou je role banky jako zaměstnavatele (mzdové údaje dle § 50b).
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Podat žádost elektronicky datovým souborem dle prováděcí vyhlášky.
+- [ ] Vymezit rozsah dotazu rozhodným obdobím (minimalizace).
+- [ ] U odmítnutí ověřit, zda směřuje k formě žádosti, či k věci samé.
+- [ ] Při nesplnění řádné žádosti zahájit přestupkové řízení dle § 58.
+- [ ] Mzdové údaje od banky-zaměstnavatele žádat režimem § 50b.
+
+**Typicky rozhodné důkazy / podklady:** elektronická žádost a potvrzení o jejím odeslání, odpověď peněžního ústavu, prováděcí vyhláška (formát datového souboru), souhlas žadatele dle § 38 odst. 4.
 
 ---
 
@@ -537,6 +1047,43 @@ Zaměstnavatel je povinen doručit potvrzení do **8 dnů** od výzvy. Disponuje
 #### Dohoda o automatizovaném sdílení prostřednictvím IS (odst. 2)
 
 Ministerstvo může s povinnou osobou uzavřít dohodu o přenosu výzev a odpovědí výhradně přes **informační systém**. V takovém případě se výzva považuje za doručenou okamžikem přihlášení (i automatizovaného) a lhůta pro splnění povinnosti je opět 8 dnů. Zákon řeší i situaci nečinnosti: nepřihlásí-li se povinná osoba do 3 dnů, výzva se považuje za doručenou posledním dnem lhůty. Tím zákon uzavírá mezeru, kdy povinná osoba mohla odkládat výzvy nesplněním přihlášení.
+
+#### F. Kazuistika
+
+**1. Modelová situace.** Společnost G. s.r.o., zaměstnavatel družky žadatele o doplatek na bydlení, má zpřístupněnu datovou schránku. Na výzvu orgánu pomoci v hmotné nouzi k doručení potvrzení o výši rozhodného příjmu zaslala potvrzení šestý den e-mailem jako naskenované PDF. Orgán k potvrzení nepřihlédl a po marném uplynutí lhůty zvažuje přestupkové řízení; zaměstnavatel namítá, že povinnost splnil včas. Důkazy: výzva s doručenkou do datové schránky, e-mail s přílohou, specifikace komunikace a formát datové zprávy dle prováděcího předpisu.
+
+**2. Právní otázka.** Splnil zaměstnavatel s datovou schránkou povinnost doručit potvrzení o příjmu, učinil-li tak e-mailem mimo předepsaný kanál a formát, a jaké jsou povinnosti orgánu?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 50b odst. 1 (8denní lhůta; povinný kanál datová schránka/informační systém u zaměstnavatelů s datovou schránkou; nepřihlížení k vadnému potvrzení; povinnost orgánu upozornit; rozšíření na dodavatele plynu a elektřiny), odst. 2 (dohoda o komunikaci výhradně přes informační systém, fikce doručení výzvy po 3 dnech).
+- *Související ustanovení téhož zákona:* § 50 odst. 1 (obecný základ výzvy), § 9 odst. 1 písm. a) (rozhodný příjem), § 57 odst. 2 a § 58 (přestupky za nesdělení údajů či nedodržení formátu), § 59 (příslušnost).
+- *Související předpisy:* zákon č. 300/2008 Sb. (datové schránky, fikce doručení); prováděcí předpis ke specifikaci komunikace a formátu datové zprávy.
+- *Judikatura:* NSS k pravidlu „nepřihlíží se" u elektronických podání zdůrazňuje, že jde o přísný formální následek, který musí být kompenzován poučovací povinností — orgán nesmí mlčky těžit z vady, na niž byl povinen upozornit.
+
+**4. Subsumpce.** Zaměstnavatel má zpřístupněnu datovou schránku → potvrzení směl doručit pouze datovou zprávou do určené datové schránky nebo informačním systémem, navíc ve formátu a struktuře dle prováděcího předpisu. E-mailové PDF tyto podmínky nesplňuje → ex lege se k němu nepřihlíží; lhůta tím zachována nebyla. Orgán však byl povinen zaměstnavatele na vadu a na následek nepřihlížení upozornit — to neučinil, čímž zatížil postup vadou.
+
+**5. Řešení.** Orgán musí zaměstnavatele upozornit a poskytnout mu reálnou možnost doručit potvrzení řádně; teprve poté lze uvažovat o přestupku dle § 58 (nesdělení ve stanovené lhůtě/formátu). Zaměstnavatel doručí potvrzení datovou zprávou v předepsaném formátu. V přestupkovém řízení bude absence upozornění silným liberačním argumentem a důvodem pro zastavení či minimální sankci.
+
+**6. Varianty.** (1) Nemá-li zaměstnavatel datovou schránku zpřístupněnu, může potvrzení doručit i listinně — pravidlo povinného kanálu se neuplatní. (2) Uzavřelo-li ministerstvo s dodavatelem elektřiny dohodu dle odst. 2, výzva se doručuje přes informační systém a nepřihlásí-li se dodavatel do 3 dnů, nastává fikce doručení — lhůta 8 dnů poběží i bez faktického seznámení s výzvou.
+
+#### G. Protiargumenty a rizika
+
+- *„Pravidlo ‚nepřihlíží se' je přepjatý formalismus — obsah potvrzení byl k dispozici."* Neutralizace: standardizace formátu umožňuje automatizované zpracování tisíců potvrzení; zákonodárce formální následek výslovně spojil s povinností orgánu upozornit, čímž je tvrdost zmírněna.
+- *„Fikce doručení nepřihlášením do IS (odst. 2) je nepřiměřená vůči povinné osobě."* Riziko reálné u technických výpadků; neutralizace: režim platí jen na základě dobrovolně uzavřené dohody, jejíž součástí jsou specifikace přihlašování — povinná osoba si jej smluvně osvojila.
+- Slabé místo: souběh kanálů (datová schránka vs. informační systém) a měnící se specifikace zvyšují chybovost; orgán, který neupozorní na vadu, riskuje nezákonnost navazujících kroků (nepřiznání dávky pro „nedoložení" příjmu k tíži žadatele).
+
+#### H. Praktický závěr
+
+Zaměstnavatelé a dodavatelé energií doručují potvrzení o příjmech, resp. nákladech a přeplatcích za energie, do 8 dnů od výzvy; subjekty s datovou schránkou výhradně datovou zprávou (či informačním systémem) v předepsaném formátu. K vadnému potvrzení se nepřihlíží, orgán však musí na vadu upozornit. Dohodou lze komunikaci převést výhradně do informačního systému s fikcí doručení.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Ověřit, zda má povinná osoba zpřístupněnu datovou schránku (povinný kanál).
+- [ ] Dodržet formát, obsah a strukturu datové zprávy dle prováděcího předpisu.
+- [ ] Hlídat 8denní lhůtu od doručení výzvy (u IS fikci doručení po 3 dnech).
+- [ ] Jako orgán: upozornit na vady potvrzení a následek nepřihlížení.
+- [ ] Při nesplnění zvážit přestupek dle § 57 odst. 2 / § 58.
+
+**Typicky rozhodné důkazy / podklady:** výzva a doklad o jejím doručení, datová zpráva s potvrzením (či vadné podání), specifikace komunikace, dohoda dle odst. 2, záznamy o přihlášení do informačního systému.
 
 ---
 
@@ -586,6 +1133,43 @@ Rozhodnutí o povinnosti vrátit přeplatek musí být vydáno **do 5 let** ode 
 
 Přeplatek lze vymáhat **srážkami z běžně vyplácené nebo nově přiznané opakující se dávky** — tato výjimka z obecného zákazu srážkového postihu dávek (§ 48 odst. 3–4) je výslovná a zákonodárce ji vědomě zavedl k ochraně státního zájmu na vymáhání přeplatků. Zákon zároveň chrání minimum: po srážce musí povinné osobě zůstat alespoň existenční minimum (a nezaopatřeným dětem alespoň životní minimum každému).
 
+#### F. Kazuistika
+
+**1. Modelová situace.** Pan A. pobíral šest měsíců příspěvek na živobytí, přičemž v žádosti i prohlášeních zamlčel příjmy z dohody o provedení práce; jeho manželka jako společně posuzovaná osoba o brigádě věděla a v prohlášení ji rovněž neuvedla. Po zjištění z údajů ČSSZ orgán vyčíslil neoprávněně vyplacené částky na 18 000 Kč. Pan A. je nadále příjemcem dávky. Důkazy: prohlášení o příjmech, mzdové listy, výplatní evidence dávky, vyčíslení rozdílu po měsících.
+
+**2. Právní otázka.** Kdo a v jakém rozsahu odpovídá za vrácení přeplatku a jak jej lze vymoci srážkami z běžně vyplácené dávky?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 51 odst. 1 (subjektivní odpovědnost příjemce — „musel z okolností předpokládat" nebo nepravdivé/neúplné/zkreslené údaje), odst. 2 (odpovědnost společně posuzované osoby), odst. 4 (solidarita), odst. 5 (práh 300 Kč), odst. 6 (rozhodnutí do 5 let, srážky z dávky se zachováním existenčního/životního minima).
+- *Související ustanovení téhož zákona:* § 49 odst. 2 (porušená ohlašovací povinnost jako zdroj přeplatku), § 48 odst. 4 (výjimka z exekuční imunity pro srážky přeplatku), § 54 (vybírání, prominutí, vymáhání celním úřadem), § 44 odst. 7 písm. b).
+- *Související předpisy:* zákon č. 110/2006 Sb. (existenční a životní minimum jako nepodkročitelná hranice srážek); správní řád (rozhodnutí o přeplatku, odvolání).
+- *Judikatura:* NSS k subjektivní odpovědnosti za přeplatek konstantně vyžaduje, aby správní orgán prokázal a v rozhodnutí odůvodnil vědomost či povinnost předpokládat neoprávněnost výplaty — paušální konstatování nepostačuje; dobrá víra příjemce se presumuje.
+
+**4. Subsumpce.** Dávka byla stanovena na základě neúplných údajů sdělených příjemcem → odpovědnost pana A. dle odst. 1 (druhá alternativa, bez nutnosti zkoumat, co „musel předpokládat"). Manželka věděla o zamlčeném příjmu a spolupodepsala prohlášení → odpovědnost dle odst. 2. Přeplatek způsobili společně → solidární odpovědnost dle odst. 4. Částka 18 000 Kč přesahuje práh 300 Kč. Pětiletá lhůta od výplaty jednotlivých splátek běží — rozhodnutí lze vydat.
+
+**5. Řešení.** Orgán, který dávku vyplatil, rozhodne o povinnosti obou vrátit 18 000 Kč společně a nerozdílně; uhrazením kterýmkoli z nich povinnost zaniká. Vymáhání primárně srážkami z běžně vyplácené dávky pana A. — po srážce mu musí zůstat existenční minimum a každému nezaopatřenému dítěti v okruhu životní minimum. Dlužníci mohou požádat o prominutí dle § 54 (nad 10 000 Kč se souhlasem MPSV) nebo o splátky. Nedobytné částky vymáhá celní úřad (§ 54 odst. 3).
+
+**6. Varianty.** (1) Vznikl-li by přeplatek výlučně početní chybou orgánu při pravdivých a úplných údajích, subjektivní odpovědnost není dána a příjemce nic nevrací — korekce jen do budoucna (§ 45 odst. 2). (2) U mimořádné okamžité pomoci použité na jiný než přiznaný účel vzniká povinnost vrátit bez ohledu na vědomost (odst. 3 — objektivní konstrukce).
+
+#### G. Protiargumenty a rizika
+
+- *„Příjemce nemohl vědět, že drobná brigáda ovlivní dávku."* Neutralizace: odpovědnost zde plyne již z neúplnosti sdělených údajů (objektivně doložitelné); navíc poučení v žádosti a 8denní ohlašovací povinnost (§ 49) vědomost zakládají. U alternativy „musel předpokládat" nese důkazní břemeno orgán.
+- *„Solidarita dopadá nespravedlivě na osobu s minimálním podílem."* Riziko tvrdosti; neutralizace: vnitřní vypořádání mezi solidárními dlužníky probíhá regresem podle obecné úpravy; navenek je solidarita zákonná a orgán ji nemusí moderovat — moderace je možná cestou prominutí dle § 54.
+- Slabé místo: pětiletá lhůta je prekluzivní jen pro vydání (prvního) rozhodnutí; formulace „nevztahuje se na možnost vydání dalšího rozhodnutí v téže věci" je výkladově nejasná a může vyvolat spory o opakovaná řízení po zrušení rozhodnutí.
+
+#### H. Praktický závěr
+
+Přeplatek se vrací jen při subjektivní odpovědnosti (vědomost/povinnost předpokládat, nebo nepravdivé či neúplné údaje); u MOP postačí neúčelové použití. Společně posuzované osoby odpovídají za spoluzpůsobený přeplatek solidárně; bagatel do 300 Kč se nevrací. Rozhodnout lze do 5 let od výplaty; vymáhat lze i srážkami z dávky při zachování existenčního (u dětí životního) minima.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Prokázat subjektivní stránku (vědomost / „musel předpokládat" / vadné údaje) u každé povinné osoby zvlášť.
+- [ ] Ověřit překročení prahu 300 Kč u jednoho druhu dávky.
+- [ ] Hlídat 5letou lhůtu pro vydání rozhodnutí od výplaty splátek.
+- [ ] Při srážkách respektovat existenční/životní minimum všech dotčených osob.
+- [ ] Poučit o možnosti prominutí dle § 54 a o splátkách.
+
+**Typicky rozhodné důkazy / podklady:** podaná prohlášení a žádosti s poučením, mzdové a příjmové doklady, výplatní evidence dávky, vyčíslení přeplatku po měsících, doklady o okruhu společně posuzovaných osob.
+
 ---
 
 ### § 52 — Informační systém pomoci v hmotné nouzi
@@ -622,6 +1206,43 @@ Všechna data z IS a spisy pravomocně ukončených řízení musí být uchová
 
 IS pomoci v hmotné nouzi je součástí zastřešujícího Jednotného informačního systému práce a sociálních věcí, který integruje data ze sociálního pojištění, zaměstnanosti, dávek a dalších oblastí — umožňuje tak meziagendové sdílení dat a analytiku pro účely sociální politiky.
 
+#### F. Kazuistika
+
+**1. Modelová situace.** Paní E. přestala před čtyřmi lety pobírat doplatek na bydlení. Nyní žádá krajskou pobočku Úřadu práce o výmaz všech svých údajů z informačního systému pomoci v hmotné nouzi s odvoláním na čl. 17 GDPR („právo být zapomenut"), neboť se obává zneužití dat. Současně žádá kopii všech údajů, které jsou o ní vedeny. Důkazy: žádost s datem, doklad o ukončení výplaty dávky, spisová dokumentace ukončeného řízení.
+
+**2. Právní otázka.** Může orgán vyhovět žádosti o výmaz údajů z IS pomoci v hmotné nouzi před uplynutím zákonné archivační doby 15 let?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 52 odst. 1–2 (zákonné zmocnění ke zpracování, MPSV jako správce IS), odst. 4 (povinné uchování údajů a spisů 15 let po roce pravomocného ukončení řízení / posledního uložení), odst. 5 (součást Jednotného IS práce a sociálních věcí).
+- *Související ustanovení téhož zákona:* § 55 (mlčenlivost a katalog sdílení), § 38 odst. 4 (souhlas se sdělováním údajů), § 50–50b (zdroje údajů).
+- *Související předpisy:* čl. 6 odst. 1 písm. c) a e), čl. 15 a čl. 17 odst. 3 písm. b) GDPR (výmaz se neuplatní, je-li zpracování nezbytné ke splnění právní povinnosti); zákon č. 110/2019 Sb., o zpracování osobních údajů; zákon č. 499/2004 Sb. (archivnictví a spisová služba).
+- *Judikatura:* SDEU i ÚOOÚ konstantně dovozují, že právo na výmaz není absolutní — ustupuje zákonné povinnosti uchování; subjekt údajů má však vždy právo na přístup a na informace o zpracování.
+
+**4. Subsumpce.** Údaje paní E. jsou v IS zpracovávány na základě zákonného zmocnění (odst. 1–2), nikoli souhlasu — odvolání souhlasu ani žádost o výmaz proto zpracování neukončují. Archivační povinnost 15 let (odst. 4) běží od konce roku, v němž bylo řízení pravomocně ukončeno; čtyři roky od ukončení výplaty zdaleka neuplynuly → výmazu brání čl. 17 odst. 3 písm. b) GDPR. Žádosti o přístup (čl. 15 GDPR) naopak vyhovět lze a je to povinnost správce.
+
+**5. Řešení.** Orgán žádost o výmaz odmítne s odůvodněním odkazujícím na § 52 odst. 4 a čl. 17 odst. 3 písm. b) GDPR a poučí o právu obrátit se na ÚOOÚ. Současně poskytne kopii zpracovávaných údajů a informace o příjemcích údajů (kategorie dle § 55 odst. 3). Po uplynutí 15 let nastoupí skartační režim dle předpisů o archivnictví.
+
+**6. Varianty.** (1) Žádal-li by o údaje paní E. jiný orgán PHN bez souvislosti s řízením o dávce, sdělení je nepřípustné — odst. 2 omezuje sdílení na rozsah nezbytný pro řízení o dávkách. (2) Zpracovávala-li by data obec mimo povinný aplikační program MPSV (odst. 3), porušila by zákonnou povinnost — vady zpracování by mohly založit odpovědnost dle GDPR i kontrolní zásah.
+
+#### G. Protiargumenty a rizika
+
+- *„Patnáctiletá archivace je nepřiměřená principu omezení uložení (čl. 5 GDPR)."* Neutralizace: lhůtu stanovil zákonodárce s ohledem na kontrolní, přezkumné a přeplatkové mechanismy (5letá lhůta u přeplatků, 3leté zpětné korekce, soudní přezkum) — má racionální základ a GDPR zákonné výjimky výslovně předvídá.
+- *„Dálkový přístup k IS zvyšuje riziko úniku citlivých dat."* Riziko reálné; neutralizace: odst. 1 podmiňuje zpracování zajištěním ochrany údajů, přístup je auditovatelný a porušení mlčenlivosti je přestupkem (§ 57 odst. 1) — subjekt údajů může žádat informace o přístupech.
+- Slabé místo: napojení na Jednotný IS práce a sociálních věcí (odst. 5) rozšiřuje okruh potenciálních příjemců dat; hranice „nezbytnosti" sdílení mezi agendami není v zákoně detailně upravena.
+
+#### H. Praktický závěr
+
+Údaje o žadatelích, příjemcích a společně posuzovaných osobách se zpracovávají v IS pomoci v hmotné nouzi na zákonném základě, povinným softwarem MPSV, a uchovávají se 15 let po roce ukončení řízení; právo na výmaz se po tuto dobu neuplatní, právo na přístup ano. Sdílení mezi orgány je omezeno nezbytností pro řízení o dávkách.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Identifikovat právní základ zpracování (zákon, nikoli souhlas).
+- [ ] Počítat 15letou lhůtu od konce roku pravomocného ukončení řízení / posledního uložení.
+- [ ] Žádosti o přístup dle čl. 15 GDPR vyhovět; výmaz odmítnout s odůvodněním.
+- [ ] Sdílet údaje jen v rozsahu nezbytném pro řízení o dávkách.
+- [ ] Používat povinný aplikační program MPSV.
+
+**Typicky rozhodné důkazy / podklady:** spis ukončeného řízení s datem právní moci, záznamy IS o uložení údajů, žádost subjektu údajů, dokumentace zabezpečení a přístupů.
+
 ---
 
 ### § 54 — Vybírání a prominutí neprávem poskytnutých dávek
@@ -651,6 +1272,43 @@ Vrácené přeplatky jsou z rozpočtového hlediska příjmem státního rozpoč
 Exekuční vymáhání neoprávněně vyplacených dávek zajišťuje **příslušný celní úřad** (Celní správa ČR) — nikoli soudní exekutor nebo finanční úřad. Vymožené prostředky jsou příjmem státního rozpočtu. Tato působnost celních orgánů v oblasti sociálního vymáhání je historicky zakotvena a odráží správní provázanost Celní správy s výkonem finančních pohledávek státu.
 
 **Anomálie ve zdroji:** zákon neobsahuje § 53 (číslo v číselné řadě je přeskočeno).
+
+#### F. Kazuistika
+
+**1. Modelová situace.** Paní J. má pravomocně uloženou povinnost vrátit přeplatek na příspěvku na živobytí ve výši 14 500 Kč (zamlčený příjem). Je invalidní ve II. stupni, pečuje o nezletilé dítě a její příjmy se pohybují na hranici životního minima; přeplatek splácí po 200 Kč. Požádá krajskou pobočku Úřadu práce o prominutí zbytku dluhu (12 000 Kč) ze sociálních důvodů. Důkazy: rozhodnutí o přeplatku, doklady o příjmech a sociální situaci, posudek o invaliditě, přehled dosavadních splátek.
+
+**2. Právní otázka.** Kdo je příslušný rozhodnout o prominutí povinnosti vrátit přeplatek přesahující 10 000 Kč a jaká kritéria se uplatní?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 54 odst. 1 (krajské pobočky ÚP vybírají přeplatky a rozhodují o prominutí; nad 10 000 Kč jen s předchozím souhlasem ministerstva), odst. 2 (rozpočtový osud vrácených prostředků), odst. 3 (vymáhání celním úřadem).
+- *Související ustanovení téhož zákona:* § 51 (vznik a vymáhání přeplatku srážkami), § 48 (exekuční ochrana dávek s výjimkou srážek přeplatku).
+- *Související předpisy:* správní řád (řízení o žádosti, správní uvážení a jeho meze); zákon č. 17/2012 Sb., o Celní správě ČR (dělená správa při vymáhání); rozpočtová pravidla (odvody do státního rozpočtu).
+- *Judikatura:* NSS k prominutí v režimu správního uvážení judikuje, že na prominutí není právní nárok, avšak rozhodnutí musí být přezkoumatelně odůvodněno a nesmí být svévolné či diskriminační — správní uvážení podléhá soudní kontrole co do mezí a zneužití.
+
+**4. Subsumpce.** Žádost směřuje k prominutí částky 12 000 Kč, tedy nad hranicí 10 000 Kč → krajská pobočka ÚP může prominout jen s předchozím souhlasem MPSV; bez něj by rozhodnutí bylo nezákonné. Zákon kritéria nestanoví — v úvahu vezme orgán sociální poměry (invalidita, péče o dítě, příjmy na hranici minima), okolnosti vzniku přeplatku (zamlčení příjmu svědčí proti prominutí) a dosavadní platební morálku (řádné splácení svědčí pro částečné prominutí).
+
+**5. Řešení.** Krajská pobočka shromáždí podklady, vyžádá předchozí souhlas ministerstva a poté rozhodne; možné je i částečné prominutí. Záporné rozhodnutí musí být odůvodněno (poměření zavinění a sociálních dopadů). Paralelně lze sjednat splátkový kalendář. Riziko pro žadatelku: zavinění vzniku přeplatku je legitimním důvodem zamítnutí — vhodné je doložit změnu poměrů a dobrou víru při splácení.
+
+**6. Varianty.** (1) Činil-li by zbytek dluhu 8 000 Kč, rozhodla by krajská pobočka samostatně bez souhlasu MPSV. (2) Nebude-li dluh splácen ani prominut, předá se k vymáhání celnímu úřadu (odst. 3) — vymožené částky připadnou státnímu rozpočtu; exekuční srážky z dávky dle § 51 odst. 6 zůstávají souběžně možné.
+
+#### G. Protiargumenty a rizika
+
+- *„Bez zákonných kritérií je prominutí libovůlí orgánu."* Neutralizace: absence kritérií neznamená absenci mezí — uvážení je vázáno zákazem svévole, rovným zacházením a povinností odůvodnění; ustálená správní praxe vytváří legitimní očekávání srovnatelného posouzení.
+- *„Souhlas ministerstva je netransparentním druhým rozhodováním bez procesních práv žadatele."* Riziko reálné: souhlas je podkladovým úkonem, proti němuž se nelze samostatně bránit; obrana se soustředí na konečné rozhodnutí krajské pobočky a jeho přezkum.
+- Slabé místo: dvojkolejnost vybírání (ÚP) a vymáhání (celní úřad) může vést ke kompetenčním třenicím a duplicitním úkonům vůči dlužníkovi; dlužník by měl vždy ověřit, kdo pohledávku aktuálně spravuje.
+
+#### H. Praktický závěr
+
+O prominutí povinnosti vrátit přeplatek rozhoduje krajská pobočka Úřadu práce na základě správního uvážení; částky nad 10 000 Kč jen s předchozím souhlasem MPSV. Na prominutí není nárok, rozhodnutí však musí být odůvodněné a nesvévolné. Nevrácené přeplatky vymáhá celní úřad; výnosy náleží státnímu rozpočtu.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Vyčíslit promíjenou částku a určit, zda je nutný souhlas MPSV (hranice 10 000 Kč).
+- [ ] Doložit sociální poměry, okolnosti vzniku přeplatku a platební morálku.
+- [ ] Zvážit částečné prominutí či splátkový kalendář.
+- [ ] Odůvodnit rozhodnutí přezkoumatelně (meze správního uvážení).
+- [ ] Ověřit, zda pohledávku již nevymáhá celní úřad.
+
+**Typicky rozhodné důkazy / podklady:** rozhodnutí o přeplatku, doklady o příjmech a výdajích domácnosti, posudky o zdravotním stavu, přehled splátek, souhlas ministerstva.
 
 ---
 
@@ -720,6 +1378,43 @@ Zákon rozšiřuje povinnost mlčenlivosti i na zaměstnance **pověřených obe
 
 Anonymizované souhrnné údaje (bez konkrétních jmenných dat) mohou být využívány zaměstnanci pro vědeckou, publikační a pedagogickou činnost nebo ministerstvem pro analytiku. Jde o omezenou výjimku odpovídající principu minimalizace osobních údajů dle čl. 5 odst. 1 písm. c) GDPR.
 
+#### F. Kazuistika
+
+**1. Modelová situace.** Bývalý referent krajské pobočky Úřadu práce, který před rokem ukončil pracovní poměr, poskytne místnímu novináři seznam rodin v obci pobírajících dávky pomoci v hmotné nouzi včetně výší dávek; novinář informace zveřejní. Souběžně policejní orgán žádá tutéž pobočku o údaje o dávkách jednoho z příjemců pro účely trestního řízení o podvodu. Důkazy: publikovaný článek, komunikace referenta s novinářem, žádost policejního orgánu s uvedením účelu.
+
+**2. Právní otázka.** Porušil bývalý zaměstnanec povinnost mlčenlivosti, ačkoli již u orgánu nepracuje, a je pobočka povinna vyhovět žádosti policie?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 55 odst. 1 (mlčenlivost zaměstnanců, trvání i po skončení pracovního vztahu, písemné zproštění jen dotčenou osobou s rozsahem a účelem), odst. 2 (sdělování údajů jen dle zákona nebo se souhlasem), odst. 3 písm. f) (povinné poskytnutí orgánům činným v trestním řízení), odst. 6 (anonymizované údaje pro vědu a analytiku).
+- *Související ustanovení téhož zákona:* § 57 odst. 1 (přestupek porušení mlčenlivosti, pokuta do 10 000 Kč), § 52 (ochrana údajů v IS), § 50 odst. 7 (fikce zbavení mlčenlivosti povinných osob).
+- *Související předpisy:* GDPR (neoprávněné zpřístupnění osobních údajů); § 8 odst. 1 trestního řádu (dožádání OČTŘ); u závažných úniků § 180 trestního zákoníku (neoprávněné nakládání s osobními údaji).
+- *Judikatura:* trestní i správní judikatura k § 180 TZ a obdobným mlčenlivostem zdůrazňuje, že zákonná mlčenlivost úředních osob trvá bez časového omezení a její porušení sdělením identifikovatelných údajů o dávkách je protiprávní i po letech od skončení služby.
+
+**4. Subsumpce.** Referent se o údajích dozvěděl při rozhodování o dávkách; mlčenlivost dle odst. 1 trvá i po skončení pracovního vztahu a zproštěn nebyl (mohli by ho zprostit jen sami příjemci, písemně, s vymezením rozsahu a účelu). Sdělení novináři tedy porušuje odst. 1 → přestupek dle § 57 odst. 1; při větším rozsahu a následcích nelze vyloučit trestní odpovědnost. Žádost policie naopak spadá pod odst. 3 písm. f) — pobočka je povinna údaje potřebné pro trestní řízení poskytnout; nejde o porušení mlčenlivosti.
+
+**5. Řešení.** Vůči referentovi bude vedeno přestupkové řízení (pokuta do 10 000 Kč); dotčení příjemci mohou uplatnit ochranu osobnosti a stížnost dle GDPR (únik hlásí pobočka jako správce ÚOOÚ). Policii pobočka vyhoví v rozsahu „údajů potřebných pro trestní řízení" — rozsah ověří podle uvedeného účelu; plošné vyžádání bez vztahu k věci by odmítla.
+
+**6. Varianty.** (1) Kdyby novinář žádal anonymizovaná souhrnná data o počtech příjemců v obci, lze je poskytnout (odst. 6, resp. režim svobodného přístupu k informacím) — bez jmenných údajů. (2) Kdyby příjemce sám písemně zprostil referenta mlčenlivosti pro konkrétní účel (např. doložení poměrů v soudním sporu), sdělení v tomto rozsahu by protiprávní nebylo.
+
+#### G. Protiargumenty a rizika
+
+- *„Katalog odst. 3 je tak široký, že mlčenlivost fakticky vyprazdňuje."* Neutralizace: každé z písmen a)–j) je vázáno na konkrétní zákonný účel a rozsah „potřebných údajů"; orgán musí potřebnost posuzovat a exces odmítnout — katalog je průlomem řízeným, nikoli generálním.
+- *„Bývalý zaměstnanec již není adresátem normy."* Neudržitelné — odst. 1 výslovně stanoví trvání povinnosti po skončení pracovního vztahu; opačný výklad by ochranu dat činil iluzorní.
+- Slabé místo: zákon neřeší kolizi mlčenlivosti s oznamovací povinností zaměstnance (např. překažení trestného činu) — přednost má trestněprávní povinnost; hranice je však v praxi nejasná a vhodné je postupovat služební cestou.
+
+#### H. Praktický závěr
+
+Mlčenlivost kryje vše, co se zaměstnanci orgánů PHN (i obcí při sociální práci) dozvěděli při rozhodování o dávkách, trvá doživotně a zprostit jí může jen dotčená osoba písemně. Průlomy tvoří uzavřený katalog povinného sdílení (soudy, OČTŘ, správci daně, pojišťovny aj.) a anonymizovaná data pro vědu a analytiku.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Ověřit, zda žadatel o údaje spadá do katalogu odst. 3 a zda uvedl účel.
+- [ ] Poskytovat jen údaje „potřebné" pro deklarovaný účel (minimalizace).
+- [ ] Zproštění mlčenlivosti vyžadovat písemně s rozsahem a účelem.
+- [ ] Poučit odcházející zaměstnance o trvání mlčenlivosti.
+- [ ] Únik údajů řešit jako přestupek (§ 57 odst. 1), incident dle GDPR, příp. trestní oznámení.
+
+**Typicky rozhodné důkazy / podklady:** žádost oprávněného orgánu s účelem, písemné zproštění mlčenlivosti, záznamy o přístupech do IS, komunikace prokazující únik, pracovní zařazení a náplň činnosti zaměstnance.
+
 ---
 
 ### § 56 — Kontrolní činnost
@@ -739,6 +1434,42 @@ Anonymizované souhrnné údaje (bez konkrétních jmenných dat) mohou být vyu
 #### Omezení kontroly u bank (odst. 2)
 
 Kontrolní oprávnění orgánů PHN vůči bankám je zákonem **omezeno**: vztahuje se pouze na plnění povinností banky jakožto **zaměstnavatele** (tj. povinnost poskytnout potvrzení o příjmu zaměstnance dle § 50), nikoli na bankovní povinnosti týkající se bankovního tajemství nebo vedení účtů. Tím zákon respektuje zvláštní ochranu bankovního tajemství a omezuje kontrolu PHN na specifický segment bankovní součinnosti.
+
+#### F. Kazuistika
+
+**1. Modelová situace.** Pověření zaměstnanci orgánu pomoci v hmotné nouzi zahájí kontrolu u banky: požadují předložení kompletní dokumentace k běžnému účtu příjemce dávky (smlouvy, výpisy, pohyby), aby ověřili jeho majetkové poměry. Banka odmítne s tím, že kontrole podléhá jen jako zaměstnavatel; příjemce dávky jejím zaměstnancem není. Důkazy: pověření ke kontrole, protokol o zahájení, vymezení předmětu kontroly.
+
+**2. Právní otázka.** Smí orgán pomoci v hmotné nouzi kontrolovat u banky plnění povinností týkajících se účtů klienta-příjemce dávky, anebo je kontrola omezena na roli banky jako zaměstnavatele?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 56 odst. 1 (odkaz na obecné předpisy o kontrole), odst. 2 (kontrola plnění povinností dle § 50; u bank jen v rozsahu povinností zaměstnavatele).
+- *Související ustanovení téhož zákona:* § 50 (povinnosti povinných osob), § 50a (údaje o účtech — žádostní, nikoli kontrolní režim), § 57 odst. 2 a § 58 (přestupky za nesplnění výzvy).
+- *Související předpisy:* zákon č. 255/2012 Sb., kontrolní řád (pověření, práva a povinnosti, protokol, námitky); zákon č. 21/1992 Sb., o bankách (bankovní tajemství).
+- *Judikatura:* NSS ke kontrolnímu řádu zdůrazňuje, že kontrolní oprávnění nelze vykonávat nad zákonem vymezený předmět — úkony mimo věcný rozsah kontroly jsou nezákonným zásahem, proti němuž se lze bránit zásahovou žalobou.
+
+**4. Subsumpce.** Předmětem kontroly dle odst. 2 je plnění povinností uložených v § 50. U bank zákon výslovně zužuje rozsah jen na povinnosti, které banka plní jako zaměstnavatel osoby, jejíž údaje se zjišťují. Příjemce není zaměstnancem banky → kontrola dokumentace jeho účtu je mimo zákonný rozsah; odmítnutí banky je důvodné. Údaje o účtech lze získat výhradně žádostí dle § 50a (elektronický datový soubor), nikoli kontrolou na místě.
+
+**5. Řešení.** Orgán kontrolu v tomto rozsahu ukončí, případné požadavky přeformuluje do žádosti dle § 50a. Pokračoval-li by v kontrole, banka uplatní námitky dle kontrolního řádu a následně ochranu před nezákonným zásahem. Pro orgán je správným postupem oddělit: (a) kontrolu zaměstnavatelských potvrzení, (b) žádostní součinnost peněžního ústavu.
+
+**6. Varianty.** (1) Byl-li by příjemce zaměstnancem banky a kontrola se týkala potvrzení o jeho mzdě dle § 50, kontrola by byla přípustná v plném rozsahu této povinnosti. (2) U nebankovní povinné osoby (např. obec, pronajímatel) se omezení odst. 2 věty druhé neuplatní — kontrolovat lze plnění všech povinností dle § 50, postupem dle kontrolního řádu.
+
+#### G. Protiargumenty a rizika
+
+- *„Omezení kontroly u bank činí ověřování majetku příjemců bezzubým."* Neutralizace: zákonodárce zvolil pro bankovní data bezpečnější žádostní kanál § 50a s elektronickou standardizací; kontrola na místě není potřebná a chránit bankovní tajemství před plošným nahlížením je legitimní.
+- *„Kontrolní řád se uplatní jen subsidiárně, PHN má vlastní režim."* Nesprávné — § 56 odst. 1 obecné kontrolní předpisy výslovně inkorporuje; vlastní procesní odchylky zákon nestanoví, proto platí kontrolní řád v plném rozsahu.
+- Slabé místo: hranice mezi „kontrolou" (§ 56) a „výzvou k součinnosti" (§ 50) může být v praxi neostrá; vadné označení úkonu komplikuje obranu kontrolované osoby i navazující sankční řízení.
+
+#### H. Praktický závěr
+
+Kontrola orgánů PHN se řídí kontrolním řádem a věcně míří na plnění povinností dle § 50; u bank je omezena na jejich roli zaměstnavatele. Údaje o účtech se opatřují žádostí dle § 50a, nikoli kontrolou. Kontrolovaná osoba se proti excesu brání námitkami a zásahovou žalobou.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Vymezit předmět kontroly povinnostmi dle § 50 (u bank jen role zaměstnavatele).
+- [ ] Postupovat dle kontrolního řádu (pověření, protokol, námitky).
+- [ ] Nezaměňovat kontrolu s žádostí o součinnost dle § 50a.
+- [ ] Jako kontrolovaný: zkontrolovat rozsah pověření a proti excesu brojit námitkami.
+
+**Typicky rozhodné důkazy / podklady:** pověření ke kontrole, protokol o kontrole, vymezení předmětu, korespondence o součinnosti, pracovněprávní vztah dotčené osoby k bance.
 
 ---
 
@@ -765,6 +1496,43 @@ Kontrolní oprávnění orgánů PHN vůči bankám je zákonem **omezeno**: vzt
 
 Wikilinky ve zdroji (`[[#§ 50|§ 50]]`, `[[#§ 50a|§ 50a]]`, `[[#§ 2|2]]`) — reprodukovány jako prostý text.
 
+#### F. Kazuistika
+
+**1. Modelová situace.** Pan F., fyzická osoba podnikající jako pronajímatel několika bytů, obdržel od krajské pobočky Úřadu práce výzvu dle § 50 odst. 1 ke sdělení výše nájemného a dluhů nájemkyně-žadatelky o doplatek na bydlení. Výzvu převzal, avšak ani po měsíci nereagoval; na urgenci sdělil, že „cizí dávky ho nezajímají". Důkazy: výzva s doručenkou, urgence, úřední záznam o nečinnosti, doklad o postavení pana F. jako pronajímatele.
+
+**2. Právní otázka.** Naplnil pan F. skutkovou podstatu přestupku dle § 57 odst. 2 a jaký orgán jej projedná?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 57 odst. 2 (nesdělení rozhodných údajů na výzvu dle § 50, § 50a nebo § 50b odst. 1, včetně nedodržení lhůty či formátu), odst. 3 (pokuta do 10 000 Kč); odst. 1 (samostatná skutková podstata porušení mlčenlivosti zaměstnancem).
+- *Související ustanovení téhož zákona:* § 50 odst. 1 (povinnost povinné osoby), § 59 (příslušnost orgánu, na jehož výzvu nebyla povinnost splněna), § 58 (paralelní podstata pro právnické osoby).
+- *Související předpisy:* zákon č. 250/2016 Sb., o odpovědnosti za přestupky (zavinění FO — postačí nedbalost, § 15; promlčecí doba 1 rok, § 30; zásady ukládání trestů).
+- *Judikatura:* správní soudy u sankcí za neposkytnutí součinnosti vyžadují, aby výzva byla určitá (jaké údaje, lhůta, poučení) a prokazatelně doručena — neurčitá výzva nemůže založit přestupkovou odpovědnost.
+
+**4. Subsumpce.** Pan F. je povinnou osobou dle § 50 odst. 1 (fyzická osoba odlišná od příjemce a společně posuzovaných). Výzva byla určitá a doručena; údaje nesdělil vůbec → objektivní stránka naplněna. Zavinění: postačí nedbalost, zde výslovné odmítnutí svědčí o úmyslu. Není dána žádná okolnost vylučující protiprávnost; lhůta promlčení neuplynula. Příslušný k projednání je dle § 59 orgán, který výzvu vydal — krajská pobočka ÚP.
+
+**5. Řešení.** Krajská pobočka zahájí přestupkové řízení a uloží pokutu do 10 000 Kč; při výměře zohlední úmyslné odmítnutí, ale i to, zda údaje nakonec poskytl a zda mařil řízení o dávce. Sankce nezbavuje povinnosti údaje sdělit — výzvu lze opakovat a opakované nesplnění postihnout znovu. Pro žadatelku je podstatné, že orgán mezitím zjistí náklady na bydlení z jiných podkladů (nájemní smlouva, výpisy plateb).
+
+**6. Varianty.** (1) Sdělil-li by pan F. údaje opožděně, ale ještě před zahájením přestupkového řízení, skutková podstata je formálně naplněna (nedodržení lhůty), avšak nízká společenská škodlivost může vést k odložení věci či napomenutí. (2) U porušení mlčenlivosti zaměstnancem (odst. 1) jde o jinou podstatu — § 59 na ni nedopadá a příslušnost se řídí obecným režimem zákona č. 250/2016 Sb.
+
+#### G. Protiargumenty a rizika
+
+- *„Pokuta nutí soukromou osobu pracovat pro stát zdarma."* Neutralizace: součinnostní povinnost je zákonná, bezplatná a proporční (jen údaje rozhodné pro dávku); je nezbytnou podmínkou ověřitelnosti nároků z veřejných prostředků a obdobné povinnosti existují napříč právním řádem (daně, sociální pojištění).
+- *„Výzva nebyla dostatečně určitá / nebyla doručena."* Nejčastější a často úspěšná obrana; orgán musí doložit obsah výzvy, poučení i doručení — bez toho přestupek neobstojí.
+- Slabé místo: horní hranice 10 000 Kč je u majetných povinných osob málo odrazující; opakování výzev a pokut je administrativně nákladné a údaje může být rychlejší získat jinými kanály (§ 50a, registry).
+
+#### H. Praktický závěr
+
+Fyzická osoba, která na výzvu orgánu PHN nesdělí rozhodné údaje (nebo je nesdělí včas či v předepsaném formátu dle § 50a/§ 50b), páchá přestupek s pokutou do 10 000 Kč; projednává jej orgán, jehož výzva nebyla splněna. Zaměstnanec porušující mlčenlivost odpovídá podle samostatné podstaty odst. 1.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Ověřit určitost a doručení výzvy (obsah, lhůta, poučení).
+- [ ] Posoudit zavinění (nedbalost postačí) a společenskou škodlivost.
+- [ ] Určit příslušný orgán dle § 59 (vydavatel výzvy).
+- [ ] Zohlednit dodatečné splnění povinnosti při výměře pokuty.
+- [ ] Odlišit podstatu odst. 1 (mlčenlivost) s obecnou příslušností.
+
+**Typicky rozhodné důkazy / podklady:** výzva s doručenkou, urgence, vyjádření obviněného, doklady o postavení povinné osoby, případně dodatečně sdělené údaje.
+
 ---
 
 ### § 58 — Přestupky právnických osob
@@ -783,6 +1551,43 @@ Wikilinky ve zdroji (`[[#§ 50|§ 50]]`, `[[#§ 50a|§ 50a]]`, `[[#§ 2|2]]`) �
 
 Příslušnost k projednání: viz § 59.
 
+#### F. Kazuistika
+
+**1. Modelová situace.** Společnost W. s.r.o., zaměstnavatel společně posuzované osoby, obdržela do datové schránky výzvu k doručení potvrzení o výši rozhodného příjmu dle § 50b odst. 1. Potvrzení nezaslala, protože mzdová účetní byla dlouhodobě nemocná a zástup nebyl zajištěn; reagovala až po šesti týdnech. Orgán zahájil přestupkové řízení. Důkazy: výzva s doručenkou do datové schránky, opožděné potvrzení, doklady o pracovní neschopnosti účetní a o organizaci mzdové agendy.
+
+**2. Právní otázka.** Odpovídá právnická osoba za přestupek nesdělení údajů ve lhůtě a může se zprostit odpovědnosti poukazem na výpadek zaměstnankyně?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 58 odst. 1 (nesdělení rozhodných údajů na výzvu dle § 50, § 50a nebo § 50b odst. 1, včetně lhůty a formátu), odst. 2 (pokuta do 20 000 Kč).
+- *Související ustanovení téhož zákona:* § 50b odst. 1 (8denní lhůta, povinný elektronický kanál), § 57 odst. 2 (paralelní podstata pro fyzické osoby s poloviční sazbou), § 59 (příslušnost vydavatele výzvy).
+- *Související předpisy:* § 20 a § 21 zákona č. 250/2016 Sb. (objektivní odpovědnost právnické osoby; liberace při vynaložení veškerého úsilí, které bylo možno požadovat); § 37 (kritéria výměry pokuty).
+- *Judikatura:* NSS k liberaci právnických osob konstantně uvádí, že běžná provozní selhání (nemoc zaměstnance, dovolené, personální poddimenzování) liberačním důvodem nejsou — právnická osoba musí prokázat systémová opatření (zastupitelnost, kontrolní mechanismy), která selhala z vnějších, neovlivnitelných příčin.
+
+**4. Subsumpce.** Společnost je povinnou osobou; výzva byla doručena fikcí či přihlášením do datové schránky; potvrzení nedoručila v 8denní lhůtě → objektivní stránka přestupku naplněna. Odpovědnost právnické osoby je objektivní — zavinění se nezkoumá. Liberace: nemoc jediné účetní bez zajištění zastupitelnosti není „veškerým úsilím, které bylo možno požadovat" — jde o vnitřní organizační deficit; liberace pravděpodobně neuspěje.
+
+**5. Řešení.** Orgán (dle § 59 ten, který výzvu vydal) uloží pokutu do 20 000 Kč; při výměře zohlední dodatečné splnění, délku prodlení, dopad na řízení o dávce a dosavadní bezúhonnost. Společnost může argumentovat nízkou škodlivostí a navrhnout upuštění od potrestání; do budoucna musí nastavit zastupitelnost mzdové agendy a sledování datové schránky.
+
+**6. Varianty.** (1) Prokáže-li společnost, že potvrzení řádně odeslala, avšak nebylo doručeno pro technickou poruchu informačního systému na straně státu, liberace dle § 21 uspěje — porušení nezpůsobila. (2) Odmítla-li by banka žádost dle § 50a proto, že nebyla podána datovým souborem v předepsaném formátu, přestupek vůbec nevznikne — povinnost součinnosti nebyla řádnou žádostí aktivována.
+
+#### G. Protiargumenty a rizika
+
+- *„Objektivní odpovědnost bez ohledu na zavinění je nespravedlivá."* Neutralizace: jde o standardní konstrukci odpovědnosti právnických osob dle zákona č. 250/2016 Sb., vyvážená liberačním důvodem; požadavek systémové organizace agendy je legitimní u subjektu, který zaměstnává osoby pobírající dávky.
+- *„Dvojnásobná sazba oproti fyzickým osobám porušuje rovnost."* Neutralizace: rozlišení odráží typově vyšší ekonomickou kapacitu a význam povinností zaměstnavatelů, peněžních ústavů a dodavatelů energií pro funkčnost dávkového systému; ústavně jde o přípustnou diferenciaci.
+- Slabé místo: i 20 000 Kč je pro velké banky či energetické společnosti zanedbatelné — reálným motivátorem je spíše reputační riziko a možnost opakovaných pokut za každou nesplněnou výzvu.
+
+#### H. Praktický závěr
+
+Právnická osoba odpovídá za nesdělení rozhodných údajů na výzvu (či nedodržení lhůty a formátu dle § 50a/§ 50b) objektivně, s pokutou do 20 000 Kč; zprostí se jen prokázáním veškerého požadovatelného úsilí. Projednává orgán, jehož výzva nebyla splněna. Klíčová je vnitřní organizace: sledování datové schránky, zastupitelnost a dodržování formátů.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Ověřit řádnost výzvy/žádosti (kanál, formát, náležitosti) — vadná žádost odpovědnost nezakládá.
+- [ ] Zdokumentovat doručení a běh 8denní lhůty.
+- [ ] Posoudit liberační důvod (systémová opatření vs. vnitřní selhání).
+- [ ] Při výměře pokuty zohlednit dodatečné splnění a dopad na řízení.
+- [ ] Nastavit interní procesy (datová schránka, zastupitelnost, formáty datových zpráv).
+
+**Typicky rozhodné důkazy / podklady:** výzva a doklad o doručení, záznamy o odeslání potvrzení, interní předpisy o mzdové agendě a zastupitelnosti, doklady o technických poruchách, vyjádření obviněné právnické osoby.
+
 ---
 
 ### § 59 — Příslušnost k projednání přestupků a procesní pravidla
@@ -798,6 +1603,43 @@ Příslušnost k projednání: viz § 59.
 § 59 určuje věcnou a místní příslušnost pro projednání přestupků nesplnění oznamovací povinnosti (§ 57 odst. 2 a § 58 odst. 1): přestupky projednává **orgán PHN, na jehož výzvu povinnost nebyla splněna**. Tím je vyloučena pochybnost o příslušnosti v případě, kdy totéž povinnosti mohl být vyzván různými orgány v různých místech — rozhodující je orgán vydávající konkrétní výzvu, jejíž nesplnění je předmětem řízení.
 
 Přestupky dle § 57 odst. 1 (porušení mlčenlivosti) § 59 výslovně nezahrnuje — pro ně platí obecná příslušnost dle zákona č. 250/2016 Sb., o odpovědnosti za přestupky a řízení o nich, a pravděpodobně příslušný obecný správní orgán (obecní úřad s rozšířenou působností). Pro vybírání a vymáhání pořádkových pokut dle § 49 odst. 6 platí § 59 odst. 5 (odkaz v zákoně na projednávání přestupků) obdobně — tedy rovněž příslušný orgán PHN.
+
+#### F. Kazuistika
+
+**1. Modelová situace.** Krajská pobočka Úřadu práce v Brně vyzvala dle § 50 odst. 1 zaměstnavatele se sídlem v Praze (akciovou společnost) ke sdělení údajů o příjmu společně posuzované osoby; zaměstnavatel výzvu nesplnil. Pražská společnost v zahájeném přestupkovém řízení namítá místní nepříslušnost brněnské pobočky — podle ní má věc projednat správní orgán v místě jejího sídla, kde k „spáchání" nečinností došlo. Důkazy: výzva s doručenkou, spisová dokumentace o nesplnění, výpis sídla společnosti.
+
+**2. Právní otázka.** Který orgán je příslušný k projednání přestupku právnické osoby spočívajícího v nesplnění výzvy — orgán, který výzvu vydal, nebo orgán určený podle obecných pravidel místní příslušnosti?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 59 — přestupky dle § 57 odst. 2 a § 58 odst. 1 projednávají orgány pomoci v hmotné nouzi, na jejichž výzvu nebyla povinnost splněna.
+- *Související ustanovení téhož zákona:* § 57 odst. 2 a § 58 odst. 1 (skutkové podstaty), § 57 odst. 1 (porušení mlčenlivosti — § 59 na ně nedopadá), § 49 odst. 6 (odkaz na „§ 59 odst. 5" pro vybírání a vymáhání pořádkových pokut).
+- *Související předpisy:* § 60 a násl. zákona č. 250/2016 Sb. (obecná věcná a místní příslušnost — obecní úřad obce s rozšířenou působností podle místa spáchání) — § 59 PHN je vůči nim lex specialis; zákon č. 17/2012 Sb. (celní správa při vymáhání).
+- *Judikatura:* NSS u speciálních příslušnostních pravidel zdůrazňuje, že výslovná zákonná úprava příslušnosti ve zvláštním zákoně vylučuje obecná pravidla přestupkového zákona; rozhodnutí vydané nepříslušným orgánem je zatíženo vadou, jež může vést k jeho zrušení.
+
+**4. Subsumpce.** Skutková podstata spadá pod § 58 odst. 1 → uplatní se speciální pravidlo § 59: příslušný je orgán, na jehož výzvu nebyla povinnost splněna, tedy krajská pobočka ÚP v Brně. Námitka místní nepříslušnosti podle sídla společnosti neobstojí — obecná pravidla zákona č. 250/2016 Sb. jsou vyloučena speciální úpravou. Naopak u přestupku porušení mlčenlivosti (§ 57 odst. 1) by se příslušnost řídila obecným režimem.
+
+**5. Řešení.** Brněnská pobočka řízení dokončí a námitku nepříslušnosti zamítne s odkazem na § 59. Praktická výhoda konstrukce: rozhoduje orgán, který zná obsah výzvy, rozhodné okolnosti i dopad nesplnění na konkrétní dávkové řízení — odpadá předávání spisů. Obrana obviněného se musí soustředit na věcné otázky (řádnost výzvy, liberace), nikoli na příslušnost.
+
+**6. Varianty.** (1) Vydaly-li by výzvy témuž zaměstnavateli dvě různé pobočky, každá projednává nesplnění vlastní výzvy — může vzniknout vícero souběžných řízení o samostatných skutcích. (2) U přestupku zaměstnance dle § 57 odst. 1 (mlčenlivost) projedná věc obecní úřad obce s rozšířenou působností podle obecných pravidel — orgán PHN zde příslušný není.
+
+#### G. Protiargumenty a rizika
+
+- *„Orgán, jehož výzva byla ignorována, je ‚poškozeným' i soudcem ve vlastní věci."* Nejsilnější systémová námitka; neutralizace: orgán hájí veřejný zájem, nikoli vlastní subjektivní právo, a jeho rozhodnutí podléhá odvolání (MPSV) i soudnímu přezkumu — obdobné konstrukce (pořádkové pokuty) jsou v právním řádu běžné. Konkrétní podjatost úředních osob lze namítat dle správního řádu.
+- *„Odkaz § 49 odst. 6 na ‚§ 59 odst. 5' je odkazem na neexistující ustanovení."* Legislativní nedůslednost (po novelizacích § 59 odstavce nemá); neutralizace výkladem: odkaz se vykládá podle smyslu — vybírání a vymáhání pořádkových pokut sleduje režim platný pro pokuty za přestupky (dělená správa, vymáhání celním úřadem); při pochybnostech nutno postupovat ve prospěch adresáta.
+- Slabé místo: pro přestupek dle § 57 odst. 1 zákon zvláštní příslušnost nestanoví — nejednotná praxe, kdo věc projednává, oslabuje vymahatelnost mlčenlivosti.
+
+#### H. Praktický závěr
+
+Přestupky nesplnění součinnostních povinností (§ 57 odst. 2, § 58 odst. 1) projednává vždy orgán pomoci v hmotné nouzi, jehož výzva nebyla splněna — speciální pravidlo vylučuje obecnou příslušnost přestupkového zákona. Porušení mlčenlivosti (§ 57 odst. 1) se projednává v obecném režimu zákona č. 250/2016 Sb.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Určit skutkovou podstatu (§ 57 odst. 2 / § 58 odst. 1 → § 59; § 57 odst. 1 → obecná příslušnost).
+- [ ] Identifikovat orgán, který vydal nesplněnou výzvu.
+- [ ] Námitky soustředit na řádnost výzvy a liberaci, nikoli na příslušnost.
+- [ ] Případnou podjatost úředních osob uplatnit dle správního řádu.
+- [ ] U pořádkových pokut dle § 49 odst. 6 řešit režim vybírání a vymáhání výkladem odkazu na § 59.
+
+**Typicky rozhodné důkazy / podklady:** výzva s identifikací vydávajícího orgánu a doručenkou, spis dávkového řízení, doklady o ne/splnění povinnosti, organizační podklady o příslušnosti poboček.
 
 ---
 

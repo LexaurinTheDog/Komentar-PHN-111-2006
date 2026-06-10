@@ -45,6 +45,41 @@ Formulace „ministerstvo vydá vyhlášku" vyjadřuje **obligatorní charakter 
 
 Správa dávek a výplatní procesy popsané prováděcím předpisem jsou v zákonném rámci podrobněji upraveny v části páté zákona; srov. [04-cast5-organizace-rizeni.md](04-cast5-organizace-rizeni.md).
 
+#### F. Kazuistika
+
+**1. Modelová situace.** Krajská pobočka Úřadu práce rozhodla, že část příspěvku na živobytí pana N., dlouhodobého příjemce dávky, bude nadále vyplácena formou poukázek opravňujících k nákupu zboží. Pan N. v odvolání namítá, že konkrétní podmínky a omezení poukázkové výplaty, o něž se rozhodnutí opírá, stanoví toliko prováděcí vyhláška č. 389/2011 Sb., která podle něj překračuje meze zmocnění § 80, neboť zavádí podmínky nad rámec § 29 zákona. Účastníky jsou pan N. (příjemce dávky), krajská pobočka Úřadu práce (orgán pomoci v hmotné nouzi) a MPSV (odvolací orgán). Důkazně je třeba obstarat rozhodnutí (oznámení) o způsobu výplaty, spis dávkového řízení a znění vyhlášky účinné k rozhodnému dni.
+
+**2. Právní otázka.** Může správní orgán, resp. správní soud odepřít aplikaci ustanovení vyhlášky vydané na základě § 80, jestliže vykračuje z mezí zákonného zmocnění (ultra vires)?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 80 — obligatorní a taxativní zmocnění ministerstva k vydání vyhlášky k provedení § 29, § 50a odst. 2, § 50b odst. 1 a § 63 odst. 3.
+- *Související ustanovení téhož zákona:* § 29 (nepeněžní a poukázková forma výplaty příspěvku na živobytí), § 50a odst. 2 a § 50b odst. 1 (podmínky doplatku na bydlení v ubytovacích zařízeních a jiných než standardních bytových jednotkách), § 63 odst. 3 (technický způsob výplaty dávek).
+- *Související předpisy:* čl. 79 odst. 3 Ústavy (ministerstva vydávají předpisy „na základě a v mezích zákona"), čl. 30 odst. 2 a čl. 41 odst. 1 Listiny (práva na pomoc v hmotné nouzi se lze domáhat jen v mezích prováděcích zákonů — nikoli vyhlášek), vyhláška č. 389/2011 Sb.
+- *Judikatura:* čl. 95 odst. 1 Ústavy a ustálená judikatura Ústavního soudu k mezím podzákonné normotvorby — vyhláška smí zákon pouze konkretizovat (secundum et intra legem), nesmí zakládat nové povinnosti ani podmínky nároku; soud je oprávněn posoudit soulad vyhlášky se zákonem a nesouladné ustanovení neaplikovat.
+
+**4. Subsumpce.** Vyhláška č. 389/2011 Sb. byla vydána na výslovném zákonném podkladě § 80 a úprava poukázkové výplaty spadá do předmětu § 29 — potud je delegace dodržena. Sporné je, zda napadené pravidlo vyhlášky jen technicky konkretizuje zákonné podmínky výplaty, nebo zda materiálně zužuje zákonný nárok (pak by šlo o exces ze zmocnění).
+
+**5. Řešení.** Odvolací orgán i správní soud posoudí námitku ultra vires incidenčně: shledají-li exces, příslušné ustanovení vyhlášky neaplikují a rozhodnou přímo podle § 29 zákona; rozhodnutí o způsobu výplaty tím nemusí padnout, obstojí-li na samotném zákonném základě. Prakticky je třeba námitku překročení zmocnění vznést již v odvolání a následně ji uplatnit ve správní žalobě.
+
+**6. Varianty.** (a) Kdyby ministerstvo vyhlášku v rozporu s obligatorním příkazem „vydá" vůbec nevydalo, musel by orgán aplikovat přímo zákon a neurčitost prováděcí roviny by nesměla jít k tíži žadatele. (b) Kdyby vyhláška upravovala jen ryze technické náležitosti poukázek bez dopadu na rozsah nároku, o exces nejde a aplikuje se bez dalšího.
+
+#### G. Protiargumenty a rizika
+
+- Formulaci „ministerstvo vydá" lze číst jako pouhý legislativní pokyn bez právní vynutitelnosti — nečinnost ministerstva nelze napadnout žalobou. *Neutralizace:* obligatorní dikce zakládá právní povinnost; její porušení se nekompenzuje žalobou na vydání předpisu, nýbrž přímou aplikací zákona, povinnost tím však není iluzorní.
+- Lze tvrdit, že výčet čtyř ustanovení v § 80 je jen rámcový a vyhláška smí upravit i navazující otázky. *Neutralizace:* delegace je taxativní; úprava mimo předmět § 29, § 50a odst. 2, § 50b odst. 1 a § 63 odst. 3 je ultra vires a neaplikovatelná.
+- Slabé místo: k samotné vyhlášce č. 389/2011 Sb. komentář necituje konkrétní judikaturu; argumentace excesu se opírá o obecné ústavní principy, jejichž aplikace na konkrétní pravidlo vyžaduje pečlivé odůvodnění.
+
+#### H. Praktický závěr
+
+§ 80 je úzké, obligatorní zmocnění: každá norma vyhlášky č. 389/2011 Sb. musí být přiřaditelná k jednomu ze čtyř odkazovaných ustanovení zákona a smí je pouze konkretizovat, nikoli doplňovat o nové podmínky nároku.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Ověřit znění vyhlášky č. 389/2011 Sb. účinné k rozhodnému dni a její zmocňovací titul (§ 29 / § 50a odst. 2 / § 50b odst. 1 / § 63 odst. 3).
+- [ ] Posoudit, zda sporné pravidlo vyhlášky jen konkretizuje zákon, nebo materiálně mění rozsah nároku.
+- [ ] Námitku překročení zmocnění uplatnit již v odvolání a navrhnout incidenční neaplikaci vyhlášky (čl. 95 odst. 1 Ústavy).
+
+**Typicky rozhodné důkazy / podklady:** rozhodnutí či oznámení o způsobu výplaty dávky, spis dávkového řízení, relevantní znění vyhlášky č. 389/2011 Sb. a porovnání s textem zmocňujících ustanovení zákona.
+
 ---
 
 ### § 81 — Přechodná ustanovení
@@ -129,6 +164,42 @@ Odst. 7 reaguje na skutečnost, že zákon č. 213/2002 Sb. zachoval v čl. II b
 
 Procesní aspekty organizace a příslušnosti orgánů pomoci v hmotné nouzi, na něž přechodná ustanovení věcně navazují, jsou podrobně pojednány v [04-cast5-organizace-rizeni.md](04-cast5-organizace-rizeni.md).
 
+#### F. Kazuistika
+
+**1. Modelová situace.** Paní H. pobírala od roku 2004 pravomocně přiznanou opakovanou dávku sociální péče podle zák. č. 482/1991 Sb.; nárok trval i k 1. 1. 2007 a dávka jí byla nadále vyplácena. Orgán pomoci v hmotné nouzi, na nějž přešla působnost, v březnu 2007 posoudil její nárok na příspěvek na živobytí a zjistil, že by náležel o 350 Kč měsíčně méně než dosavadní dávka. Rozhodl proto o odnětí dávky sociální péče ode dne následujícího po období, za které již byla vyplacena, a od téhož dne přiznal příspěvek na živobytí. Paní H. v odvolání žádá zachování dávky v původní výši, případně tvrdí, že změna měla být provedena vždy zpětně k 1. 1. 2007. Důkazy: rozhodnutí o přiznání dávky sociální péče, doklady o příjmech a poměrech okruhu společně posuzovaných osob, výpočet příspěvku na živobytí, přehled vyplacených období.
+
+**2. Právní otázka.** Postupoval orgán správně, když při zjištění, že příspěvek na živobytí náleží v částce nižší o 100 Kč a více, odňal dávku sociální péče pouze do budoucna (ode dne po posledním vyplaceném období), a nikoli zpětně k 1. 1. 2007?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 81 odst. 3 — pětistupňový mechanismus srovnání dosavadní dávky sociální péče s příspěvkem na živobytí, lhůta posouzení do 30. 4. 2007, hranice de minimis 100 Kč.
+- *Související ustanovení téhož zákona:* § 21 a násl. (nárok a výše příspěvku na živobytí), § 82 (zrušení zák. č. 482/1991 Sb.), § 83 (účinnost 1. 1. 2007 jako rozhodný den).
+- *Související předpisy:* zák. č. 482/1991 Sb., o sociální potřebnosti (podmínky trvání nároku k 31. 12. 2006), zák. č. 110/2006 Sb., o životním a existenčním minimu (částky pro výpočet), správní řád.
+- *Judikatura:* ustálená judikatura Ústavního soudu a Nejvyššího správního soudu k intertemporálnímu právu — zákaz pravé retroaktivity v neprospěch adresáta, zásadní přípustnost retroaktivity nepravé a ochrana legitimního očekávání příjemců sociálních dávek (čl. 30 odst. 2 Listiny).
+
+**4. Subsumpce.** Dávka byla pravomocně přiznána před 1. 1. 2007 a nárok k tomuto dni trval → režim odst. 3. Posouzení proběhlo ve lhůtě do 30. 4. 2007. Rozdíl 350 Kč v neprospěch nové dávky přesahuje hranici 100 Kč → dopadá poslední stupeň mechanismu (odnětí dávky sociální péče a současné přiznání příspěvku na živobytí do budoucna). Sporná může být jen správnost výpočtu příspěvku (okruh společně posuzovaných osob, započitatelné příjmy) — na ní závisí zařazení do správného stupně.
+
+**5. Řešení.** Postup orgánu odpovídá zákonu: § 81 odst. 3 věta poslední velí odejmout dávku sociální péče ode dne následujícího po posledním vyplaceném období a od téhož dne přiznat příspěvek na živobytí; již vyplacené částky se nevracejí. Zpětné řešení k 1. 1. 2007 (přiznání s doplatkem) zákon vyhrazuje výlučně opačné situaci, kdy je nová dávka o 100 Kč a více vyšší — asymetrie je vědomou ochranou příjemce. Odvolání paní H. může uspět jen zpochybněním výpočtu příspěvku, nikoli konstrukce přechodného mechanismu.
+
+**6. Varianty.** (a) Činil-li by rozdíl jen 80 Kč, pokračovala by výplata dosavadní dávky sociální péče beze změny až do nejbližší změny rozhodných skutečností (pravidlo de minimis). (b) Nestihl-li by orgán posouzení do 30. 4. 2007, výplata dávky sociální péče by nezanikla bez dalšího — odnětí vyžaduje zjištění a rozhodnutí orgánu a lhůtu je nutno vykládat jako pořádkovou ve prospěch příjemce, nikoli jako prekluzi nároku.
+
+#### G. Protiargumenty a rizika
+
+- Lze tvrdit, že lhůta do 30. 4. 2007 je prekluzivní a jejím marným uplynutím výplata dávky sociální péče zaniká ex lege. *Neutralizace:* zákon garantuje, že nárok na výplatu „po tuto dobu nezaniká", a každé odnětí váže na zjištění a rozhodnutí orgánu; výklad k tíži příjemce by kolidoval s čl. 30 odst. 2 Listiny a ochranou důvěry v právo.
+- Asymetrie odst. 3 (zpětný doplatek při zvýšení, ale snížení jen pro futuro) může být napadána jako nerovnost a zdroj bezdůvodného obohacení příjemců. *Neutralizace:* jde o záměrné rozhodnutí zákonodárce respektující zákaz pravé retroaktivity; dávky vyplacené v přechodném období byly přijaty v dobré víře na základě trvajícího pravomocného přiznání.
+- Slabé místo: komentář neuvádí judikaturu přímo k § 81; argumentace stojí na textu zákona a obecných intertemporálních principech, což u atypických skutkových stavů (např. změna poměrů v průběhu posuzování) ponechává výkladový prostor.
+
+#### H. Praktický závěr
+
+§ 81 má dnes význam především pro dobíhající spory z přechodného období a jako metodologický vzor intertemporální úpravy dávkových systémů: neskončená řízení se dělí časovou hranicí 1. 1. 2007 (odst. 1), odvolání se dokončují výhradně postaru (odst. 2) a trvající dávky se transformují pětistupňovým srovnávacím mechanismem s hranicí 100 Kč (odst. 3); odst. 4–7 řeší dílčí otázky speciálními pravidly.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Určit, který odstavec § 81 dopadá: neskončené řízení I. stupně (odst. 1), odvolací řízení (odst. 2), pravomocně přiznaná trvající dávka (odst. 3), či speciální pravidla (odst. 4–7).
+- [ ] U odst. 1 rozdělit posuzované období (do 31. 12. 2006 staré právo, od 1. 1. 2007 nové) a počítat s prodloužením lhůty pro rozhodnutí o 30 dnů.
+- [ ] U odst. 3 ověřit správnost výpočtu příspěvku na živobytí a zařazení do správného stupně mechanismu (hranice 100 Kč, směr rozdílu).
+- [ ] U dlužného příspěvku na výživu dítěte (odst. 4) zkoumat promlčení uplynutím 31. 12. 2007.
+
+**Typicky rozhodné důkazy / podklady:** rozhodnutí o přiznání dávky sociální péče, spis dávkového řízení, doklady o příjmech a sociálních poměrech, výpočtové podklady k příspěvku na živobytí, přehled vyplacených období.
+
 ---
 
 ## Část sedmá — Závěrečná ustanovení
@@ -178,6 +249,41 @@ Zákon č. 111/2006 Sb. výslovně zrušuje pouze zákonné předpisy. Provádě
 
 Materiální kontinuita je zajištěna § 81 (přechodná ustanovení), který stanoví, že účinky právních aktů vydaných za dosavadní právní úpravy zůstávají zachovány za podmínek a v mezích tam stanovených. Derogace zákonů č. 482/1991 Sb. a jeho novel tedy není absolutní z hlediska právních účinků — pro přechodné období (zejm. do 30. 4. 2007) dosavadní nároky nadále existují.
 
+#### F. Kazuistika
+
+**1. Modelová situace.** Orgán, na nějž přešla dávková agenda, vyzval v únoru 2007 pana K. k vrácení přeplatku na dávce sociální péče, který vznikl v průběhu roku 2006 zamlčením příjmu. Pan K. namítá, že zákon č. 482/1991 Sb. byl podle § 82 k 1. 1. 2007 zrušen, takže povinnost vrátit přeplatek zanikla a řízení o ní nelze vést. Důkazy: rozhodnutí o přiznání a výplatě dávky za rok 2006, doklady o zamlčeném příjmu, vyúčtování přeplatku.
+
+**2. Právní otázka.** Zaniká derogací zákona č. 482/1991 Sb. provedenou § 82 hmotněprávní povinnost vrátit přeplatek na dávce sociální péče vzniklý za účinnosti zrušeného zákona?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 82 — taxativní zrušení zák. č. 482/1991 Sb. a pěti jeho samostatných novel k 1. 1. 2007.
+- *Související ustanovení téhož zákona:* § 81 (přechodná ustanovení zachovávající účinky právních aktů a nároků z dosavadní úpravy), § 83 (účinnost).
+- *Související předpisy:* zák. č. 482/1991 Sb. (hmotněprávní základ přeplatku vzniklého před 1. 1. 2007), správní řád (řízení o povinnosti vrátit přeplatek).
+- *Judikatura:* obecně sdílený závěr doktríny i judikatury (Ústavní soud, Nejvyšší správní soud), že derogace předpisu působí ex nunc a nedotýká se práv a povinností vzniklých za jeho účinnosti; právní poměry se posuzují podle práva účinného v době jejich vzniku (zákaz pravé retroaktivity).
+
+**4. Subsumpce.** Přeplatek vznikl za účinnosti zák. č. 482/1991 Sb.; § 82 ruší předpis pro futuro, nikoli právní vztahy z něj vzniklé, a § 81 s trváním dosavadních nároků a řízení výslovně počítá. Sporná není existence povinnosti, nýbrž jen orgán příslušný k vymáhání po přechodu působnosti a procesní režim.
+
+**5. Řešení.** Námitka pana K. neobstojí: povinnost vrátit přeplatek vzniklá před 1. 1. 2007 trvá a posoudí se hmotněprávně podle zák. č. 482/1991 Sb. ve znění účinném v době vzniku přeplatku; derogace podle § 82 jí nebrání. Zvláštní roční promlčení podle § 81 odst. 4 dopadá jen na dlužný příspěvek na výživu dítěte, nikoli na obecné přeplatky dávek.
+
+**6. Varianty.** (a) Šlo-li by o dlužný příspěvek na výživu dítěte podle § 5 zák. č. 482/1991 Sb., pohledávka by se promlčela uplynutím 31. 12. 2007 (§ 81 odst. 4) a při vznesené námitce promlčení by vymáhání neuspělo. (b) Opíralo-li by se vymáhané pravidlo jen o prováděcí vyhlášku ke zrušenému zákonu (např. vyhl. č. 182/1991 Sb.), ztratilo by po 1. 1. 2007 aplikovatelnost spolu se zánikem delegačního podkladu.
+
+#### G. Protiargumenty a rizika
+
+- Protiargument: mlčí-li § 82 o prováděcích vyhláškách, zůstaly platné a použitelné i po 1. 1. 2007. *Neutralizace:* derogací zmocňujícího zákona ztrácí podzákonný předpis materiální zákonný podklad; jeho formální „přežití" nemá aplikační účinky — jde o mezeru jen formální povahy, jak uvádí výklad výše.
+- Protiargument: taxativní výčet šesti rušených předpisů může být neúplný, a derogace tudíž děravá. *Neutralizace:* novely inkorporované do textu zákona zanikají spolu s ním; samostatně bylo třeba zrušit jen novelizační zákony, které by jinak formálně přetrvávaly — výčet je v tomto smyslu úplný.
+- Slabé místo: výslovně nevyřešený osud podzákonných předpisů vyvolával počátkem roku 2007 praktickou nejistotu; spolehlivým vodítkem je až vydání nových prováděcích předpisů na základě § 80.
+
+#### H. Praktický závěr
+
+§ 82 ruší dosavadní systém sociální potřebnosti ex nunc k 1. 1. 2007; práva, povinnosti a pohledávky vzniklé před tímto dnem trvají a vypořádávají se v režimu přechodných ustanovení § 81 podle dosavadního práva.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Ověřit, zda posuzovaný vztah (nárok, přeplatek, pohledávka) vznikl před 1. 1. 2007 — pak se hmotněprávně řídí zák. č. 482/1991 Sb.
+- [ ] Zkontrolovat, zda nedopadá zvláštní přechodné pravidlo § 81 (zejm. roční promlčení podle odst. 4).
+- [ ] Neaplikovat pravidla prováděcích předpisů ke zrušenému zákonu, která po 1. 1. 2007 postrádají zákonný podklad.
+
+**Typicky rozhodné důkazy / podklady:** rozhodnutí a spisy z doby před 1. 1. 2007, doklady o vzniku a výši přeplatku či pohledávky, datace rozhodných úkonů.
+
 ---
 
 ### § 83 — Účinnost
@@ -207,6 +313,41 @@ Zákon č. 111/2006 Sb. byl přijat jako součást rozsáhlého sociálně-refor
 #### Podpisy
 
 Text zákona uzavírají podpisy ústavních činitelů (předseda Poslanecké sněmovny, prezident republiky a předseda vlády), které jsou součástí originálu zákona a zákonnou podmínkou platnosti. V konsolidovaném znění zákona k 1. 1. 2026 jsou podpisy součástí archivního textu a nemají normativní účinky.
+
+#### F. Kazuistika
+
+**1. Modelová situace.** Pan S. podal 15. 12. 2006 žádost o opakovanou dávku sociální péče; správní orgán o ní do 31. 12. 2006 nerozhodl. V lednu 2007 orgán pomoci v hmotné nouzi, na nějž působnost přešla, řeší, podle jakého práva a v jaké lhůtě rozhodnout. Pan S. současně namítá, že zákon č. 111/2006 Sb. na jeho věc nelze použít vůbec, protože v době podání žádosti ještě nebyl účinný. Důkazy: žádost s podacím razítkem, spis řízení dokládající jeho stav k 31. 12. 2006.
+
+**2. Právní otázka.** Od kterého okamžiku je orgán povinen aplikovat zákon č. 111/2006 Sb. na řízení zahájené před 1. 1. 2007 a jaký význam má datum účinnosti podle § 83 pro počítání lhůt přechodných ustanovení?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 83 — nabytí účinnosti 1. 1. 2007 po cca devítiměsíční legisvakanci (vyhlášení 31. 3. 2006).
+- *Související ustanovení téhož zákona:* § 81 odst. 1 (smíšená aplikace starého a nového práva v neskončených řízeních, prodloužení lhůty o 30 dnů); všechny lhůty § 81 navázané na den účinnosti (30. 4. 2007, 31. 12. 2007).
+- *Související předpisy:* zák. č. 108/2006 Sb. a zák. č. 110/2006 Sb. (synchronní účinnost reformního balíčku k 1. 1. 2007), pravidla vyhlašování ve Sbírce zákonů (platnost vyhlášením, vacatio legis).
+- *Judikatura:* judikatura Ústavního soudu k principu právního státu (čl. 1 odst. 1 Ústavy) — požadavek přiměřené legisvakance a předvídatelnosti práva; nepravá retroaktivita (aplikace nového práva na trvající vztahy od jeho účinnosti) je zásadně přípustná, pravá retroaktivita zásadně zakázána.
+
+**4. Subsumpce.** Žádost byla podána za účinnosti zák. č. 482/1991 Sb. a řízení nebylo k 1. 1. 2007 pravomocně skončeno → dopadá § 81 odst. 1: nárok za dobu do 31. 12. 2006 se posoudí podle dosavadních předpisů, od 1. 1. 2007 podle nového zákona. Aplikace nového zákona od jeho účinnosti na trvající řízení je nepravou retroaktivitou, nikoli zakázanou retroaktivitou pravou. Den 1. 1. 2007 podle § 83 je zároveň počátkem všech lhůt § 81.
+
+**5. Řešení.** Orgán řízení dokončí s časovým rozdělením posuzovaných období a s lhůtou pro rozhodnutí prodlouženou o 30 dnů; námitka pana S. o nepoužitelnosti nového zákona neobstojí, jeho nárok za prosinec 2006 však musí být posouzen podle dosavadních předpisů. Odůvodnění rozhodnutí musí obě období a použité právo zřetelně rozlišit.
+
+**6. Varianty.** (a) Byla-li by žádost podána až 2. 1. 2007, použil by se výlučně nový zákon bez přechodného režimu. (b) Šlo-li by o odvolání proti rozhodnutí vydanému v prosinci 2006, dokončilo by se odvolací řízení výhradně podle předpisů účinných před 1. 1. 2007 (§ 81 odst. 2) a předěl účinnosti by se v aplikaci práva vůbec neprojevil.
+
+#### G. Protiargumenty a rizika
+
+- Protiargument: aplikace nového zákona na řízení zahájená před jeho účinností porušuje zákaz retroaktivity. *Neutralizace:* jde o retroaktivitu nepravou, ústavně zásadně přípustnou; pravé zpětné působení je vyloučeno právě rozdělením posuzovaných období v § 81 odst. 1.
+- Protiargument: devítiměsíční legisvakance byla pro adresáty dávek (zranitelné osoby) nedostatečná. *Neutralizace:* legisvakance slouží primárně aplikujícím orgánům a přípravě prováděcích předpisů a metodik; příjemce chrání kontinuitní mechanismy § 81 (automatické pokračování výplat do posouzení nároku).
+- Slabé místo: k samotnému § 83 specifická judikatura prakticky neexistuje (ustanovení o účinnosti zpravidla není sporné); výklad se opírá o obecné principy intertemporálního práva.
+
+#### H. Praktický závěr
+
+§ 83 určuje jediný rozhodný den — 1. 1. 2007 — od něhož se odvíjí celý intertemporální režim zákona; všechny formulace „den nabytí účinnosti" v § 81 i lhůty 30. 4. 2007 a 31. 12. 2007 se vztahují k tomuto datu, a to v synchronizaci se zákony č. 108/2006 Sb. a č. 110/2006 Sb.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] U každé právně významné skutečnosti určit, zda nastala před 1. 1. 2007, nebo od tohoto dne.
+- [ ] Lhůty přechodných ustanovení (§ 81) počítat důsledně ode dne účinnosti podle § 83.
+- [ ] Při výkladu navazujících pojmů zohlednit synchronní účinnost zák. č. 108/2006 Sb. a č. 110/2006 Sb.
+
+**Typicky rozhodné důkazy / podklady:** podací razítka a datace procesních úkonů, spisová dokumentace prokazující stav řízení k 31. 12. 2006, doklady o trvání nároku k rozhodnému dni.
 
 ---
 

@@ -102,6 +102,11 @@ Správa dávek a výplatní procesy popsané prováděcím předpisem jsou v zá
 
 **Výklad:**
 
+**Judikatura (z místních zdrojů):**
+
+- *NSS* [4 Ads 35/2011 - 75](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/622450) — 15. 9. 2011
+  > „Naopak pro naplnění tohoto principu je nezbytné, aby takový akt byl zrušen a věc byla vrácena správnímu orgánu, kterému se tak umožní vyčkat na opětovné splnění základní podmínky pro vydání rozhodnutí podle § 81 odst. 3 zákona č. 111/2006 Sb., která spočívá v novém pravomocném rozhodnutí o úpravě dávky sociální péče za dobu do 31. 12. 2006"
+
 #### Historický kontext — přechod od zákona o sociální potřebnosti
 
 Zákon č. 482/1991 Sb., o sociální potřebnosti, platil od 1. 10. 1991 do 31. 12. 2006. Zákon č. 111/2006 Sb. jej s účinností od **1. 1. 2007** nahradil novým systémem dávek pomoci v hmotné nouzi. § 81 řeší, jak se vypořádat s řízeními, dávkami a právními vztahy vzniknuvšími za předchozí právní úpravy, přičemž je nutné chránit práva příjemců dávek a zároveň zachovat plynulost výplat.

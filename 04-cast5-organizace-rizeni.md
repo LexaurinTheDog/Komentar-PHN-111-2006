@@ -217,6 +217,11 @@ Krajská pobočka ÚP je jediným prvostupňovým rozhodovacím orgánem o všec
 
 **Výklad:**
 
+**Judikatura (z místních zdrojů):**
+
+- *NSS* [6 Ads 95/2025 - 25](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/748586) — 8. 1. 2026
+  > „Právní úprava institutu šetření v místě pro účely ověření skutečností rozhodných pro nárok na dávku a její výši obsažená v § 63 zákona č. 111/2006 Sb., o pomoci v hmotné nouzi, se totiž co do svého obsahu téměř shoduje s právní úpravou v zákoně o státní sociální podpoře"
+
 #### Souhlas jako podmínka vstupu — ústavní kontext (odst. 1)
 
 Ustanovení § 63 odst. 1 zakládá oprávnění vstupu do obydlí **výlučně na dobrovolném souhlasu** dotčených osob. Tím zákon reflektuje čl. 12 Listiny základních práv a svobod, který zaručuje nedotknutelnost obydlí a přípouští vstup jiných osob nebo prohlídku jen v zákonem taxativně vymezených případech (typicky příkaz soudu nebo zákonné oprávnění při bezprostředním ohrožení). Zákon o PHN nepřiznává zaměstnancům orgánů právo vniknout do obydlí bez souhlasu — jde o kvalitativně odlišné řešení od pravomocí policistů nebo inspektorů práce. Důsledek tohoto konceptu je popsán v odst. 2.
@@ -617,6 +622,11 @@ Příslušnost krajské pobočky se řídí skutečným pobytem žadatele (ne tr
 
 **Výklad:**
 
+**Judikatura (z místních zdrojů):**
+
+- *NSS* [8 Ads 52/2015 - 39](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/635726) — 19. 8. 2015
+  > „Podle § 68 zákona č. 111/2006 Sb., o pomoci v hmotné nouzi, účinném v době vedení správního řízení, byly osoby společně posuzované se žadatelem o dávku nebo jejím příjemcem účastníky správního řízení pouze tehdy, šlo-li o řízení o přeplatku na dávce. Přestože zákon o hmotné nouzi výslovně nestanovil, že účastníkem řízení o pomoci v hmotné nouzi je oprávněná osoba (žadatel) resp. příjemce, je bezpečně zřejmé, že osoby společně posuzované jsou účastníky pouze specifického řízení…"
+
 #### Omezený okruh účastníků jako odchylka od § 27 SŘ
 
 Podle § 27 odst. 1 SŘ jsou účastníky řízení osoby, o jejichž právech nebo povinnostech má být v řízení rozhodováno. Osoby společně posuzované jsou sice pro výpočet dávky zásadní (jejich příjmy a majetkové poměry vstupují do rozhodných veličin), přesto zákon jejich procesní postavení **omezuje**: účastníky řízení jsou pouze tehdy, jde-li o přeplatek, který samy způsobily. Ve všech ostatních řízeních (přiznání dávky, změna výše, odnětí) **nejsou účastníky**. Toto omezení snižuje administrativní komplexnost řízení a odpovídá logice, že o dávce rozhoduje v první řadě žadatel/příjemce, nikoli osoby s ním žijící; tito však nemají autonomní právo odvolat se ani nahlédnout do spisu (s výjimkou přeplatku).
@@ -915,6 +925,11 @@ Veškerá podání podle zákona o PHN lze (při existenci veřejnoprávní smlo
 > *(9) Není-li potvrzení o výši rozhodného příjmu uvedeného v § 9 odst. 1 písm. a) předloženo žadatelem o dávku, zjišťuje orgán pomoci v hmotné nouzi výši tohoto příjmu postupem podle § 50b odst. 1 vět první, druhé a čtvrté nebo § 50b odst. 2; nezjistí-li orgán pomoci v hmotné nouzi rozhodný příjem tímto postupem, vyzve k předložení potvrzení o výši příjmu žadatele o dávku. Věta první se vztahuje i na zjišťování výše nákladů za plyn nebo elektřinu, které v rozhodném období zaplatila oprávněná osoba nebo osoba společně s ní posuzovaná, nebo zjišťování výše přeplatku na nákladech za plyn nebo elektřinu, který byl v rozhodném období těmto osobám vrácen.*
 
 **Výklad:**
+
+**Judikatura (z místních zdrojů):**
+
+- *NSS* [3 Ads 130/2010 - 73](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/620171) — 1. 12. 2010
+  > „Ustanovení § 72 zákona č. 111/2006 Sb. upravuje náležitosti žádosti o dávku příspěvek na živobytí, kde jsou stanoveny zákonné požadavky na obsah žádosti o dávku, přičemž se stanoví pouze takové náležitosti žádosti, které jsou zcela nezbytné k tomu, aby správní orgán mohl o nároku na dávku a její výši rozhodnout. Správnímu orgánu vyplývá povinnost nezatěžovat občana vyžadováním potvrzení o skutečnostech, jež lze ověřit z rozhodnutí jiných orgánů nebo jinými doklady…"
 
 #### Kumulace náležitostí dle SŘ a zvláštního zákona (odst. 1)
 
@@ -1371,6 +1386,13 @@ Rozhodnutí podle zákona o PHN vykonává primárně sama krajská pobočka, kt
 > *(2) Orgány pomoci v hmotné nouzi, účastníci řízení a osoby společně posuzované, nemají nárok na náhradu nákladů vzniklých v řízení o dávkách.*
 
 **Výklad:**
+
+**Judikatura (z místních zdrojů):**
+
+- *NSS* [57 A 93/2011 - 21](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/562874) — 30. 11. 2011
+  > „…ustanovení § 79 odst. 1 zákona č. 111/2006 Sb., o pomoci v hmotné nouzi je třeba vykládat tak, že stát nese veškeré náklady spojené s řízením o příspěvku na živobytí mimořádné okamžité pomoci a doplatku na bydlení podle tohoto zákona tedy i náklady, které v tomto řízení vzniknou účastníkovi řízení; jedná se totiž o evidentní odchylku od obecné úpravy správního řádu z roku 2004. Nárok na náhradu nákladů však vzniká účastníku řízení pouze v případě, že tyto náklady byly vynaloženy nutně a účelně a pokud postup účastníka řízení nevykazuje znaky zneužití práva"
+- *NSS* [8 A 25/2015 - 34](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/541211) — 13. 11. 2015
+  > „…ustanovení § 79 odst. 1 zákona č. 111/2006 Sb., o pomoci v hmotné nouzi, je třeba vykládat tak, že stát nese veškeré náklady spojené s řízením o příspěvku na živobytí, mimořádné okamžité pomoci a doplatku na bydlení podle tohoto zákona, tedy i náklady, které v tomto řízení vzniknou účastníkovi řízení; jedná se totiž o evidentní odchylku od obecné úpravy správního řádu z roku 2004 (§ 79)"
 
 #### Stát jako nositel nákladů řízení (odst. 1)
 

@@ -245,6 +245,11 @@ Výše příspěvku na živobytí je rozdílem mezi částkou živobytí (osoby 
 
 **Výklad:**
 
+**Judikatura (z místních zdrojů):**
+
+- *NSS* [43 Ad 16/2013 - 26](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/544856) — kat. B, 4. 2. 2015
+  > „Cílem právní úpravy § 24 odst. 1 písm. g) zákona č. 111/2006 Sb. bylo zvýšení motivace žadatelů k rychlé změně nepříznivé sociální situace, a to pomocí nového začlenění na trhu práce a s ohledem na současnou míru nezaměstnanosti zabránění nedůvodného setrvání v systémech sociální ochrany"
+
 #### Systém odstupňování částky živobytí — přehled
 
 § 24 odst. 1 obsahuje sedm kategorií (písm. a–g), které určují, od jaké základní úrovně se odvíjí výpočet částky živobytí konkrétní osoby. Tyto kategorie jsou zároveň kombinovány s možností zvýšení podle §§ 25–29. Základní logika je tato:
@@ -405,6 +410,11 @@ Zvýšení podle § 25 nenáleží osobám v „sankčních" kategoriích písm.
 > *(3) Pokud je osoba vyloučena z okruhu osob v hmotné nouzi z důvodu nevyužití majetku ke zvýšení příjmu a pokud znovu o dávku požádá do 6 kalendářních měsíců ode dne odejmutí dávky, aniž by prokázala splnění podmínek podle odstavce 1, považuje se za osobu uvedenou v § 3 odst. 1 písm. c). Pokud osoba má majetek, který nevyužívá ke zvýšení příjmu, a dojde u ní k přerušení pobírání dávky pomoci v hmotné nouzi před uplynutím 3 kalendářních měsíců ode dne přiznání dávky a tato osoba znovu požádá o dávku do 6 kalendářních měsíců ode dne odejmutí dávky, započítají se do doby potřebné pro hodnocení majetku podle odstavce 2 i doby, které proběhly u předchozího pobírání dávky.*
 
 **Výklad:**
+
+**Judikatura (z místních zdrojů):**
+
+- *NSS* [3 Ads 21/2013 - 42](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/630511) — kat. B, 26. 2. 2014
+  > „Tímto negativním důsledkem je právní domněnka, podle níž se po uplynutí zákonem stanovené doby má v případě nevyužití majetku za to, že poživatel dávky je osobou, která prokazatelně neprojevuje dostatečnou snahu zvýšit si příjem vlastním přičiněním. V takovém případě nárok na dávku s ohledem na ustanovení § 44 odst. 1 zákona o pomoci v hmotné nouzi zaniká. Tato právní domněnka je vyvratitelná a neuplatní se v případě, je-li prokázáno, že se nejedná o majetek, jehož by bylo možné ke zvýšení příjmů využít. Důkazy opaku ovšem musí v takovémto případě předložit poživatel dávky…"
 
 #### Trojice situací — majetek a jeho využití (odst. 1)
 
@@ -978,6 +988,11 @@ Orgán zjišťuje, zda je v obci dostupné jiné přiměřené bydlení — v kl
 
 **Výklad:**
 
+**Judikatura (z místních zdrojů):**
+
+- *NSS* [4 Ads 20/2011 - 72](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/621667) — kat. B, 26. 5. 2011
+  > „Nejvyšší správní soud dospěl k závěru, že platby do fondu oprav v obvyklé výši je třeba považovat za odůvodněné náklady na bydlení ve smyslu § 34 odst. 1 zákona č. 111/2006 Sb. Vzhledem k nejednotné praxi bytových družstev a družstev vlastníků bytových jednotek by však rozsah započtení jednotlivých plateb do fondu oprav měl být vždy věcí správního uvážení. Správní orgán by měl zohlednit konkrétní okolnosti daného případu a zabývat se tím, zda výše plateb do fondu oprav odpovídá podmínkám obvyklým v daném místě, resp. zda není nepřiměřeně vysoká, a to i vzhledem ke specifikovanému účelu jednotlivých oprav a technickému zhodnocení domu"
+
 #### Katalog odůvodněných nákladů
 
 § 34 vymezuje **taxativně** (písm. a–f), co spadá do odůvodněných nákladů na bydlení. Zákonodárce buduje strukturu tří základních skupin:
@@ -1195,6 +1210,11 @@ Odst. 3 umožňuje obci získat agregovaná data o počtu příjemců DnB na sv�
 
 **Výklad:**
 
+**Judikatura (z místních zdrojů):**
+
+- *NSS* [41 A 9/2012 - 50](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/560777) — kat. B, 6. 6. 2012
+  > „jak vyplývá z jazykového, logického a systematického výkladu ust. § 36 a § 2 zákona č. 111/2006 Sb., v případě hrozící vážné újmy na zdraví orgán pomoci v hmotné nouzi neposuzuje, zda je osoba žádající o dávku v hmotné nouzi osobou v hmotné nouzi ve smyslu § 2 odst. 2 téhož zákona, neboť tuto podmínku osoba pro získání mimořádné okamžité pomoci z tohoto důvodu splňovat nemusí"
+
 #### Trojí okruh oprávněných osob
 
 MOP má zcela jiný okruh oprávněných osob než PnŽ a DnB. Zatímco PnŽ a DnB jsou podmíněny hmotnou nouzí ve smyslu § 2 odst. 2 písm. a) nebo b), MOP reaguje na **specifické krizové situace** vymezené v § 2 odst. 3–6. Zákon tak buduje pět typových situací:
@@ -1266,6 +1286,11 @@ Nárok na MOP se odvíjí od typové situace § 2 odst. 3–6: u zdravotního oh
 > *- e) v § 2 odst. 6 se stanoví jednorázově až do výše 1 000 Kč s ohledem na okamžité nezbytné potřeby; celková výše mimořádné okamžité pomoci se stanoví s přihlédnutím k úložnému a k prostředkům, které obdrží osoba při propuštění ze školského zařízení pro výkon ústavní a ochranné výchovy. Součet dávek poskytnutých podle tohoto ustanovení nesmí v rámci jednoho kalendářního roku překročit čtyřnásobek životního minima jednotlivce.*
 
 **Výklad:**
+
+**Judikatura (z místních zdrojů):**
+
+- *NSS* [58 Ad 1/2019 - 74](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/439816) — kat. B, 20. 5. 2019
+  > „Žadateli o mimořádnou okamžitou pomoc na úhradu nezbytného jednorázového výdaje je možno na základě dostatečně odůvodněného správního uvážení přiznat dávku po zohlednění příjmů a celkových sociálních a majetkových poměrů až do výše tohoto prokázaného výdaje. Dávka tedy nemusí být přiznána vždy ve výši prokázaného výdaje, je-li zřejmé, že mohlo být sledovaného účelu dosaženo vynaložením menšího objemu finančních prostředků [§ 2 odst. 5 písm. a) a § 37 odst. 1 písm. c) zákona č. 111/2006 Sb., o pomoci v hmotné nouzi]"
 
 #### Diferenciovaný systém výše MOP
 

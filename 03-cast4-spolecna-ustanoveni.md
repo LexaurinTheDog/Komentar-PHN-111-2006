@@ -18,6 +18,13 @@
 
 **Výklad:**
 
+**Judikatura (z místních zdrojů):**
+
+- *NSS* [19 Ad 3/2020 - 34](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/707102) — 23. 12. 2021
+  > „Z dikce ust. § 38 zákona č. 111/2006 Sb. je zřejmé, že dávka náleží nejdříve od prvního dne kalendářního měsíce, v němž bylo zahájeno řízení o přiznání dávky, pokud v něm osoba zároveň splnila všechny podmínky pro přiznání nároku na dávku, tedy nejdříve od prvního dne v měsíci, kdy byla žádost podána. V projednávaném případě tedy žalobce na základě žádosti podané dne 29. 10. 2019 měl nárok na doplatek na bydlení nejdříve od října 2019, nikoli dříve, není přitom rozhodné, zda žalobce mimo kolonky formuláře dopsal, že žádost podává za měsíc srpen, ani že tuto skutečnost zdůraznil v průvodním dopise"
+- *NSS* [19 Ad 2/2020 - 32](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/707201) — 26. 11. 2021
+  > „Z dikce ust. § 38 zákona č. 111/2006 Sb. je však zřejmé, že dávka náleží nejdříve od prvního dne kalendářního měsíce, v němž bylo zahájeno řízení o přiznání dávky, pokud v něm osoba zároveň splnila všechny podmínky pro přiznání nároku na dávku, tedy nejdříve od prvního dne v měsíci, kdy byla žádost podána"
+
 #### Vznik nároku ex lege vs. konstitutivní přiznání
 
 Zákon rozlišuje dva odlišné způsoby vzniku nároku v závislosti na druhu dávky:
@@ -325,6 +332,11 @@ Příspěvek na živobytí a mimořádná okamžitá pomoc mohou být poskytová
 
 **Výklad:**
 
+**Judikatura (z místních zdrojů):**
+
+- *NSS* [3 Ads 95/2018 - 58](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/654445) — 24. 4. 2020
+  > „[P]ravidla pro výplatu příspěvku na živobytí uvedená v § 43 odst. 5 písm. a) zákona o pomoci v hmotné nouzi [jsou] svou povahou kogentní, úřad práce neměl možnost se od nich odchýlit. Pokud by úřad práce o zjevně právně nepřípustné žádosti věcně rozhodl, postupoval by v rozporu s procesními předpisy"
+
 #### Frekvence výplaty (odst. 1–3)
 
 Zákon stanoví odlišnou frekvenci výplaty pro každou dávku:
@@ -431,6 +443,13 @@ Výplata dávek sleduje měsíční rytmus (příspěvek „na který", doplatek
 
 **Výklad:**
 
+**Judikatura (z místních zdrojů):**
+
+- *ÚS* [II.ÚS 3539/10](https://nalus.usoud.cz/Search/GetText.aspx?sz=2-3539-10_1) — usnesení, 5. 4. 2011
+  > „[Ú]čelem ustanovení § 44 odst. 3, 4 zákona č. 111/2006 Sb. je zajištění poskytování příslušných dávek ve výši, která je tímto zákonem pro jednotlivé dávky stanovena, a to i s ohledem na možnou změnu výše příjmů příjemce této dávky. Tím je zajištěno, aby se osobám v hmotné nouzi i při změně příjmů v průběhu poskytování dávky vždy dostalo potřebných částek a současně, aby nedocházelo k výplatám těchto dávek nad výši, která je zákonem stanovena, což není v rozporu s čl. 30 Listiny"
+- *ÚS* [III.ÚS 3604/10](https://nalus.usoud.cz/Search/GetText.aspx?sz=3-3604-10_1) — usnesení, 14. 4. 2011
+  > „[Ú]čelem ust. § 44 odst. 3 a odst. 4 zákona č. 111/2006 Sb. je zajištění poskytování příslušných dávek ve výši, která je tímto zákonem pro jednotlivé dávky stanovena, a to i s ohledem na možnou změnu výše příjmů příjemce této dávky. Tím je zajištěno, aby se osobám v hmotné nouzi i při změně příjmů v průběhu poskytování dávky vždy dostalo potřebných částek a současně, aby nedocházelo k výplatám těchto dávek nad výši, která je zákonem stanovena, což není v rozporu s článkem 30 Listiny"
+
 #### Obecné pravidlo prospektivního účinku změn
 
 § 44 kodifikuje zásadu **prospektivního účinku změny skutečností** — všechny změny (zánik, zvýšení, snížení, změna okruhu posuzovaných osob) se projevují vždy od **1. dne měsíce následujícího** po měsíci, v němž změna nastala. Systém PHN tak pracuje s kalendářním měsícem jako základní výplatní jednotkou a neumožňuje mezitímní (denní) přepočty. Pravidlo platí symetricky: zánik, zvýšení i snížení dávky nastávají ve stejném časovém rytmu.
@@ -514,6 +533,11 @@ Změny rozhodných skutečností se promítají vždy prospektivně od 1. dne n�
 > *se odejme nebo se její výplata zastaví nebo sníží, a to ode dne následujícího po dni, jímž uplynulo období, za které již byla vyplacena. Ustanovení o odpovědnosti příjemce a společně posuzovaných osob za přeplatek tím není dotčeno.*
 
 **Výklad:**
+
+**Judikatura (z místních zdrojů):**
+
+- *NSS* [54 A 76/2018 - 66](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/439958) — 14. 5. 2019
+  > „[N]ení rozumného důvodu, vede-li standardně řízení o přiznání dávky úřad práce, aby nevedl i řízení o přiznání neprávem odepřené dávky ve smyslu § 45 odst. 1 zákona o pomoci v hmotné nouzi"
 
 #### Oprava chyb v neprospěch příjemce (odst. 1)
 
@@ -845,6 +869,13 @@ Nároky na dávky PHN nelze postoupit, zastavit ani podrobit dohodě o srážká
 
 **Výklad:**
 
+**Judikatura (z místních zdrojů):**
+
+- *NSS* [21 Ad 23/2024 - 40](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/739428) — 12. 2. 2025
+  > „Jelikož povinnost doložit rozhodné skutečnosti tíží především žadatele o dávku (§ 49 zákona č. 111/2006 Sb.), je namístě požadovat po něm, aby sdělil odmítnutí součinnosti i jiné osoby než společně posuzované; bez jeho oznámení se správní orgán nemůže dozvědět, že daná osoba součinnost neposkytla a je třeba ji vyzvat dle § 50 zákona č. 111/2006 Sb"
+- *NSS* [17 Ad 21/2023 - 79](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/718916) — 10. 11. 2023
+  > „[V] případě prokázaného porušení povinnosti žalobcem správní orgán dávku odejmout „může“, což také znamená, že nemusí, a je zde prostor pro správní uvážení správního orgánu, které je nutné řádně odůvodnit"
+
 #### Trojí okruh povinných subjektů
 
 § 49 rozlišuje tři okruhy osob s odlišným rozsahem povinností:
@@ -917,6 +948,11 @@ Nesplnění povinností dle odst. 1–4 je spojeno se dvěma druhy sankcí:
 > *(7) Jestliže povinné osoby mohou sdělit údaje rozhodné podle tohoto zákona pro nárok na dávku, její výši nebo výplatu jen za podmínky, že byly pro sdělení takových údajů zbaveny mlčenlivosti, má se za to, že jsou pro případ uvedených údajů mlčenlivosti zbaveny, jestliže jim krajská pobočka Úřadu práce písemně sdělila, že osoba, jíž se takové údaje týkají, dala podle § 38 odst. 4 písemný souhlas k tomu, aby státní orgány a další právnické a fyzické osoby sdělily krajské pobočce Úřadu práce uvedené údaje.*
 
 **Výklad:**
+
+**Judikatura (z místních zdrojů):**
+
+- *NSS* [21 Ad 23/2024 - 40](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/739428) — 12. 2. 2025
+  > „Jelikož povinnost doložit rozhodné skutečnosti tíží především žadatele o dávku (§ 49 zákona č. 111/2006 Sb.), je namístě požadovat po něm, aby sdělil odmítnutí součinnosti i jiné osoby než společně posuzované; bez jeho oznámení se správní orgán nemůže dozvědět, že daná osoba součinnost neposkytla a je třeba ji vyzvat dle § 50 zákona č. 111/2006 Sb"
 
 #### Povinné sdělování údajů třetími osobami (odst. 1)
 
@@ -1187,6 +1223,11 @@ Přeplatek se vrací jen při subjektivní odpovědnosti (vědomost/povinnost p�
 > *(5) Veškeré údaje, které jsou vedeny v informačním systému pomoci v hmotné nouzi, jsou součástí Jednotného informačního systému práce a sociálních věcí.*
 
 **Výklad:**
+
+**Judikatura (z místních zdrojů):**
+
+- *NSS* [3 Ads 157/2011 - 119](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/623456) — 26. 1. 2012
+  > „Strohost odůvodnění však byla nepochybně způsobena tím, že rozhodnutí bylo zpracováno pomocí aplikačního programu automatizovaného zpracování údajů v souladu s § 52 odst. 3 zákona č. 111/2006 Sb. Údaje, z nichž správní orgán vycházel, byly zaznamenány v kalkulačním listě, který tvoří součást správního spisu"
 
 #### Správce IS a zákonné zmocnění ke zpracování osobních údajů (odst. 1–2)
 

@@ -16,6 +16,11 @@
 
 **Výklad:**
 
+**Judikatura (z místních zdrojů):**
+
+- *NSS* [3 Ads 126/2010 - 70](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/620521) — 19. 1. 2011
+  > „Nejvyšší správní soud uvádí, že zákon č. 111/2006 Sb. konstruuje tři dávky pomoci v hmotné nouzi (příspěvek na živobytí, doplatek na bydlení a mimořádnou okamžitou pomoc), které mají sice společné to, že slouží k zajištění základních životních podmínek osob nacházejících se v hmotné nouzi (ustanovení § 1 odst. 1 zákona č. 111/2006 Sb.), liší se však jednotlivými podmínkami pro jejich poskytování a konkrétním účelem poskytnutí"
+
 #### Předmět zákona a ústavní kontext (odst. 1)
 
 Zákon č. 111/2006 Sb. je ústřední normou systému **záchranné sociální sítě** v České republice. Zakotvuje právo na pomoc prostřednictvím dávek pro fyzické osoby v hmotné nouzi — tedy pro ty, jejichž příjmy a majetkové poměry nestačí k zajištění základních životních podmínek. Ústavním základem je **čl. 30 odst. 2 Listiny základních práv a svobod**: „Každý, kdo je v hmotné nouzi, má právo na takovou pomoc, která je nezbytná pro zajištění základních životních podmínek." Zákon toto ústavní právo konkretizuje a naplňuje je sítí tří dávek (§ 4) — příspěvku na živobytí, doplatku na bydlení a mimořádné okamžité pomoci.
@@ -112,6 +117,11 @@ Výkon základního sociálního poradenství zajišťují krajské pobočky Ú�
 > *- e) je osobou, jejíž práva a zájmy jsou ohroženy trestnou činností jiné osoby.*
 
 **Výklad:**
+
+**Judikatura (z místních zdrojů):**
+
+- *NSS* [3 Ads 126/2010 - 70](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/620521) — 19. 1. 2011
+  > „…ustanovení § 2 odst. 5 zákona č. 111/2006 Sb. popisuje situaci, kdy správní orgán může uznat žadatele za osobu v hmotné nouzi, přičemž v souladu s judikaturou správních soudů je třeba slovo „může“ vykládat tak, že pokud jsou splněny podmínky hmotné nouze, správní orgán takovou osobu za osobu v hmotné nouzi uzná"
 
 #### Struktura posuzování hmotné nouze — společné posuzování (odst. 1)
 
@@ -401,6 +411,11 @@ Odst. 3 zakotvuje, že náklady na dávky hradí **výlučně stát** — jde o 
 
 **Výklad:**
 
+**Judikatura (z místních zdrojů):**
+
+- *NSS* [5 Azs 11/2010 - 60](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/619575) — 17. 9. 2010
+  > „Pokud jde o dávky pomoci v hmotné nouzi, nemůže mít osoba, již bylo uděleno vízum za účelem strpění pobytu podle § 33 odst. 3 zákona o pobytu cizinců, narozdíl od beneficiáře doplňkové ochrany nárok na příspěvek na živobytí a na doplatek na bydlení (a contrario § 5 odst. 1 zákona č. 111/2006 Sb., o pomoci v hmotné nouzi). Jako osobě pobývající na území České republiky jí lze poskytnout pouze mimořádnou okamžitou pomoc za podmínek stanovených v § 5 odst. 2 až 5 zákona o pomoci v hmotné nouzi"
+
 #### Osobní působnost — dvoustupňové kritérium
 
 § 5 vymezuje osobní působnost systému pomocí dvou kumulativních kritérií: (i) **pobytový status** (trvalý pobyt, azyl, rezidentura EU aj.) a (ii) **bydliště** na území ČR. Samotný formální pobytový titul nestačí — osoba musí mít s Českou republikou skutečné faktické vazby. Definice bydliště v odst. 6 je demonstrativní a orientuje se na faktickou přítomnost a aktivity, nikoli jen formální přihlášení.
@@ -466,6 +481,11 @@ Osobní působnost se zkoumá dvoustupňově: pobytový titul (odst. 1 písm. a)
 > *- b) Ministerstvo práce a sociálních věcí (dále jen „ministerstvo").*
 
 **Výklad:**
+
+**Judikatura (z místních zdrojů):**
+
+- *NSS* [5 A 199/2012 - 22](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/557204) — 6. 2. 2013
+  > „…jsou orgány pomoci v hmotné nouzi jednak Úřad práce – krajské pobočky a pobočka pro hlavní město Prahu (rozhodují v I. stupni) – jednak Ministerstvo práce a sociálních věcí (rozhoduje o odvoláních proti rozhodnutím vydaným v I. stupni). Některé úkoly v této oblasti plní (aniž by přitom byly orgány pomoci v hmotné nouzi) také pověřené obecní úřady, obecní úřady obcí s rozšířenou působností a újezdní úřady (§ 7 zákona o pomoci v hmotné nouzi)…"
 
 #### Institucionální architektura
 
@@ -739,6 +759,11 @@ Odst. 3–6 tvoří kaskádní metodu výpočtu odůvodněných nákladů na byd
 
 **Výklad:**
 
+**Judikatura (z místních zdrojů):**
+
+- *NSS* [17 A 66/2011 - 30](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/562027) — 29. 2. 2012
+  > „Pojem „příjem“ je pro účely rozhodování o nároku na mimořádnou okamžitou pomoc, stejně jako na ostatní dávky, třeba posuzovat na základě vymezení tohoto pojmu v § 9 odst. 1 písm. c) zákona č. 111/2006 Sb. ve smyslu definice obsažené v § 6 až § 8 zákona č. 110/2006 Sb., a to včetně tzv. fikce příjmu osob samostatně výdělečně činných, které sice nemají příjem ze samostatné výdělečné činnosti, ale nepřerušily výkon této činnosti ani jim tato činnost nebyla pozastavena (§ 8 odst. 3 zákona č. 110/2006 Sb.)"
+
 #### Autonomní definice příjmu — koeficienty motivace k práci
 
 § 9 zavádí **vlastní definici příjmu** odlišnou od daňového práva nebo zákona o životním a existenčním minimu. Klíčovým prvkem jsou **koeficienty zápočtu**: zákon nepočítá se 100 % příjmu vždy, ale zavádí diferencované sazby, které sledují sociálně-politický cíl — motivovat osoby k pracovní aktivitě tím, že část vydělaného příjmu se „nevidí" do dávkového testu.
@@ -832,6 +857,11 @@ Příjem je pro účely zákona autonomní konstrukce: koeficienty 70/80/100 % m
 > *(7) Pokud v případě podání žádosti o dávku dochází k podstatnému poklesu příjmů alespoň u jedné ze společně posuzovaných osob, má se za to, že se jedná o podstatný pokles příjmů všech společně posuzovaných osob.*
 
 **Výklad:**
+
+**Judikatura (z místních zdrojů):**
+
+- *NSS* [78 Ad 6/2018 - 25](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/453160) — 9. 7. 2018
+  > „…rozhodné období může v případě podstatného poklesu příjmu představovat i jen jediný kalendářní měsíc, a to v situaci, kdy je žádost o dávku podána v tomtéž měsíci, v němž k podstatnému poklesu příjmu došlo [§ 10 odst. 2 písm. a) zákona č. 111/2006 Sb., o pomoci v hmotné nouzi]"
 
 #### Časová architektura dávkového systému
 
@@ -1002,6 +1032,11 @@ Odst. 5 přidává diskreční výjimku pro majetek přispívající k pracovní
 > *- c) výkon veřejné služby (§ 18a), je-li tato služba vykonávána alespoň v rozsahu 20 hodin měsíčně, a to pouze po dobu, kdy osoba nadále splňuje podmínku uvedenou v písmenu a).*
 
 **Výklad:**
+
+**Judikatura (z místních zdrojů):**
+
+- *NSS* [16 Ad 5/2023 - 58](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/717527) — 16. 11. 2023
+  > „Jedná se o vlastní aktivitu osoby zaměřenou na hledání a získání práce anebo na rozvíjení schopností a dovedností osob např. v rámci veřejně prospěšných prací či veřejné služby, přičemž bylo odkázáno na § 12 zákona č. 111/2006 Sb"
 
 #### Obsah snažení — trojice způsobů zvyšování příjmu prací
 
@@ -1181,6 +1216,11 @@ Využitelný majetek = vše mimo výjimky § 11 odst. 4 a 5 a mimo exekuční oc
 > *(2) Pro účely tohoto zákona se celkovými majetkovými poměry rozumí hodnota movitého a nemovitého majetku vycházející z jeho zjištěné ceny, kterého lze využít ihned, popřípadě po určité době, pro zvýšení příjmu, a to jak krátkodobě k překlenutí přechodného stavu hmotné nouze, tak dlouhodobě, pokud nelze využít jiné možnosti. Z movitého a nemovitého majetku, uvedeného ve větě první, je vyloučen majetek, jehož prodej nebo jeho jiné využití nelze po osobě vyžadovat. Pokud jde podle poměrů osoby o běžný nemovitý nebo movitý majetek, jehož hodnota je zjevně nízká nebo naopak tak vysoká, že nelze mít pochyby o tom, že majetkové poměry nebrání přiznání dávky nebo naopak jsou na překážku přiznání dávky, nemusí být jeho cena podle zvláštního právního předpisu zjišťována.*
 
 **Výklad:**
+
+**Judikatura (z místních zdrojů):**
+
+- *NSS* [1 Ads 124/2016 - 23](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/638957) — 14. 6. 2016
+  > „…ačkoli v případě příspěvku na bydlení toto zákon zapovídá, další výdaje rodiny mohou být předmětem zájmu správních orgánů například v případě dávek pomoci v hmotné nouzi, u nichž příslušné orgány hodnotí „celkové majetkové a sociální poměry“ (srov. § 2 a § 15 zákona č. 111/2006 Sb., o pomoci v hmotné nouzi) žadatelů, a zde by částka výdajů na cestu do zaměstnání mohla být zohledněna, neboť ovlivňuje celkovou majetkovou situaci žadatele"
 
 #### Sociální poměry — rodinná odpovědnost a neformální podpora
 

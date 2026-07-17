@@ -148,3 +148,187 @@ Pro výklad konkrétního ustanovení proto nestačí vyhledat samotný normativ
 | Zmocnění | orgán může; určí | [§ 2](https://e-sbirka.gov.cz/sb/2006/111#par_2); [§ 3](https://e-sbirka.gov.cz/sb/2006/111#par_3); [§ 8](https://e-sbirka.gov.cz/sb/2006/111#par_8) |
 | Oprávnění a povinnost | má nárok; je oprávněn | [§ 1](https://e-sbirka.gov.cz/sb/2006/111#par_1); [§ 5](https://e-sbirka.gov.cz/sb/2006/111#par_5); [§ 6a](https://e-sbirka.gov.cz/sb/2006/111#par_6a); [§ 16](https://e-sbirka.gov.cz/sb/2006/111#par_16) |
 | Domněnky, fikce a účinkové konstrukce | považuje se za; má se za to | [§ 2](https://e-sbirka.gov.cz/sb/2006/111#par_2); [§ 10](https://e-sbirka.gov.cz/sb/2006/111#par_10); [§ 26](https://e-sbirka.gov.cz/sb/2006/111#par_26); [§ 27](https://e-sbirka.gov.cz/sb/2006/111#par_27) |
+
+---
+
+<!-- VYKLAD-RIHA-MODALITY -->
+## Systematické zpracování právních modalit (rozšířený výklad)
+
+> Rozšířený, systematicky členěný rozbor modalit v předpisu zákon č. 111/2006 Sb., o pomoci v hmotné nouzi — doplňuje výše uvedený přehled. Klasifikace je provedena na doslovném znění citovaném v repu; judikatorní ilustrace pocházejí výhradně z místních zdrojů (složka [judikatura/](judikatura/README.md)). Souvislost se zásadami viz [ZASADY.md](ZASADY.md).
+
+### Teorie právních modalit — nauka
+
+Nauka o právních modalitách třídí normativní věty podle toho, jaký deontický vztah zakládají mezi adresátem a určitým chováním. V objektivní rovině (modality práva v objektivním smyslu) se rozlišuje **příkaz** (norma ukládající konat — deontický operátor „O", obligatio), **zákaz** (norma zapovídající určité chování — „F", prohibitio, logicky příkaz opomenutí) a **dovolení** (norma odklápějící zákaz či příkaz a ponechávající prostor volby — „P", permissio). Tyto tři operátory jsou vzájemně definovatelné (co není zakázáno, je dovoleno; příkaz konat je zákaz nekonat) a tvoří deontický čtverec. Zvláštní postavení mají **zmocňovací (kompetenční) normy**, jež nezakládají přímo příkaz či zákaz chování, nýbrž propůjčují určitému subjektu *pravomoc* (kompetenci) autoritativně měnit právní vztahy — vydat rozhodnutí, určit, ustanovit, vydat prováděcí předpis. V zákoně o pomoci v hmotné nouzi jsou kompetenční normy typicky adresovány orgánu pomoci v hmotné nouzi (krajské pobočce Úřadu práce) a ministerstvu.
+
+V subjektivní rovině se modality projevují jako korelativní dvojice **oprávnění—povinnost**: subjektivnímu právu (nároku) jedné osoby odpovídá povinnost jiné osoby nebo veřejné moci. Tato korelativita je v sociálním právu zvlášť výrazná: veřejnému subjektivnímu právu (nároku na dávku) na straně osoby v hmotné nouzi odpovídá povinnost státu, resp. orgánu pomoci v hmotné nouzi, dávku poskytnout, jsou-li splněny zákonné podmínky. Nárokovost je proto klíčovým dělítkem — od dávek obligatorních (příspěvek na živobytí, doplatek na bydlení) po dávky fakultativní, u nichž zákon správnímu orgánu ponechává uvážení. Normativní výrazy, jimiž se modality vyjadřují, jsou v textu předpisu rozpoznatelné jako typizované obraty: „má nárok", „je oprávněn", „je povinen", „hradí", „nese", „poskytne", „lze", „může", „nesmí", „nenáleží", „nemohou být".
+
+Samostatnou skupinu tvoří **domněnky a fikce** jako nástroje právní techniky, jimiž zákonodárce nakládá s dokazováním a s okruhem právně relevantních skutečností. **Vyvratitelná domněnka** (praesumptio iuris tantum — výraz „má se za to, že") přenáší důkazní břemeno: skutečnost se pokládá za danou, dokud není prokázán opak. **Nevyvratitelná domněnka** a **právní fikce** (výrazy „považuje se za", „platí, že") naopak protidůkaz nepřipouštějí — fikce navíc vědomě ztotožňuje skutkově odlišné jevy (považuje za byt i jiný prostor, za vlastníka i manžela). Tyto konstrukce v zákoně o pomoci v hmotné nouzi plní dvě funkce: buď *rozšiřují* okruh oprávněných či chráněných osob a situací (fikce ve prospěch žadatele), nebo naopak *korigují* nárok tam, kde chování osoby zpochybňuje účel dávky (domněnka absence hmotné nouze při nevyužití majetku). Rozlišení vyvratitelné a nevyvratitelné povahy je proto pro adresáta zásadní — určuje, zda a jak lze zákonný předpoklad vyvrátit.
+
+### Příkaz
+
+Příkazové normy ukládají adresátovi konat — nejčastěji míří na veřejnou moc (stát, orgán pomoci v hmotné nouzi, součinnostní úřady) a zavazují ji k pozitivnímu jednání bez prostoru pro uvážení, zda konat. V zákoně o pomoci v hmotné nouzi se příkaz projevuje především jako *financující* norma (náklady na dávky hradí stát, náklady řízení nese stát), jako *procesně-lhůtní* příkaz součinnosti (úřad poskytne informaci nejpozději do 20 kalendářních dnů) a jako soubor *přechodných* povinností orgánu při transformaci systému k 1. lednu 2007 (dokončí, posoudí, odejme). Charakteristickými normativními výrazy jsou oznamovací způsob přítomného času („hradí", „nese", „poskytne", „dokončí", „posoudí") a modálně zesílené obraty vylučující volbu („je nezbytné prokázat … nestačí").
+
+Zvláštní vahou vystupuje kogentní povaha příkazů upravujících výplatu a formu dávky: soud zdůraznil, že pravidla pro výplatu příspěvku na živobytí jsou svou povahou kogentní a úřad práce se od nich nemůže odchýlit. Příkazem jsou konečně i normy o účinnosti a derogaci (zrušuje se, nabývá účinnosti), jež určují časový rozsah závaznosti celého předpisu.
+
+| Ustanovení | Normativní výraz | Znění (fragment) | Význam |
+| --- | --- | --- | --- |
+| § 4 odst. 3 | hradí stát | „Náklady na dávky hradí stát." | Financování dávek výlučně ze státního rozpočtu |
+| § 35a odst. 1 | poskytne … nejpozději do 20 dnů | „poskytne krajské pobočce Úřadu práce požadovanou informaci bezodkladně, nejpozději však do 20 kalendářních dnů" | Lhůtní příkaz součinnosti pověřeného úřadu |
+| § 42 odst. 2 | se … poskytne | „Ve věcné formě se příspěvek na živobytí poskytne, pokud je zjevné, že by příjemce nevyužil dávku k účelu" | Obligatorní přechod dávky do věcné formy |
+| § 43 odst. 3 | se vyplatí bezodkladně | „Mimořádná okamžitá pomoc se vyplatí bezodkladně." | Příkaz bezodkladné výplaty akutní dávky |
+| § 65 písm. b) | bezplatně si vzájemně poskytovat | „bezplatně si vzájemně poskytovat informace potřebné k rozhodování ve věci hmotné nouze" | Příkaz bezplatné výměny informací mezi orgány |
+| § 72 odst. 8 | poskytne | „poskytne tyto doklady na žádost orgánu pomoci v hmotné nouzi obecný stavební úřad" | Meziresortní součinnost stavebního úřadu ze zákona |
+| § 81 odst. 3 | posoudí nárok … nejpozději do 30. dubna 2007 | „posoudí nárok na příspěvek na živobytí a jeho výši nejpozději do 30. dubna 2007" | Lhůtní příkaz transformačního posouzení nároku |
+| § 81 odst. 3 | dávka … se odejme | „dávka sociální péče se odejme ode dne následujícího po období, za které již byla vyplacena" | Příkaz odnětí dosavadní dávky při ztrátě nároku |
+| § 82 | zrušuje se | „Zákon č. 482/1991 Sb., o sociální potřebnosti." | Derogace dosavadní úpravy k 1. 1. 2007 |
+| § 83 | nabývá účinnosti dnem | „Tento zákon nabývá účinnosti dnem 1. ledna 2007." | Určení počátku závaznosti předpisu |
+
+Kde sedí, judikatorní ilustrace:
+
+- *NSS* [3 Ads 95/2018 - 58](judikatura/NSS-3-Ads-95-2018-58.md) — kogentní povaha pravidel výplaty (§ 43), 24. 4. 2020
+  > „[P]ravidla pro výplatu příspěvku na živobytí uvedená v § 43 odst. 5 písm. a) zákona o pomoci v hmotné nouzi [jsou] svou povahou kogentní, úřad práce neměl možnost se od nich odchýlit. Pokud by úřad práce o zjevně právně nepřípustné žádosti věcně rozhodl, postupoval by v rozporu s procesními předpisy"
+
+### Zákaz
+
+Zákazové normy zapovídají určité chování nebo přímo *vylučují* vznik či trvání právního následku. V zákoně o pomoci v hmotné nouzi se zákaz objevuje ve dvou typických podobách: jako **materiální zákaz** vymezující bezúplatnou či nedotknutelnou povahu instrumentu (za veřejnou službu nenáleží odměna; nároky na dávky nemohou být postoupeny; dávky nejsou předmětem dědictví) a jako **normativně-limitační zákaz** stanovící horní hranici, prekluzi nebo vyloučení nároku (součet dávek nesmí překročit čtyřnásobek životního minima; k opožděným námitkám se nepřihlíží; nárok nevznikne). Rozpoznávacími výrazy jsou negativní tvary sloves a modální „nesmí": „nenáleží", „nevznikne", „nesmí … překročit", „nepřihlíží se", „nemají nárok", „nemohou být", „nejsou předmětem", „nezapočítává".
+
+Řada zákazů má povahu ochrany osoby v hmotné nouzi (nepostupitelnost a exekuční nedotknutelnost dávek, vyloučení dědictví), jiné naopak vymezují meze systému a chrání jeho účel (roční strop mimořádné okamžité pomoci, prekluze opožděných námitek, vyloučení náhrady nákladů). Zvláštní kategorií jsou *promlčecí* a *nezapočítávací* zákazy přechodných ustanovení, jež časově omezují vynutitelnost nebo relevanci dob vzniklých před účinností zákona.
+
+| Ustanovení | Normativní výraz | Znění (fragment) | Význam |
+| --- | --- | --- | --- |
+| § 18a odst. 1 | nenáleží odměna | „Za výkon veřejné služby nenáleží odměna." | Bezúplatná povaha veřejné služby |
+| § 33 odst. 3 | nárok … nevznikne | „Nárok na doplatek na bydlení nevznikne, pokud osoba bez vážného důvodu odmítne možnost přiměřeného bydlení" | Vyloučení nároku při pasivitě žadatele |
+| § 37 písm. e) | nesmí … překročit | „Součet dávek poskytnutých podle tohoto ustanovení nesmí v rámci jednoho kalendářního roku překročit čtyřnásobek životního minima jednotlivce." | Roční strop mimořádné okamžité pomoci |
+| § 46 odst. 3 | nejsou předmětem dědictví | „Nároky na dávky nejsou předmětem dědictví." | Vyloučení nároků z dědictví |
+| § 48 odst. 1 | nemohou být postoupeny | „Nároky na dávky nemohou být postoupeny." | Zákaz postoupení nároků na dávky |
+| § 76 odst. 2 | nepřihlíží se | „K námitkám, které byly podány opožděně, se nepřihlíží." | Prekluze opožděných námitek proti oznámení |
+| § 79 odst. 2 | nemají nárok na náhradu | „nemají nárok na náhradu nákladů vzniklých v řízení o dávkách" | Vyloučení náhrady nákladů řízení o dávkách |
+| § 81 odst. 4 | se promlčují po uplynutí jednoho roku | „se promlčují po uplynutí jednoho roku ode dne nabytí účinnosti tohoto zákona." | Zvláštní roční promlčecí doba dlužného výživného |
+| § 81 odst. 5 | nezapočítává doba | „nezapočítává doba vedení v evidenci uchazečů o zaměstnání přede dnem nabytí účinnosti tohoto zákona." | Vyloučení započtení předchozí doby evidence |
+
+Kde sedí, judikatorní ilustrace:
+
+- *NSS* [8 A 25/2015 - 34](judikatura/NSS-8-A-25-2015-34.md) — dosah pravidla o nesení nákladů řízení státem (§ 79), 13. 11. 2015
+  > „[U]stanovení § 79 odst. 1 zákona č. 111/2006 Sb., o pomoci v hmotné nouzi, je třeba vykládat tak, že stát nese veškeré náklady spojené s řízením o příspěvku na živobytí, mimořádné okamžité pomoci a doplatku na bydlení podle tohoto zákona, tedy i náklady, které v tomto řízení vzniknou účastníkovi řízení; jedná se totiž o evidentní odchylku od obecné úpravy správního řádu z roku 2004 (§ 79)"
+
+### Dovolení
+
+Dovolovací normy ponechávají adresátovi (typicky orgánu pomoci v hmotné nouzi) prostor volby — otvírají možnost jednat, aniž ji ukládají jako povinnost. V zákoně o pomoci v hmotné nouzi mají dovolení dvojí funkci. Jednak zakládají **diskreční (fakultativní) oprávnění správního orgánu** rozhodnout podle poměrů konkrétního případu (může orgán považovat za osobu v hmotné nouzi; lze přiznat doplatek na bydlení i osobě, které nebyl přiznán příspěvek na živobytí; může být žádost zamítnuta nebo dávka odejmuta). Jednak vyjadřují **humanitární a procesní výjimky** rozšiřující dosažitelnost pomoci (mimořádnou okamžitou pomoc lze poskytnout i osobě mimo standardní okruh; podání lze učinit též jako digitální úkon; doplatek lze použít bez souhlasu příjemce k přímé úhradě nákladů na bydlení). Rozpoznávacími výrazy jsou „může", „lze", „lze poskytnout", „lze použít".
+
+Dovolení adresované správnímu orgánu není libovůlí: judikatura správních soudů setrvale vykládá slovo „může" tak, že jsou-li naplněny zákonné podmínky, orgán osobu za osobu v hmotné nouzi uzná; správní uvážení je vázáno účelem zákona a musí být řádně odůvodněno. Tam, kde zákon stanoví, že dávku lze při porušení povinnosti odejmout, znamená „může" současně „nemusí" — a otevírá tak přezkoumatelný prostor uvážení, nikoli automatickou sankci.
+
+| Ustanovení | Normativní výraz | Znění (fragment) | Význam |
+| --- | --- | --- | --- |
+| § 2 odst. 4 | může orgán … považovat | „Za osobu v hmotné nouzi může orgán pomoci v hmotné nouzi považovat též osobu, kterou postihne vážná mimořádná událost" | Diskreční uznání osoby postižené mimořádnou událostí |
+| § 5 odst. 4 | lze poskytnout | „Mimořádnou okamžitou pomoc v situaci uvedené v § 2 odst. 3 lze poskytnout i osobě, která není uvedena v odstavcích 1 a 2." | Humanitární výjimka mimo standardní okruh |
+| § 33 odst. 2 | lze přiznat | „Doplatek na bydlení lze přiznat s přihlédnutím k jejím celkovým sociálním a majetkovým poměrům také osobě, které příspěvek na živobytí nebyl přiznán" | Diskreční přiznání dávky pracující chudobě |
+| § 36 odst. 2 | lze poskytnout pouze jedné | „Mimořádnou okamžitou pomoc lze poskytnout pouze jedné z osob společně posuzovaných." | Zákaz kumulace MOP ve skupině |
+| § 42 odst. 3 | lze použít bez souhlasu příjemce | „Doplatek na bydlení nebo jeho část lze použít bez souhlasu příjemce k přímé úhradě nákladů na bydlení" | Ochrana stability bydlení nezávisle na vůli příjemce |
+| § 63 odst. 2 | může jim být zamítnuta / odejmuta / snížena | „může jim být žádost o dávku zamítnuta nebo dávka odejmuta, popřípadě snížena její výše" | Diskreční následek odepření souhlasu ke vstupu do obydlí |
+| § 71 odst. 2 | lze učinit též jako digitální úkon | „lze podání nebo jiný úkon učinit též jako digitální úkon, pokud ministerstvo zveřejnilo příslušný tiskopis v elektronické podobě nebo elektronický formulář" | Digitální alternativa tiskopisového úkonu |
+
+Kde sedí, judikatorní ilustrace:
+
+- *NSS* [3 Ads 126/2010 - 70](judikatura/NSS-3-Ads-126-2010-70.md) — výklad diskrečního „může" u uznání osoby v hmotné nouzi (§ 2), 19. 1. 2011
+  > „[U]stanovení § 2 odst. 5 zákona č. 111/2006 Sb. popisuje situaci, kdy správní orgán může uznat žadatele za osobu v hmotné nouzi, přičemž v souladu s judikaturou správních soudů je třeba slovo „může" vykládat tak, že pokud jsou splněny podmínky hmotné nouze, správní orgán takovou osobu za osobu v hmotné nouzi uzná"
+- *NSS* [17 Ad 21/2023 - 79](judikatura/NSS-17-Ad-21-2023-79.md) — správní uvážení při odnětí dávky (§ 63), 10. 11. 2023
+  > „[V] případě prokázaného porušení povinnosti žalobcem správní orgán dávku odejmout „může", což také znamená, že nemusí, a je zde prostor pro správní uvážení správního orgánu, které je nutné řádně odůvodnit"
+- *NSS* [58 Ad 1/2019 - 74](judikatura/NSS-58-Ad-1-2019-74.md) — dovolený rozsah výše mimořádné okamžité pomoci (§ 37), 20. 5. 2019
+  > „Dávka tedy nemusí být přiznána vždy ve výši prokázaného výdaje, je-li zřejmé, že mohlo být sledovaného účelu dosaženo vynaložením menšího objemu finančních prostředků [§ 2 odst. 5 písm. a) a § 37 odst. 1 písm. c) zákona č. 111/2006 Sb., o pomoci v hmotné nouzi]."
+
+### Zmocnění
+
+Zmocňovací (kompetenční) normy nepropůjčují adresátovi právo na určité chování, nýbrž *pravomoc* autoritativně zasáhnout do právních vztahů — určit, ustanovit, rozhodnout, vydat prováděcí předpis. V zákoně o pomoci v hmotné nouzi tvoří páteř rozhodovací činnosti orgánu pomoci v hmotné nouzi: umožňují mu korektivně prolomit negativní vymezení osoby (může určit, že osoba je přesto osobou v hmotné nouzi), přiřadit osobu k okruhu společně posuzovaných (určí, do kterého okruhu osoba patří), subsidiárně rozhodnout o příjemci jediné dávky (určí, které z osob se příspěvek přizná) či obligatorně ustanovit zvláštního příjemce (ustanoví vždy). Vedle individuálních kompetencí obsahuje zákon i **normotvorná zmocnění**: delegaci na prováděcí předpis (prováděcí právní předpis stanoví) a jedinou obligatorní a taxativní delegaci ministerstvu (vydá vyhlášku k provedení výslovně určených ustanovení).
+
+Samostatnou kategorii tvoří **kompetenčně-organizační** zmocnění určující, který orgán a v jaké formě jedná: § 77 odst. 1 svěřuje ministerstvu roli odvolacího orgánu odchylně od § 89 správního řádu, § 75 negativně vymezuje, kdy se namísto oznámení vydává formální rozhodnutí. Rozpoznávacími výrazy jsou „určí", „ustanoví", „rozhoduje", „stanoví", „vydá", „rozhodnutí se vydává jen v případě, že".
+
+| Ustanovení | Normativní výraz | Znění (fragment) | Význam |
+| --- | --- | --- | --- |
+| § 3 odst. 3 | může … určit | „Orgán pomoci v hmotné nouzi může v odůvodněných případech určit, že osobu uvedenou v odstavci 1 písm. a) až e), g) a h)" | Korektivní prolomení negativního vymezení osoby |
+| § 8 odst. 2 | určí | „Orgán pomoci v hmotné nouzi určí v případě, že osobu lze posuzovat v rámci dvou či více okruhů společně posuzovaných osob, do kterého okruhu osoba patří" | Autoritativní zařazení do okruhu společně posuzovaných |
+| § 21 odst. 2 | určí orgán pomoci v hmotné nouzi | „Nedohodnou-li se tyto osoby, určí orgán pomoci v hmotné nouzi, který o příspěvku na živobytí rozhoduje, které z těchto osob se příspěvek na živobytí přizná." | Subsidiární určení příjemce jediné dávky |
+| § 33 odst. 6 | může orgán … určit | „V případech hodných zvláštního zřetele může orgán pomoci v hmotné nouzi určit s využitím informace pověřeného obecního úřadu nebo újezdního úřadu podle § 35a odst. 1" | Uznání jiného prostoru či ubytovacího zařízení za byt |
+| § 40 odst. 2 | ustanoví … vždy | „Orgán pomoci v hmotné nouzi ustanoví zvláštního příjemce vždy v případech, kdyby se výplatou dávky příjemci zřejmě nedosáhlo účelu" | Obligatorní ustanovení zvláštního příjemce |
+| § 50a odst. 2 | prováděcí právní předpis stanoví | „Prováděcí právní předpis stanoví formát a strukturu tohoto datového souboru a obsahové náležitosti žádosti o součinnost." | Delegace na prováděcí předpis |
+| § 75 | rozhodnutí se vydává jen v případě, že | „Rozhodnutí se vydává jen v případě, že" | Negativní vymezení případů formálního rozhodnutí |
+| § 77 odst. 1 | rozhoduje ministerstvo | „O odvolání proti rozhodnutí krajské pobočky Úřadu práce rozhoduje ministerstvo." | Ministerstvo odvolacím orgánem (odchylka od § 89 SŘ) |
+| § 80 | vydá vyhlášku k provedení | „Ministerstvo vydá vyhlášku k provedení § 29, § 50a odst. 2, § 50b odst. 1 a § 63 odst. 3." | Jediná taxativní delegace prováděcí normotvorby |
+
+Kde sedí, judikatorní ilustrace:
+
+- *NSS* [4 Ads 35/2011 - 75](judikatura/NSS-4-Ads-35-2011-75.md) — zařazení do okruhu společně posuzovaných osob (§ 8), 15. 9. 2011
+  > „Žalobkyně, její bývalý manžel i jejich zletilé děti byli v rozhodné době v tomto bytě přihlášeni k trvalému pobytu a z tohoto důvodu byli považováni za společně posuzované osoby pro účely doplatku na bydlení [§ 8 odst. 2 zákona č. 111/2006 Sb. a § 7 odst. 2 písm. b), odst. 3 písm. b) zákona č. 117/1995 Sb., o státní sociální podpoře, ve znění pozdějších předpisů]"
+
+### Oprávnění a povinnost
+
+Oprávnění a povinnost tvoří korelativní dvojici subjektivních modalit: subjektivnímu právu (nároku) na jedné straně odpovídá povinnost na straně druhé. V zákoně o pomoci v hmotné nouzi je nosnou kategorií **veřejné subjektivní právo na dávku** — nárok, který při splnění zákonných podmínek nezaniká pouhým během času (imprescriptibilita, § 47 odst. 1) a jehož naplnění je vynutitelné. Zákon rozlišuje nárok *nepodmíněný* (každý má nárok na základní sociální poradenství, § 1 odst. 2) od nároku *podmíněného* pobytovým statusem a příjmovou situací (na příspěvek na živobytí a doplatek na bydlení má nárok osoba splňující stanovené podmínky, § 5 odst. 1, § 21 odst. 1). Vedle nároků na dávky zakládá zvláštní oprávnění i procesního rázu: oprávnění držitele poštovní licence vykonávat státní správu (§ 6a odst. 1) či oprávnění zařízení pro péči o děti zastupovat nezletilého (§ 70 odst. 2).
+
+Povinnostní protipól je adresován jak *veřejné moci* (náklady řízení nese stát; krajská pobočka Úřadu práce je povinna uzavřít pojistnou smlouvu; zaměstnanci orgánů jsou povinni chránit důstojnost a mlčenlivost), tak *příjemci a soukromým osobám* (příjemce je povinen písemně oznámit změny do 8 dnů; příjemce a zvláštní příjemce jsou povinni dávku použít ve prospěch oprávněných osob; osoba je povinna vrátit překlenovací příspěvek). Ohlašovací a účelové povinnosti přitom podmiňují trvání nároku a zakládají odpovědnost za přeplatek — jsou tedy protiváhou nárokovosti dávky. Rozpoznávacími výrazy jsou na straně oprávnění „má nárok", „je oprávněn", „nezaniká", na straně povinnosti „je povinen", „jsou povinni", „nese".
+
+| Ustanovení | Normativní výraz | Znění (fragment) | Význam |
+| --- | --- | --- | --- |
+| § 1 odst. 2 | má nárok | „Každý má nárok na základní sociální poradenství vedoucí k řešení hmotné nouze nebo jejímu předcházení." | Nepodmíněné právo na sociální poradenství |
+| § 5 odst. 1 | má nárok | „Na příspěvek na živobytí a na doplatek na bydlení má nárok při splnění tímto zákonem stanovených podmínek" | Vymezení osobní působnosti a subjektivního nároku |
+| § 6a odst. 1 | je oprávněn | „Držitel poštovní licence je oprávněn vykonávat státní správu podle tohoto zákona, uzavře-li s ním ministerstvo veřejnoprávní smlouvu" | Oprávnění vykonávat úkony státní správy |
+| § 21 odst. 1 | nárok … má | „Nárok na příspěvek na živobytí má osoba v hmotné nouzi podle § 2 odst. 2 písm. a), jestliže její příjem a příjem společně posuzovaných osob (§ 9 odst. 2) nedosahuje částky živobytí posuzovaných osob." | Nárokové právo na příspěvek na živobytí |
+| § 47 odst. 1 | nárok … nezaniká uplynutím času | „Nárok na dávku nezaniká uplynutím času, není-li tímto zákonem stanoveno jinak." | Imprescriptibilita hmotněprávního nároku |
+| § 70 odst. 2 | je oprávněno uplatnit nárok / zastupuje | „je oprávněno uplatnit nárok nezletilé oprávněné osoby a zastupuje tuto osobu v řízení o dávkách toto zařízení" | Subsidiární zastoupení nezletilého ex lege |
+| § 18a odst. 2 | je povinna uzavřít | „je krajská pobočka Úřadu práce povinna uzavřít pojistnou smlouvu kryjící odpovědnost za škodu na majetku nebo na zdraví" | Povinnost pojistit odpovědnost u veřejné služby |
+| § 22 odst. 1 | je povinna vrátit | „tato osoba je povinna za podmínek stanovených v odstavci 3 vrátit příspěvek na živobytí nebo jeho část orgánu pomoci v hmotné nouzi" | Podmíněná povinnost vrátit překlenovací dávku |
+| § 40 odst. 3 | jsou povinni dávku použít | „Příjemce a zvláštní příjemce jsou povinni dávku použít ve prospěch osoby nebo společně posuzovaných osob, kterým byla dávka přiznána." | Povinnost účelového užití dávky |
+| § 49 odst. 2 písm. a) | je povinen … oznámit … do 8 dnů | „písemně oznámit orgánu pomoci v hmotné nouzi změny ve skutečnostech rozhodných pro trvání nároku na dávku, její výši nebo výplatu, a to do 8 dnů" | Ohlašovací povinnost příjemce |
+| § 64 odst. 1 | jsou povinni | „Zaměstnanci orgánů pomoci v hmotné nouzi jsou v souvislosti s poskytováním dávek povinni" | Katalog profesních povinností zaměstnanců |
+| § 79 odst. 1 | nese stát | „Náklady řízení o příspěvku na živobytí, mimořádné okamžité pomoci a doplatku na bydlení nese stát." | Přenesení nákladů řízení na stát |
+
+Kde sedí, judikatorní ilustrace:
+
+- *NSS* [5 Azs 11/2010 - 60](judikatura/NSS-5-Azs-11-2010-60.md) — mez osobní působnosti nároku a contrario (§ 5), 17. 9. 2010
+  > „Pokud jde o dávky pomoci v hmotné nouzi, nemůže mít osoba, již bylo uděleno vízum za účelem strpění pobytu podle § 33 odst. 3 zákona o pobytu cizinců, narozdíl od beneficiáře doplňkové ochrany nárok na příspěvek na živobytí a na doplatek na bydlení (a contrario § 5 odst. 1 zákona č. 111/2006 Sb., o pomoci v hmotné nouzi)"
+
+### Domněnky a fikce
+
+Domněnky a fikce jsou nástroje právní techniky, jimiž zákon nakládá s dokazováním a s okruhem právně relevantních skutečností. V zákoně o pomoci v hmotné nouzi převažují **fikce ve prospěch žadatele**, jež *rozšiřují* okruh oprávněných osob a situací: fikcí se za osobu v hmotné nouzi považuje i osoba mimo příjmovou definici, jíž hrozí vážná újma na zdraví (§ 2 odst. 3); za pobírající příspěvek se považuje i osoba společně posuzovaná (§ 3 odst. 5); za vlastníka bytu se považuje i manžel s odvozeným právem bydlení (§ 33 odst. 4); nastupující nejstarší společně posuzovaná osoba má fikcí týž právní vztah k bytu (§ 46a odst. 2). Procesní fikcí je i určení okamžiku zahájení řízení dnem podání žádosti u pošty (§ 69 odst. 3), jež chrání žadatele před riziky přepravního času.
+
+Vedle rozšiřujících fikcí obsahuje zákon i **korektivní domněnku** působící k tíži osoby: nevyužije-li poživatel dávky svůj majetek ve stanovené době, má se za to, že nejde o osobu v hmotné nouzi (§ 26 odst. 2). Tato domněnka je *vyvratitelná* (praesumptio iuris tantum) — přenáší důkazní břemeno, avšak připouští protidůkaz. Naproti tomu přechodná fikce splnění podmínky nemožnosti zvýšit příjem vlastní prací u dosavadních příjemců příspěvku při péči (§ 81 odst. 7) je *nevyvratitelná*. Rozpoznávacími výrazy jsou u domněnek „má se za to, že", u fikcí „považuje se za", „platí, že", „je zahájeno dnem".
+
+| Ustanovení | Normativní výraz | Znění (fragment) | Význam |
+| --- | --- | --- | --- |
+| § 2 odst. 3 | se považuje za | „Osoba se považuje za osobu v hmotné nouzi též, jestliže nesplňuje podmínky uvedené v odstavci 2" | Fikce rozšiřující pojem hmotné nouze při hrozbě újmy na zdraví |
+| § 3 odst. 5 | se považuje | „Za osobu, která pobírá příspěvek na živobytí, se považuje příjemce příspěvku na živobytí a osoba společně posuzovaná s příjemcem příspěvku na živobytí." | Definiční fikce okruhu pobírajících dávku |
+| § 26 odst. 2 | má se za to, že | „Pokud nedojde k využití majetku do uplynutí 3 měsíců … má se za to, že jde o osobu uvedenou v § 3 odst. 1 písm. c)." | Vyvratitelná domněnka absence hmotné nouze |
+| § 33 odst. 4 | považuje se za | „Za vlastníka bytu se považuje i manžel, který užívá byt na základě práva bydlení odvozeného od vlastnického práva druhého manžela" | Fikce rozšiřující okruh oprávněných o manžela |
+| § 46a odst. 2 | platí, že | „platí, že právní vztah k bytu, k jinému než obytnému prostoru nebo k ubytovacímu zařízení, který má dosavadní příjemce doplatku na bydlení, má … i tato nejstarší společně posuzovaná osoba" | Fikce zachování právního vztahu k bytu |
+| § 50 odst. 7 | má se za to | „má se za to, že jsou pro případ uvedených údajů mlčenlivosti zbaveny" | Fikce zbavení mlčenlivosti povinné osoby |
+| § 69 odst. 3 | je zahájeno dnem podání | „Řízení o žádosti je v případech uvedených ve větě první zahájeno dnem podání žádosti v provozovně držitele poštovní licence." | Procesní fikce okamžiku zahájení řízení |
+| § 81 odst. 7 | považuje se … za splněnou | „považuje se u příjemce tohoto příspěvku podmínka, že si osoba nemůže zvýšit příjem vlastní prací, za splněnou." | Nevyvratitelná fikce splnění podmínky |
+
+Kde sedí, judikatorní ilustrace:
+
+- *NSS* [3 Ads 21/2013 - 42](judikatura/NSS-3-Ads-21-2013-42.md) — vyvratitelná domněnka nevyužití majetku (§ 26), 26. 2. 2014
+  > „Tímto negativním důsledkem je právní domněnka, podle níž se po uplynutí zákonem stanovené doby má v případě nevyužití majetku za to, že poživatel dávky je osobou, která prokazatelně neprojevuje dostatečnou snahu zvýšit si příjem vlastním přičiněním. V takovém případě nárok na dávku s ohledem na ustanovení § 44 odst. 1 zákona o pomoci v hmotné nouzi zaniká. Tato právní domněnka je vyvratitelná"
+
+### Modality v systému předpisu — jak se v klíčových institutech kombinují
+
+Modality nepůsobí v zákoně izolovaně, nýbrž se v jednotlivých institutech vrství a vzájemně podmiňují.
+
+**Institut hmotné nouze** (§ 2–3) je vystavěn na kombinaci fikce, dovolení a zmocnění: příjmovou definici doplňuje fikce rozšiřující (§ 2 odst. 3 — „se považuje za"), diskreční dovolení orgánu (§ 2 odst. 4 — „může orgán … považovat") a korektivní kompetence prolomit negativní vymezení (§ 3 odst. 3 — „může … určit"). Judikatura přitom fakultativní „může" u uznání osoby vykládá jako vázané uvážení (NSS 3 Ads 126/2010 - 70). Proti tomu působí korektivní domněnka opačným směrem — nevyužije-li osoba majetek, má se za to, že v hmotné nouzi není (§ 26 odst. 2).
+
+**Nárok na dávky** (§ 5, § 21) spojuje oprávnění (nárok „má") s příkazovým financováním (§ 4 odst. 3 — stát „hradí") a s imprescriptibilitou nároku (§ 47 odst. 1 — „nezaniká uplynutím času"). Nárokovost je však vyvážena povinnostmi příjemce (§ 49 odst. 2 — ohlašovací povinnost „do 8 dnů"; § 22 odst. 1 — „je povinna vrátit") a zákazy limitujícími či vylučujícími nárok (§ 33 odst. 3 — „nárok … nevznikne").
+
+**Doplatek na bydlení** (§ 33) je modálně nejbohatší institut: příkaz kvalifikovaného dokazování titulu (§ 33 odst. 1 — „je nezbytné prokázat … nestačí"), dovolení rozšiřující dosah dávky (§ 33 odst. 2 — „lze přiznat"), zákaz sankcionující pasivitu (§ 33 odst. 3 — „nárok … nevznikne"), zmocnění ve zvláštních případech (§ 33 odst. 6 — „může … určit") a fikce ve prospěch manžela (§ 33 odst. 4 — „považuje se za").
+
+**Mimořádná okamžitá pomoc** (§ 5 odst. 4, § 36, § 37) kombinuje nejširší humanitární dovolení (§ 5 odst. 4 — „lze poskytnout"), zákaz kumulace (§ 36 odst. 2 — „pouze jedné") a limitační zákaz ročního stropu (§ 37 písm. e) — „nesmí … překročit"), přičemž bezodkladnost výplaty zajišťuje příkaz (§ 43 odst. 3 — „se vyplatí bezodkladně").
+
+**Procesní a přechodný režim** (§ 63, § 69, § 75–81) prolíná dovolení (§ 63 odst. 2 — diskreční následek odepření souhlasu), procesní fikci (§ 69 odst. 3 — zahájení „dnem podání"), kompetenční zmocnění (§ 75 — „rozhodnutí se vydává jen"; § 77 odst. 1 — „rozhoduje ministerstvo") a hustou vrstvu přechodných příkazů a zákazů (§ 81 — „dokončí", „posoudí", „se promlčují", „nezapočítává"). Že fakultativní odnětí dávky (§ 63 ve spojení s § 49) je uvážením, nikoli automatickou sankcí, potvrzuje NSS 17 Ad 21/2023 - 79.
+
+### Přehledová tabulka — modalita → typické normativní výrazy → reprezentativní ustanovení
+
+| Modalita | Typické normativní výrazy | Reprezentativní ustanovení |
+| --- | --- | --- |
+| Příkaz | hradí, nese, poskytne, dokončí, posoudí, se vyplatí, je nezbytné … nestačí, zrušuje se, nabývá účinnosti | § 4 odst. 3; § 35a odst. 1; § 42 odst. 2; § 43 odst. 3; § 65 písm. b); § 72 odst. 8; § 81 odst. 1–3; § 82; § 83 |
+| Zákaz | nenáleží, nevznikne, nesmí … překročit, nepřihlíží se, nemají nárok, nemohou být, nejsou předmětem, se promlčují, nezapočítává | § 18a odst. 1; § 33 odst. 3; § 37 písm. e); § 46 odst. 3; § 48 odst. 1; § 76 odst. 2; § 79 odst. 2; § 81 odst. 4 a 5 |
+| Dovolení | může, lze, lze poskytnout, lze použít | § 2 odst. 4; § 5 odst. 4; § 33 odst. 2; § 36 odst. 2; § 42 odst. 3; § 63 odst. 2; § 71 odst. 2 |
+| Zmocnění | určí, ustanoví, rozhoduje, stanoví, vydá, rozhodnutí se vydává jen | § 3 odst. 3; § 8 odst. 2; § 21 odst. 2; § 33 odst. 6; § 40 odst. 2; § 50a odst. 2; § 75; § 77 odst. 1; § 80 |
+| Oprávnění | má nárok, je oprávněn, nárok … má, nezaniká uplynutím času | § 1 odst. 2; § 5 odst. 1; § 6a odst. 1; § 21 odst. 1; § 47 odst. 1; § 70 odst. 2 |
+| Povinnost | je povinen/povinna, jsou povinni, nese | § 18a odst. 2; § 22 odst. 1; § 40 odst. 3; § 49 odst. 2 písm. a); § 64 odst. 1; § 79 odst. 1 |
+| Domněnka / fikce | se považuje za, má se za to, platí, že, je zahájeno dnem | § 2 odst. 3; § 3 odst. 5; § 26 odst. 2; § 33 odst. 4; § 46a odst. 2; § 50 odst. 7; § 69 odst. 3; § 81 odst. 7 |

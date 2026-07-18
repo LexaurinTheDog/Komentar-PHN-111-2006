@@ -71,6 +71,54 @@ Zákon vylučuje souběh více příspěvků na živobytí pro osoby ze stejnéh
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=072deac8bbf46339b30e generator=2026-07-17.4 source_sha256=d031f3c1aa5f70bd9c4c62f84ce223b8c0c0730d20238ca8f65d0f2e116e2381 -->
+#### Revizní doplnění k § 21 — Podmínky nároku na příspěvek na živobytí
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2006/111-2006 Zákon o pomoci v hmotné nouzi.md`; identifikátor verze: `SB-2006-00111_2026-01-01`; SHA-256: `d031f3c1aa5f70bd9c4c62f84ce223b8c0c0730d20238ca8f65d0f2e116e2381`.
+
+##### Znění ustanovení
+
+> (1) Nárok na příspěvek na živobytí má osoba v hmotné nouzi podle § 2 odst. 2 písm. a), jestliže její příjem a příjem společně posuzovaných osob (§ 9 odst. 2) nedosahuje částky živobytí posuzovaných osob.
+>
+> (2) Splňuje-li podmínky nároku na příspěvek na živobytí více společně posuzovaných osob, náleží příspěvek na živobytí jen jednou, a to osobě určené na základě dohody těchto osob. Nedohodnou-li se tyto osoby, určí orgán pomoci v hmotné nouzi, který o příspěvku na živobytí rozhoduje, které z těchto osob se příspěvek na živobytí přizná.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 2, § 9
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=072deac8bbf46339b30e -->
+
 ### § 22 — Povinnost vrátit příspěvek na živobytí nebo jeho část
 
 > **§ 22**
@@ -139,6 +187,56 @@ Povinnost vrátit příspěvek na živobytí (nebo jeho část) vzniká až na z
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=c6e5571da9ef4e6c701e generator=2026-07-17.4 source_sha256=d031f3c1aa5f70bd9c4c62f84ce223b8c0c0730d20238ca8f65d0f2e116e2381 -->
+#### Revizní doplnění k § 22 — Povinnost vrátit příspěvek na živobytí nebo jeho část
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2006/111-2006 Zákon o pomoci v hmotné nouzi.md`; identifikátor verze: `SB-2006-00111_2026-01-01`; SHA-256: `d031f3c1aa5f70bd9c4c62f84ce223b8c0c0730d20238ca8f65d0f2e116e2381`.
+
+##### Znění ustanovení
+
+> (1) Osobě, která se nachází v hmotné nouzi podle § 2 odst. 2 písm. a), avšak lze důvodně předpokládat, že se jedná pouze o přechodný stav hmotné nouze, se poskytne příspěvek na živobytí podle [[#§ 21|§ 21]] s tím, že tato osoba je povinna za podmínek stanovených v odstavci 3 vrátit příspěvek na živobytí nebo jeho část orgánu pomoci v hmotné nouzi, který příspěvek na živobytí vyplatil. Podmínkou pro poskytnutí příspěvku na živobytí podle věty první je, že očekávaný důchod má být poskytnut zpětně.
+>
+> (2) Za přechodný stav hmotné nouze se považuje stav, kdy lze na základě zjištěných skutečností důvodně předpokládat, že osoba nabude v krátké době znovu soběstačnosti v uspokojování svých základních životních potřeb.
+>
+> (3) Příjemce příspěvku na živobytí uvedený v odstavci 1, který obdrží očekávaný důchod, je povinen vrátit příspěvek na živobytí nebo jeho část na základě rozhodnutí orgánu pomoci v hmotné nouzi, který mu dávku vyplatil, tomuto orgánu. Tato povinnost se vztahuje rovněž na osobu, která byla s příjemcem osobou společně posuzovanou. Pokud skutečný získaný důchod bude nižší než příspěvek na živobytí nebo jeho část, povinnost vracet příspěvek na živobytí nebo jeho část zaniká.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 2, § 21
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=c6e5571da9ef4e6c701e -->
+
 ### § 23 — Výše příspěvku na živobytí
 
 > **§ 23**
@@ -206,6 +304,56 @@ Výše příspěvku na živobytí je rozdílem mezi částkou živobytí (osoby 
 **Typicky rozhodné důkazy / podklady:** doklady o příjmech všech osob, doklady o pobytovém statusu, výpočtový list dávky, podklady k částkám živobytí (kategorie § 24, zvýšení §§ 25–29).
 
 ---
+
+
+<!-- LEGAL-REVISION:BEGIN id=543c135d1f4b60face20 generator=2026-07-17.4 source_sha256=d031f3c1aa5f70bd9c4c62f84ce223b8c0c0730d20238ca8f65d0f2e116e2381 -->
+#### Revizní doplnění k § 23 — Výše příspěvku na živobytí
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2006/111-2006 Zákon o pomoci v hmotné nouzi.md`; identifikátor verze: `SB-2006-00111_2026-01-01`; SHA-256: `d031f3c1aa5f70bd9c4c62f84ce223b8c0c0730d20238ca8f65d0f2e116e2381`.
+
+##### Znění ustanovení
+
+> Výše příspěvku na živobytí činí, není-li dále stanoveno jinak, za kalendářní měsíc rozdíl mezi
+>
+> - a) částkou živobytí osoby (§ 24 odst. 1) a příjmem osoby (§ 9 odst. 2), není-li osoba společně posuzována s jinými osobami (§ 2 odst. 1),
+>
+> - b) částkou živobytí společně posuzovaných osob (§ 24 odst. 3) a příjmem společně posuzovaných osob (§ 9 odst. 2); pokud však v rámci společně posuzovaných osob, které jsou posuzovány pro účely pomoci v hmotné nouzi, není některá z osob považována za osobu v hmotné nouzi nebo není oprávněnou osobou, stanoví se výše příspěvku na živobytí bez poměrné části příspěvku na živobytí připadající na osobu, která není považována za osobu v hmotné nouzi nebo není oprávněnou osobou.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 24, § 9, § 2
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=543c135d1f4b60face20 -->
 
 ### § 24 — Částka živobytí osoby a částka živobytí společně posuzovaných osob
 
@@ -330,6 +478,82 @@ Zákon ovšem formuluje rozsáhlý katalog výjimek z degrese (odst. 1 písm. f)
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=c3342be4131a5f7d683d generator=2026-07-17.4 source_sha256=d031f3c1aa5f70bd9c4c62f84ce223b8c0c0730d20238ca8f65d0f2e116e2381 -->
+#### Revizní doplnění k § 24 — Částka živobytí osoby a částka živobytí společně posuzovaných osob
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2006/111-2006 Zákon o pomoci v hmotné nouzi.md`; identifikátor verze: `SB-2006-00111_2026-01-01`; SHA-256: `d031f3c1aa5f70bd9c4c62f84ce223b8c0c0730d20238ca8f65d0f2e116e2381`.
+
+##### Znění ustanovení
+
+> (1) Částka živobytí osoby činí
+>
+> - a) u nezaopatřeného dítěte, u poživatele starobního důchodu, u osoby invalidní ve třetím stupni a u osoby starší 68 let částku životního minima, popřípadě zvýšenou podle [[#§ 29|§ 29]],
+>
+> - b) u osoby, která není uvedena v písmenu a) a která je vedena v evidenci uchazečů o zaměstnání a v posledních 6 kalendářních měsících před podáním žádosti o dávku pomoci v hmotné nouzi jí byl skončen základní pracovněprávní vztah z důvodu porušení povinnosti vyplývající z právních předpisů vztahujících se k jí vykonávané práci zvlášť hrubým způsobem61) nebo s ní byl skončen jiný pracovní vztah z obdobného důvodu, částku existenčního minima; zvýšení částky živobytí podle § 25 až 28 této osobě nenáleží,
+>
+> - c) u osoby, která není uvedena v písmenu a) a dluží na výživném pro nezletilé dítě částku vyšší než trojnásobek měsíční splátky stanovené rozhodnutím soudu, nebo vyšší než částku, která by připadala na 3 měsíce, je-li plnění vyživovací povinnosti stanoveno jiným způsobem, částku existenčního minima, nejde-li o osobu, které vznikl dluh na výživném až po podání žádosti o příspěvek na živobytí a která z důvodu nedostatečného příjmu podala soudu návrh na zrušení nebo snížení výživného; zvýšení částky živobytí podle § 25 až 28 této osobě nenáleží,
+>
+> - d) u osoby, které je poskytována zdravotní péče ve zdravotnickém zařízení po celý kalendářní měsíc, s výjimkou osoby uvedené v písmenu a), částku existenčního minima; zvýšení částky živobytí podle § 25 až 28 této osobě nenáleží,
+>
+> - e) u osoby, která vykonávala veřejnou službu v rozsahu alespoň 30 hodin v kalendářním měsíci, částku existenčního minima zvýšenou o polovinu rozdílu mezi životním minimem jednotlivce a existenčním minimem, popřípadě zvýšenou o částky uvedené v § 25 až 29,
+>
+> - f) u osoby, která pobírá příspěvek na živobytí déle než 6 kalendářních měsíců, částku existenčního minima; zvýšení částky živobytí podle § 25 až 28 této osobě nenáleží. Toto ustanovení se nevztahuje na osobu
+>
+> - 1. u které se nezkoumá snaha zvýšit si příjem vlastní prací (§ 11 odst. 3),
+>
+> - 2. s nárokem na podporu v nezaměstnanosti nebo podporu při rekvalifikaci,
+>
+> - 3. výdělečně činnou, která má z této výdělečné činnosti příjem ve smyslu aktivity podle § 3 odst. 1 písm. a),
+>
+> - 4. invalidní ve druhém stupni,
+>
+> - 5. vykonávající veřejnou službu v rozsahu alespoň 20 hodin v kalendářním měsíci, nebo osobu, která se prokazatelně účastní na projektech organizovaných prostřednictvím krajské pobočky Úřadu práce, anebo
+>
+> - 6. které výkon veřejné služby, výdělečná činnost nebo účast na projektech organizovaných prostřednictvím krajské pobočky Úřadu práce nebyly nabídnuty,
+>
+> - g) u osoby, která není uvedena v předchozích písmenech, částku existenčního minima, popřípadě zvýšenou o částky uvedené v § 25 až 29.
+>
+> (2) V případě, že osoba v hmotné nouzi v předcházejících 12 kalendářních měsících pobírala příspěvek na živobytí a ode dne odejmutí naposledy přiznaného příspěvku na živobytí neuplynuly více než 3 kalendářní měsíce, započítávají se do lhůty 6 měsíců uvedené v odstavci 1 písm. f) i předchozí doby čerpání příspěvku na živobytí.
+>
+> (3) Částka živobytí společně posuzovaných osob činí součet částek živobytí osob, které jsou osobami společně posuzovanými.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 29, § 25, § 11, § 3
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=c3342be4131a5f7d683d -->
+
 ### § 25 — Hodnocení snahy zvýšení příjmu vlastní prací
 
 > **§ 25**
@@ -392,6 +616,54 @@ Zvýšení podle § 25 nenáleží osobám v „sankčních" kategoriích písm.
 **Typicky rozhodné důkazy / podklady:** pracovní smlouva / DPP / DPČ a výplatní pásky, potvrzení o vedení v evidenci uchazečů, dohoda o výkonu veřejné služby, potvrzení o bilanční či pracovní diagnostice, záznamy ÚP o plnění.
 
 ---
+
+
+<!-- LEGAL-REVISION:BEGIN id=da3f6619963027831a2e generator=2026-07-17.4 source_sha256=d031f3c1aa5f70bd9c4c62f84ce223b8c0c0730d20238ca8f65d0f2e116e2381 -->
+#### Revizní doplnění k § 25 — Hodnocení snahy zvýšení příjmu vlastní prací
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2006/111-2006 Zákon o pomoci v hmotné nouzi.md`; identifikátor verze: `SB-2006-00111_2026-01-01`; SHA-256: `d031f3c1aa5f70bd9c4c62f84ce223b8c0c0730d20238ca8f65d0f2e116e2381`.
+
+##### Znění ustanovení
+
+> (1) Osobě, s výjimkou osoby uvedené v odstavci 2, která má příjem z výdělečné činnosti, se zvyšuje částka živobytí o 40 % částky rozdílu mezi životním minimem osoby31) a existenčním minimem.
+>
+> (2) Osobě, která je uchazečem o zaměstnání a prokazatelně se snaží využít další možnosti zvýšení příjmu vlastní prací podle § 12 odst. 2, se zvyšuje částka živobytí o 40 % částky rozdílu mezi životním minimem osoby31) a existenčním minimem.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 12
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=da3f6619963027831a2e -->
 
 ### § 26 — Hodnocení možnosti využití majetku
 
@@ -467,6 +739,62 @@ Zákon — podobně jako u § 24 odst. 2 — uzavírá cestu k obcházení: poku
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=4aa37750e4c29ce8ffe5 generator=2026-07-17.4 source_sha256=d031f3c1aa5f70bd9c4c62f84ce223b8c0c0730d20238ca8f65d0f2e116e2381 -->
+#### Revizní doplnění k § 26 — Hodnocení možnosti využití majetku
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2006/111-2006 Zákon o pomoci v hmotné nouzi.md`; identifikátor verze: `SB-2006-00111_2026-01-01`; SHA-256: `d031f3c1aa5f70bd9c4c62f84ce223b8c0c0730d20238ca8f65d0f2e116e2381`.
+
+##### Znění ustanovení
+
+> (1) Nárok na zvýšení částky živobytí o 30 % částky rozdílu mezi životním minimem osoby31) a existenčním minimem má osoba, která majetek
+>
+> - a) nemá,
+>
+> - b) má, ale nelze jej využít ke zvýšení příjmu,
+>
+> - c) má a využívá jej ke zvýšení příjmu.
+>
+> (2) Pokud nedojde k využití majetku do uplynutí 3 měsíců, za které pobírá osoba nebo společně s ní posuzovaná osoba opakující se dávku, má se za to, že jde o osobu uvedenou v § 3 odst. 1 písm. c).
+>
+> (3) Pokud je osoba vyloučena z okruhu osob v hmotné nouzi z důvodu nevyužití majetku ke zvýšení příjmu a pokud znovu o dávku požádá do 6 kalendářních měsíců ode dne odejmutí dávky, aniž by prokázala splnění podmínek podle odstavce 1, považuje se za osobu uvedenou v § 3 odst. 1 písm. c). Pokud osoba má majetek, který nevyužívá ke zvýšení příjmu, a dojde u ní k přerušení pobírání dávky pomoci v hmotné nouzi před uplynutím 3 kalendářních měsíců ode dne přiznání dávky a tato osoba znovu požádá o dávku do 6 kalendářních měsíců ode dne odejmutí dávky, započítají se do doby potřebné pro hodnocení majetku podle odstavce 2 i doby, které proběhly u předchozího pobírání dávky.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 3
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=4aa37750e4c29ce8ffe5 -->
+
 ### § 27 — Hodnocení možnosti uplatnění nároků a pohledávek
 
 > **§ 27**
@@ -534,6 +862,60 @@ Ustanovení odstavců 2 a 3 je obsahově totožné s § 26 odst. 2 a 3 — sankc
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=cb2da99cac06b5cd4d59 generator=2026-07-17.4 source_sha256=d031f3c1aa5f70bd9c4c62f84ce223b8c0c0730d20238ca8f65d0f2e116e2381 -->
+#### Revizní doplnění k § 27 — Hodnocení možnosti uplatnění nároků a pohledávek
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2006/111-2006 Zákon o pomoci v hmotné nouzi.md`; identifikátor verze: `SB-2006-00111_2026-01-01`; SHA-256: `d031f3c1aa5f70bd9c4c62f84ce223b8c0c0730d20238ca8f65d0f2e116e2381`.
+
+##### Znění ustanovení
+
+> (1) Nárok na zvýšení částky živobytí o 30 % částky rozdílu mezi životním minimem osoby31) a existenčním minimem má osoba, která
+>
+> - a) nemá nároky ani pohledávky,
+>
+> - b) prokazatelně všechny své nároky a pohledávky uplatnila.
+>
+> (2) Pokud nedojde k řádnému uplatnění některého z nároků a pohledávek do uplynutí 3 měsíců, za které pobírá osoba nebo společně s ní posuzovaná osoba opakující se dávku, má se za to, že jde o osobu uvedenou v § 3 odst. 1 písm. c).
+>
+> (3) Pokud je osoba vyloučena z okruhu osob v hmotné nouzi z důvodu neuplatnění nároků a pohledávek ke zvýšení příjmu a pokud znovu o dávku požádá do 6 kalendářních měsíců ode dne odejmutí dávky, aniž by prokázala splnění podmínek podle odstavce 1, považuje se za osobu uvedenou v § 3 odst. 1 písm. c). Pokud osoba má nároky a pohledávky, které nevyužívá ke zvýšení příjmu, a dojde u ní k přerušení pobírání dávky pomoci v hmotné nouzi před uplynutím 3 kalendářních měsíců ode dne přiznání dávky a tato osoba znovu požádá o dávku do 6 kalendářních měsíců ode dne odejmutí dávky, započítají se do doby potřebné pro hodnocení majetku podle odstavce 2 i doby, které proběhly u předchozího pobírání dávky.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 3
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=cb2da99cac06b5cd4d59 -->
+
 ### § 28 — Hodnocení možnosti zvýšení příjmu u nezletilých dětí
 
 > **§ 28**
@@ -587,6 +969,52 @@ Majetek a pohledávky nezletilého dítěte se hodnotí podle §§ 26 a 27, sank
 **Typicky rozhodné důkazy / podklady:** usnesení o dědictví, výpis z katastru nemovitostí, rozsudek o výživném, stanovisko OSPOD, rozhodnutí opatrovnického soudu o (ne)schválení dispozice, doklady o krocích zákonného zástupce.
 
 ---
+
+
+<!-- LEGAL-REVISION:BEGIN id=e445498baddd931e57f8 generator=2026-07-17.4 source_sha256=d031f3c1aa5f70bd9c4c62f84ce223b8c0c0730d20238ca8f65d0f2e116e2381 -->
+#### Revizní doplnění k § 28 — Hodnocení možnosti zvýšení příjmu u nezletilých dětí
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2006/111-2006 Zákon o pomoci v hmotné nouzi.md`; identifikátor verze: `SB-2006-00111_2026-01-01`; SHA-256: `d031f3c1aa5f70bd9c4c62f84ce223b8c0c0730d20238ca8f65d0f2e116e2381`.
+
+##### Znění ustanovení
+
+> Při hodnocení možnosti zvýšení příjmu u nezletilých dětí se postupuje podle [[#§ 26|§ 26]] nebo [[#§ 27|27]]. Pokud není využíván majetek nezletilého dítěte, přestože by mohl být ve prospěch společně posuzovaných osob využíván, nebo nejsou řádně uplatněny nároky a pohledávky tohoto dítěte, sankce podle [[#§ 26|§ 26]] nebo [[#§ 27|27]] jsou uplatňovány u ostatních společně posuzovaných osob. Při zjišťování možnosti zvýšení příjmu využitím majetku nebo nároků a pohledávek u nezletilých dětí je orgán pomoci v hmotné nouzi povinen spolupracovat s příslušným orgánem sociálně-právní ochrany dětí32).
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 26, § 27
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=e445498baddd931e57f8 -->
 
 ### § 29 — Zvýšení částky živobytí osoby z důvodu dietního stravování
 
@@ -645,6 +1073,52 @@ Dietní zvýšení podle § 29 náleží při doložení doporučení odborného
 **Typicky rozhodné důkazy / podklady:** doporučení odborného lékaře příslušné odbornosti s označením typu diety, zdravotní dokumentace, prováděcí vyhláška v aktuálním znění.
 
 ---
+
+
+<!-- LEGAL-REVISION:BEGIN id=be1168e8c5f0a4749dc2 generator=2026-07-17.4 source_sha256=d031f3c1aa5f70bd9c4c62f84ce223b8c0c0730d20238ca8f65d0f2e116e2381 -->
+#### Revizní doplnění k § 29 — Zvýšení částky živobytí osoby z důvodu dietního stravování
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2006/111-2006 Zákon o pomoci v hmotné nouzi.md`; identifikátor verze: `SB-2006-00111_2026-01-01`; SHA-256: `d031f3c1aa5f70bd9c4c62f84ce223b8c0c0730d20238ca8f65d0f2e116e2381`.
+
+##### Znění ustanovení
+
+> Částka živobytí osoby se zvyšuje, pokud zdravotní stav osoby vyžaduje podle doporučení příslušného odborného lékaře zvýšené náklady na dietní stravování, měsíčně o částku, kterou pro jednotlivé typy diet stanoví prováděcí právní předpis. Prováděcí právní předpis dále stanoví odbornost lékaře, který je příslušný k potvrzení potřeby příslušného typu diety.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=be1168e8c5f0a4749dc2 -->
 
 ## Hlava II — Doplatek na bydlení
 
@@ -757,6 +1231,72 @@ Doplatek na bydlení vyžaduje písemně doložený právní titul k bydlení, s
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=7af7a5d18ede0c0091a7 generator=2026-07-17.4 source_sha256=d031f3c1aa5f70bd9c4c62f84ce223b8c0c0730d20238ca8f65d0f2e116e2381 -->
+#### Revizní doplnění k § 33 — Podmínky nároku na doplatek na bydlení
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2006/111-2006 Zákon o pomoci v hmotné nouzi.md`; identifikátor verze: `SB-2006-00111_2026-01-01`; SHA-256: `d031f3c1aa5f70bd9c4c62f84ce223b8c0c0730d20238ca8f65d0f2e116e2381`.
+
+##### Znění ustanovení
+
+> (1) Nárok na doplatek na bydlení má vlastník bytu, který jej užívá, nebo jiná osoba, která užívá byt na základě smlouvy, rozhodnutí, nebo jiného právního titulu, jestliže by po úhradě odůvodněných nákladů na bydlení snížených o příspěvek na bydlení podle jiného právního předpisu12) byl
+>
+> - a) příjem vlastníka bytu nebo jiné osoby, která užívá byt, zvýšený o vyplacený příspěvek na živobytí nižší než částka živobytí osoby ([[#§ 24|§ 24]]), nebo
+>
+> - b) příjem společně posuzovaných osob zvýšený o vyplacený příspěvek na živobytí nižší než částka živobytí společně posuzovaných osob ([[#§ 24|§ 24]]);
+>
+> právní titul k užívání bytu je přitom nezbytné prokázat písemným dokladem, přičemž předložení čestného prohlášení k tomuto účelu nestačí.
+>
+> (2) Podmínkou nároku na doplatek na bydlení je získání nároku na příspěvek na živobytí. Doplatek na bydlení lze přiznat s přihlédnutím k jejím celkovým sociálním a majetkovým poměrům také osobě, které příspěvek na živobytí nebyl přiznán z důvodu, že příjem osoby a společně posuzovaných osob přesáhl částku živobytí osoby a společně posuzovaných osob, ale nepřesáhl 1,3násobek částky živobytí osoby a společně posuzovaných osob.
+>
+> (3) Nárok na doplatek na bydlení nevznikne, pokud osoba bez vážného důvodu odmítne možnost přiměřeného bydlení, které je povinna si aktivně hledat; za tímto účelem je osoba také povinna o pomoc při získání takovéhoto bydlení požádat obec, ve které má trvalý pobyt či ve které se skutečně zdržuje. Obec je povinna žádost posoudit. Pokud osobě, která ji o pomoc při získání přiměřeného bydlení požádala, nabídka takového bydlení ze strany obce nebyla učiněna, vydá jí obec písemné doporučení dalšího postupu. Pokud nabídka přiměřeného bydlení nebyla osobou akceptována, sdělí to obec příslušnému orgánu pomoci v hmotné nouzi. Ustanovení vět první a druhé se nepoužijí u osoby, které byl poskytnut příspěvek na zvláštní pomůcku podle jiného právního předpisu19), ze kterého byla financována úprava bytu, a u osoby obývající byt zvláštního určení, jestliže její zdravotní stav zvláštní úpravu tohoto bytu vyžaduje.
+>
+> (4) Za vlastníka bytu se považuje i manžel, který užívá byt na základě práva bydlení odvozeného od vlastnického práva druhého manžela72), pokud nárok na doplatek na bydlení neuplatňuje manžel jako vlastník bytu. Za nájemce bytu se považují oba manželé, mají-li k bytu společné nájemní právo73). Za dobu trvání nájemního vztahu se považuje i doba od zániku členství v bytovém družstvu do uplynutí lhůty k vyklizení bytu, doba od smrti nájemce služebního bytu nebo bytu zvláštního určení do uplynutí lhůty k vyklizení tohoto bytu a doba od trvalého opuštění služebního bytu nebo bytu zvláštního určení jeho nájemcem do uplynutí lhůty k vyklizení tohoto bytu.
+>
+> (5) Nárok na doplatek na bydlení má také osoba užívající nemovitost po dobu probíhajícího dědického řízení k této nemovitosti, pokud se zůstavitelem, který byl vlastníkem nemovitosti, žila ve společné domácnosti k datu jeho úmrtí a byla s ním společně posuzovanou osobou.
+>
+> (6) V případech hodných zvláštního zřetele může orgán pomoci v hmotné nouzi určit s využitím informace pověřeného obecního úřadu nebo újezdního úřadu podle § 35a odst. 1, že za vlastníka nebo jinou osobu užívající byt považuje i vlastníka nebo osobu užívající na základě smlouvy, rozhodnutí, nebo jiného právního titulu, za účelem bydlení jiný než obytný prostor, za předpokladu, že uvedený prostor splňuje standardy kvality bydlení podle § 33b odst. 1. Dále může v případech hodných zvláštního zřetele orgán pomoci v hmotné nouzi s využitím informace pověřeného obecního úřadu nebo újezdního úřadu podle § 35a odst. 1 určit, že za osobu užívající byt považuje i osobu užívající na základě smlouvy, rozhodnutí nebo jiného právního titulu za účelem bydlení ubytovací zařízení podle § 33a odst. 3 v případě doporučení obce, na jejímž katastrálním území se ubytovací zařízení nachází, vydaného podle § 33 odst. 3. Za případ hodný zvláštního zřetele se považuje vždy osoba ubytovaná v domově pro seniory, domově pro osoby se zdravotním postižením, domově se zvláštním režimem, chráněném bydlení, domě na půl cesty, terapeutické komunitě, zařízení služeb následné péče, zdravotnickém zařízení lůžkové péče nebo v azylovém domě podle zákona [[o sociálních službách|o sociálních službách]]74); ustanovení § 8 odst. 3 až 5 a [[#§ 33b|§ 33b]] se v tomto případě nepoužijí. Pro prokázání právního titulu k užívání prostorů uvedených ve větách první až třetí se použije odstavec 1 obdobně.
+>
+> (7) Nárok na doplatek na bydlení má bez splnění podmínek uvedených v odstavcích 1 až 3 nezletilé nezaopatřené dítě, které je v plném přímém zaopatření zařízení pro péči o děti nebo mládež, nebo které žije v náhradní rodinné péči, a to za podmínky, že na něj přešlo vlastnictví nebo nájem bytu a dítě nemá dostatečný příjem nebo majetek k úhradě odůvodněných nákladů na bydlení.
+>
+> (8) Splňuje-li podmínky nároku na doplatek na bydlení více osob, náleží doplatek na bydlení jen jednou v rámci jednoho okruhu společně posuzovaných osob, a to osobě určené na základě dohody těchto osob. Nedohodnou-li se tyto osoby, určí orgán pomoci v hmotné nouzi, které z těchto osob se doplatek na bydlení přizná.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 24, § 35a, § 33b, § 33a, § 8
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=7af7a5d18ede0c0091a7 -->
+
 ### § 33a — Byt, jiný než obytný prostor a ubytovací zařízení
 
 > **§ 33a**
@@ -824,6 +1364,60 @@ Zákon postupuje hierarchicky:
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=de4c23bb0f05363c60bb generator=2026-07-17.4 source_sha256=d031f3c1aa5f70bd9c4c62f84ce223b8c0c0730d20238ca8f65d0f2e116e2381 -->
+#### Revizní doplnění k § 33a — Byt, jiný než obytný prostor a ubytovací zařízení
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2006/111-2006 Zákon o pomoci v hmotné nouzi.md`; identifikátor verze: `SB-2006-00111_2026-01-01`; SHA-256: `d031f3c1aa5f70bd9c4c62f84ce223b8c0c0730d20238ca8f65d0f2e116e2381`.
+
+##### Znění ustanovení
+
+> (1) Bytem se pro účely tohoto zákona rozumí soubor místností nebo samostatná obytná místnost, které svým stavebně technickým uspořádáním a vybavením splňují požadavky na trvalé bydlení a jsou k tomuto účelu užívání určeny podle stavebního zákona nebo jsou zkolaudovány jako byt.
+>
+> (2) Jiným než obytným prostorem se pro účely tohoto zákona rozumí prostor, který je na základě smlouvy, rozhodnutí nebo jiného právního titulu určen pro bydlení, a který zároveň splňuje standardy kvality bydlení podle § 33b odst. 1. Pro prokázání právního titulu k užívání jiného než obytného prostoru uvedeného ve větě první se použije § 33 odst. 1 obdobně.
+>
+> (3) Ubytovacím zařízením se pro účely tohoto zákona rozumí ubytovací zařízení splňující podmínky uvedené v [[§ 21a|§ 21a]] zákona [[o ochraně veřejného zdraví|o ochraně veřejného zdraví]], jestliže je ubytování v těchto zařízeních poskytováno na dobu delší než dva měsíce v období šesti měsíců po sobě jdoucích. Pokud je ubytování poskytováno v ubytovacích zařízeních podle věty první, odstavec 2 a [[#§ 33b|§ 33b]] se v tomto případě nepoužijí.
+>
+> (4) Za byt se pro účely tohoto zákona považuje též soubor místností, které tvoří stavbu pro individuální či rodinnou rekreaci, nebo samostatná místnost, která tvoří stavbu pro individuální či rodinnou rekreaci, pokud jsou tyto stavby užívány vlastníkem k trvalému bydlení a pokud splňují standardy kvality bydlení podle § 33b odst. 1.
+>
+> (5) V případech hodných zvláštního zřetele lze s využitím informace pověřeného obecního úřadu nebo újezdního úřadu podle § 35a odst. 1 pro účely tohoto zákona za byt považovat i část bytu, pokud byt splňuje podmínky podle odstavce 1. Pokud v tomto bytě žije více osob, které se pro tyto účely společně neposuzují, určuje se výše odůvodněných nákladů na bydlení za celý byt, a je-li na tento byt těmto osobám poskytován příspěvek na bydlení podle zákona [[o státní sociální podpoře|o státní sociální podpoře]], odečte se tento příspěvek od odůvodněných nákladů na bydlení za celý byt, a dále se postupuje podle [[#§ 8|§ 8]]. Odečte-li se příspěvek na bydlení postupem uvedeným ve větě druhé, platí, že pro účely zjišťování nároku na doplatek na bydlení a jeho výše se tento příspěvek již znovu neodečítá.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 33b, § 33, § 21a, § 35a, § 8
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=de4c23bb0f05363c60bb -->
+
 ### § 33b — Standardy kvality bydlení jiného než obytného prostoru, stavby pro individuální či rodinnou rekreaci a jejich kontrola
 
 > **§ 33b**
@@ -887,6 +1481,56 @@ Jiný než obytný prostor a rekreační stavba projdou pro účely doplatku na 
 **Typicky rozhodné důkazy / podklady:** protokol o kontrole stavebního úřadu, fotodokumentace, rozbor pitné vody / doklad o přípojce, nájemní smlouva k prostoru.
 
 ---
+
+
+<!-- LEGAL-REVISION:BEGIN id=ca0fca77621630e77ae6 generator=2026-07-17.4 source_sha256=d031f3c1aa5f70bd9c4c62f84ce223b8c0c0730d20238ca8f65d0f2e116e2381 -->
+#### Revizní doplnění k § 33b — Standardy kvality bydlení jiného než obytného prostoru, stavby pro individuální či rodinnou rekreaci a jejich kontrola
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2006/111-2006 Zákon o pomoci v hmotné nouzi.md`; identifikátor verze: `SB-2006-00111_2026-01-01`; SHA-256: `d031f3c1aa5f70bd9c4c62f84ce223b8c0c0730d20238ca8f65d0f2e116e2381`.
+
+##### Znění ustanovení
+
+> (1) Jiný než obytný prostor nebo stavba pro individuální či rodinnou rekreaci musí mít pro účely poskytnutí doplatku na bydlení podle tohoto zákona povahu samostatně vymezeného uzamykatelného prostoru s minimálně jednou pobytovou místností, který svou polohou, velikostí a stavebním uspořádáním splňuje dále uvedené požadavky k tomu, aby se v něm zdržovaly a bydlely osoby, a neomezený přístup k pitné vodě. Pro vymezení jiného než obytného prostoru se použijí [[§ 3 písm. i)|§ 3 písm. i)]], [[§ 8|§ 8]], [[§ 10 odst. 5|§ 10 odst. 5]] a [[6|6]], [[§ 11|§ 11]], [[§ 38|§ 38]], [[§ 44 odst. 1 písm. a)|§ 44 odst. 1 písm. a)]] a [[§ 44 odst. 1|§ 44 odst. 1]] věta druhá [[vyhlášky o technických požadavcích na stavby|vyhlášky o technických požadavcích na stavby]]75), ve znění účinném ke dni nabytí účinnosti tohoto zákona, přiměřeně. Pro vymezení stavby pro individuální či rodinnou rekreaci se použijí [[§ 3 písm. i)|§ 3 písm. i)]], [[§ 8|§ 8]], [[§ 11|§ 11]], [[§ 38|§ 38]] a [[§ 40 odst. 2|§ 40 odst. 2]] [[vyhlášky o technických požadavcích na stavby|vyhlášky o technických požadavcích na stavby]]75), ve znění účinném ke dni nabytí účinnosti tohoto zákona, přiměřeně s tím, že tato stavba musí mít záchod.
+>
+> (2) Kontrolu, zda jiný než obytný prostor nebo stavba pro individuální či rodinnou rekreaci splňuje požadavky uvedené v odstavci 1, provádí pro účely tohoto zákona na žádost orgánu pomoci v hmotné nouzi obecný stavební úřad.
+>
+> (3) Při provádění kontroly podle odstavce 2 se postupuje podle ustanovení zákona o kontrole.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 3, § 8, § 10, § 11, § 38, § 44, § 40
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=ca0fca77621630e77ae6 -->
 
 ### § 33c — Podmínky pro posouzení případů hodných zvláštního zřetele
 
@@ -967,6 +1611,74 @@ Orgán zjišťuje, zda je v obci dostupné jiné přiměřené bydlení — v kl
 **Typicky rozhodné důkazy / podklady:** výpověď/dohoda o skončení předchozího nájmu, zpráva pověřeného obecního úřadu, potvrzení zaměstnavatele či školy, lékařské zprávy, šetření v místě, přehled dostupných bytů a pobytových služeb v obci.
 
 ---
+
+
+<!-- LEGAL-REVISION:BEGIN id=3ea5b1c8df82164e587f generator=2026-07-17.4 source_sha256=d031f3c1aa5f70bd9c4c62f84ce223b8c0c0730d20238ca8f65d0f2e116e2381 -->
+#### Revizní doplnění k § 33c — Podmínky pro posouzení případů hodných zvláštního zřetele
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2006/111-2006 Zákon o pomoci v hmotné nouzi.md`; identifikátor verze: `SB-2006-00111_2026-01-01`; SHA-256: `d031f3c1aa5f70bd9c4c62f84ce223b8c0c0730d20238ca8f65d0f2e116e2381`.
+
+##### Znění ustanovení
+
+> (1) Za případ hodný zvláštního zřetele podle § 33 odst. 6 věty první či druhé nebo podle § 33a odst. 5 nelze považovat situaci, kdy osoba, popřípadě osoby s ní společně posuzované,
+>
+> - a) bez vážných důvodů opustily předchozí bydlení v bytě podle § 33a odst. 1,
+>
+> - b) nejsou s obcí, v níž mají skutečný pobyt, popřípadě s místem, které je z této obce běžně dostupné, spjaty,
+>
+> - c) jsou s obcí, v níž mají skutečný pobyt, popřípadě s místem, které je z této obce běžně dostupné, spjaty a zároveň pro ně v uvedené obci nebo v uvedeném místě je dostupné jiné přiměřené bydlení.
+>
+> (2) Při hodnocení plnění podmínky sepětí osoby s obcí se posuzuje zejména,
+>
+> - a) zda osoba v uvedené obci vykonává výdělečnou činnost, a to s výjimkou osoby, která je uvedena v § 3 odst. 1 písm. a) bodech 1 až 10,
+>
+> - b) zda je osoba vedena v evidenci uchazečů o zaměstnání u krajské pobočky Úřadu práce, v jejímž územním obvodu se zdržuje, a plní povinnosti uchazeče o zaměstnání na kontaktním pracovišti této krajské pobočky Úřadu práce, v jehož obvodu je uvedená obec, a to s výjimkou osoby, která je uvedena v § 3 odst. 1 písm. a) bodech 1 až 10,
+>
+> - c) zda osoba v této obci žije s rodinou,
+>
+> - d) zda osoba v této obci má nezaopatřené děti, které zde plní povinnou školní docházku nebo se zde soustavně připravují na budoucí povolání,
+>
+> - e) zda osoba v této obci pobývá ze zdravotních důvodů, nebo
+>
+> - f) zda popřípadě existují jiné významné důvody, neuvedené v písmenech a) až e), které osobu k obci váží.
+>
+> (3) Při hodnocení plnění podmínky dostupnosti jiného přiměřeného bydlení se zjišťuje, zda je v obci pro tuto osobu dostupné jiné přiměřené bydlení v bytě podle § 33a odst. 1, popřípadě v pobytovém zařízení sociálních služeb, a zjišťuje se též, zda u osoby není předpoklad dostupné bydlení jinak získat a udržet, i když si jej aktivně hledá.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 33, § 33a, § 3
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=3ea5b1c8df82164e587f -->
 
 ### § 34 — Odůvodněné náklady na bydlení
 
@@ -1054,6 +1766,64 @@ Odůvodněné náklady na bydlení tvoří taxativně nájemné (či obdobné n�
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=f74e051f9e64cd3f5a1f generator=2026-07-17.4 source_sha256=d031f3c1aa5f70bd9c4c62f84ce223b8c0c0730d20238ca8f65d0f2e116e2381 -->
+#### Revizní doplnění k § 34 — Odůvodněné náklady na bydlení
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2006/111-2006 Zákon o pomoci v hmotné nouzi.md`; identifikátor verze: `SB-2006-00111_2026-01-01`; SHA-256: `d031f3c1aa5f70bd9c4c62f84ce223b8c0c0730d20238ca8f65d0f2e116e2381`.
+
+##### Znění ustanovení
+
+> Do odůvodněných nákladů na bydlení se započítávají
+>
+> - a) nájemné, popřípadě obdobné náklady spojené s vlastnickou nebo družstevní formou bydlení nebo obdobné náklady při užívání bytu v jiné než nájemní, družstevní nebo vlastnické formě bydlení; nájemným nebo obdobnými náklady při užívání bytu v jiné než nájemní, družstevní nebo vlastnické formě bydlení se rozumí nájemné hrazené v nájemních bytech, a to až do výše, která je v místě obvyklá; obdobnými náklady spojenými s vlastnickou nebo družstevní formou bydlení se rozumí výše prokazatelných nákladů, maximálně však do výše nákladů uvedených v zákoně [[o státní sociální podpoře|o státní sociální podpoře]]63),
+>
+> - b) pravidelné úhrady za služby spojené s užíváním bytu, maximálně však do výše, která je v místě obvyklá; úhradou služeb bezprostředně spojených s užíváním bytu se rozumí úhrada za ústřední (dálkové) vytápění a za dodávku teplé vody, za úklid společných prostor v domě, za užívání výtahu, za dodávku vody z vodovodů a vodáren, za odvádění odpadních vod kanalizacemi, za osvětlení společných prostor v domě, za odvoz tuhého komunálního odpadu, za vybavení bytu společnou televizní a rozhlasovou anténou, popřípadě další prokazatelné a nezbytné služby související s bydlením,
+>
+> - c) úhrada prokazatelné nezbytné spotřeby energií; úhradou prokazatelné nezbytné spotřeby energií se rozumí úhrada dodávky a spotřeby elektrické energie, plynu, případně výdaje na další druhy paliv, a to ve výši, která je v místě obvyklá; výše úhrady za prokazatelnou nezbytnou spotřebu energií se stanoví jako průměrná cena za dodávku energií pro bytovou jednotku určité velikosti podle sdělení příslušných dodavatelů těchto energií, nejvýše však ve výši skutečných úhrad; v odůvodněných případech lze navýšit takto zjištěné částky až o 10 %; za odůvodněný případ se považuje zejména dlouhodobý nepříznivý zdravotní stav,
+>
+> - d) v případech hodných zvláštního zřetele při užívání jiného než obytného prostoru nebo ubytovacího zařízení úhrada nákladů uvedená v písmenech a) až c), a to do výše, která je v místě obvyklá, avšak maximálně do výše 80 % normativních nákladů na bydlení podle zákona [[o státní sociální podpoře|o státní sociální podpoře]]64),
+>
+> - e) v případech hodných zvláštního zřetele podle § 33 odst. 6 věty třetí úhrada nákladů uvedená v písmenech a) až c), a to do výše, která je v místě obvyklá, maximálně však do výše normativních nákladů na bydlení podle zákona [[o státní sociální podpoře|o státní sociální podpoře]]64),
+>
+> - f) u stavby pro individuální či rodinnou rekreaci užívané vlastníkem úhrada nákladů uvedená v písmenech a) až c), a to do výše, která je v místě obvyklá, avšak maximálně do výše 90 % normativních nákladů na bydlení podle zákona [[o státní sociální podpoře|o státní sociální podpoře]]76).
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 33
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=f74e051f9e64cd3f5a1f -->
+
 ### § 35 — Výše doplatku na bydlení
 
 > **§ 35**
@@ -1127,6 +1897,56 @@ Doplatek na bydlení kryje rozdíl mezi odůvodněnými náklady na bydlení (po
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=445ad66b6ea2805b17a0 generator=2026-07-17.4 source_sha256=d031f3c1aa5f70bd9c4c62f84ce223b8c0c0730d20238ca8f65d0f2e116e2381 -->
+#### Revizní doplnění k § 35 — Výše doplatku na bydlení
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2006/111-2006 Zákon o pomoci v hmotné nouzi.md`; identifikátor verze: `SB-2006-00111_2026-01-01`; SHA-256: `d031f3c1aa5f70bd9c4c62f84ce223b8c0c0730d20238ca8f65d0f2e116e2381`.
+
+##### Znění ustanovení
+
+> Výše doplatku na bydlení za kalendářní měsíc činí rozdíl mezi částkou odůvodněných nákladů na bydlení, sníženou o příspěvek na bydlení12) vyplacený v měsíci bezprostředně předcházejícím aktuálnímu kalendářnímu měsíci, a částkou, o kterou příjem
+>
+> - a) osoby (§ 9 odst. 1) zvýšený o vyplacený příspěvek na živobytí převyšuje částku živobytí osoby, nebo
+>
+> - b) osoby a společně posuzovaných osob (§ 9 odst. 1) zvýšený o vyplacený příspěvek na živobytí převyšuje částku živobytí společně posuzovaných osob; pokud však v rámci společně posuzovaných osob, které jsou posuzovány pro účely pomoci v hmotné nouzi, není některá z osob považována za osobu v hmotné nouzi nebo není oprávněnou osobou, stanoví se výše doplatku na bydlení s poměrnou částí příspěvku na živobytí připadající na osobu, která není považována za osobu v hmotné nouzi nebo není oprávněnou osobou.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 9
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=445ad66b6ea2805b17a0 -->
+
 ### § 35a — Vzájemná součinnost krajské pobočky Úřadu práce, obce a pověřeného obecního úřadu nebo újezdního úřadu
 
 > **§ 35a**
@@ -1191,6 +2011,56 @@ Odst. 3 umožňuje obci získat agregovaná data o počtu příjemců DnB na sv�
 **Typicky rozhodné důkazy / podklady:** žádost a odpověď v JIS PSV, urgence, záznamy z místního šetření, rozhodnutí o dávce, sdělení obci podle odst. 2.
 
 ---
+
+
+<!-- LEGAL-REVISION:BEGIN id=a16be62b23cb0fbc1163 generator=2026-07-17.4 source_sha256=d031f3c1aa5f70bd9c4c62f84ce223b8c0c0730d20238ca8f65d0f2e116e2381 -->
+#### Revizní doplnění k § 35a — Vzájemná součinnost krajské pobočky Úřadu práce, obce a pověřeného obecního úřadu nebo újezdního úřadu
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2006/111-2006 Zákon o pomoci v hmotné nouzi.md`; identifikátor verze: `SB-2006-00111_2026-01-01`; SHA-256: `d031f3c1aa5f70bd9c4c62f84ce223b8c0c0730d20238ca8f65d0f2e116e2381`.
+
+##### Znění ustanovení
+
+> (1) Vyhodnocuje-li krajská pobočka Úřadu práce v rámci posuzování, zda se jedná o případ hodný zvláštního zřetele podle § 33 odst. 6 věty první či druhé nebo podle § 33a odst. 5, požádá pověřený obecní úřad nebo újezdní úřad, příslušný podle místa skutečného pobytu osoby, popřípadě společně posuzovaných osob, o informaci prostřednictvím Jednotného informačního systému práce a sociálních věcí66). Obsahem informace uvedené ve větě první jsou údaje potřebné k vyhodnocení podmínek podle § 33c odst. 1, které zná pověřený obecní úřad nebo újezdní úřad ze své úřední činnosti. Úřad uvedený ve větě první poskytne krajské pobočce Úřadu práce požadovanou informaci bezodkladně, nejpozději však do 20 kalendářních dnů ode dne doručení žádosti.
+>
+> (2) O skutečnosti, že osobě užívající jiný než obytný prostor nebo ubytovací zařízení byl přiznán doplatek na bydlení nebo doplatek na bydlení přiznán nebyl, informuje krajská pobočka Úřadu práce bez zbytečného odkladu, nejpozději však do 20 kalendářních dnů, pověřený obecní úřad nebo újezdní úřad příslušný podle místa skutečného pobytu této osoby s podnětem k zahájení sociální práce za účelem řešení bytové situace této osoby.
+>
+> (3) Krajská pobočka Úřadu práce poskytne obci na základě její žádosti informace o počtu osob, kterým je poskytován doplatek na bydlení na jejím území podle lokalit uvedených v žádosti.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 33, § 33a, § 33c
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=a16be62b23cb0fbc1163 -->
 
 ## Hlava III — Mimořádná okamžitá pomoc
 
@@ -1268,6 +2138,60 @@ Nárok na MOP se odvíjí od typové situace § 2 odst. 3–6: u zdravotního oh
 **Typicky rozhodné důkazy / podklady:** propouštěcí potvrzení (věznice, léčebna, školské zařízení), doklad o úložném a hotovosti, doklady o mimořádné události (zpráva hasičů, potvrzení obce), rozpis nezbytného výdaje, prohlášení o příjmových a majetkových poměrech.
 
 ---
+
+
+<!-- LEGAL-REVISION:BEGIN id=78871bb722868f139cd7 generator=2026-07-17.4 source_sha256=d031f3c1aa5f70bd9c4c62f84ce223b8c0c0730d20238ca8f65d0f2e116e2381 -->
+#### Revizní doplnění k § 36 — Podmínky nároku na mimořádnou okamžitou pomoc
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2006/111-2006 Zákon o pomoci v hmotné nouzi.md`; identifikátor verze: `SB-2006-00111_2026-01-01`; SHA-256: `d031f3c1aa5f70bd9c4c62f84ce223b8c0c0730d20238ca8f65d0f2e116e2381`.
+
+##### Znění ustanovení
+
+> (1) Nárok na mimořádnou okamžitou pomoc má
+>
+> - a) osoba uvedená v § 2 odst. 3,
+>
+> - b) osoba uvedená v § 2 odst. 4 a [[#§ 5|5]], pokud je považována za osobu v hmotné nouzi,
+>
+> - c) osoba uvedená v § 2 odst. 6, pokud je považována za osobu v hmotné nouzi.
+>
+> (2) Pro účely poskytování mimořádné okamžité pomoci osobě uvedené v § 2 odst. 3 a [[#§ 6|6]] se tato osoba posuzuje bez společně posuzovaných osob. Pro účely poskytování mimořádné okamžité pomoci osobě uvedené v § 2 odst. 5 písm. a) může orgán pomoci v hmotné nouzi určit, že se tato osoba posuzuje bez společně posuzovaných osob, pokud společné posuzování není možné po osobě spravedlivě požadovat. Mimořádnou okamžitou pomoc lze poskytnout pouze jedné z osob společně posuzovaných.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 2, § 5, § 6
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=78871bb722868f139cd7 -->
 
 ### § 37 — Výše mimořádné okamžité pomoci
 
@@ -1350,3 +2274,58 @@ U všech kategorií s výjimkou písm. a) zákon nestanoví pevnou výši, nýbr
 **Typicky rozhodné důkazy / podklady:** zpráva HZS či obce o události, fotodokumentace a vyčíslení škod, pojistná smlouva a stav likvidace, rozpočet nezbytných výdajů (ubytování, vybavení, poplatky), doklady o příjmech, úsporách a úložném, evidence dříve poskytnutých MOP.
 
 ---
+
+<!-- LEGAL-REVISION:BEGIN id=f23d43d46982e6725b0a generator=2026-07-17.4 source_sha256=d031f3c1aa5f70bd9c4c62f84ce223b8c0c0730d20238ca8f65d0f2e116e2381 -->
+#### Revizní doplnění k § 37 — Výše mimořádné okamžité pomoci
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2006/111-2006 Zákon o pomoci v hmotné nouzi.md`; identifikátor verze: `SB-2006-00111_2026-01-01`; SHA-256: `d031f3c1aa5f70bd9c4c62f84ce223b8c0c0730d20238ca8f65d0f2e116e2381`.
+
+##### Znění ustanovení
+
+> Výše mimořádné okamžité pomoci osobě uvedené
+>
+> - a) v § 2 odst. 3 se stanoví k doplnění příjmu do výše existenčního minima osoby, která není nezaopatřeným dítětem, a u nezaopatřeného dítěte do výše jeho životního minima,
+>
+> - b) v § 2 odst. 4 písm. a) se stanoví s přihlédnutím k majetkovým poměrům a příjmové situaci osoby až do patnáctinásobku částky životního minima jednotlivce35); v § 2 odst. 4 písm. b) se stanoví s přihlédnutím k majetkovým poměrům a příjmové situaci osoby tak, aby součet dávek poskytnutých osobě z tohoto důvodu nepřekročil čtyřicetinásobek částky životního minima jednotlivce35) v rámci 12 kalendářních měsíců po sobě jdoucích,
+>
+> - c) v § 2 odst. 5 písm. a) se stanoví s přihlédnutím k majetkovým poměrům a příjmové situaci osoby až do výše jednorázového výdaje,
+>
+> - d) v § 2 odst. 5 písm. b) nebo c) se stanoví až do výše nákladů uvedených v § 2 odst. 5 písm. b) nebo c), s tím, že součet dávek poskytnutých podle každého z těchto ustanovení nesmí v rámci kalendářního roku překročit desetinásobek životního minima jednotlivce35),
+>
+> - e) v § 2 odst. 6 se stanoví jednorázově až do výše 1 000 Kč s ohledem na okamžité nezbytné potřeby; celková výše mimořádné okamžité pomoci se stanoví s přihlédnutím k úložnému a k prostředkům, které obdrží osoba při propuštění ze školského zařízení pro výkon ústavní a ochranné výchovy. Součet dávek poskytnutých podle tohoto ustanovení nesmí v rámci jednoho kalendářního roku překročit čtyřnásobek životního minima jednotlivce35).
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 2
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=f23d43d46982e6725b0a -->
